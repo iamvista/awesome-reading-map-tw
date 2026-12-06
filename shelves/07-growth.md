@@ -9,7 +9,7 @@
 2. [《Deep Work 深度工作力》](https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement)：把最好的時段留給需要專注的深度工作
 3. [《心態致勝》](https://www.vista.tw/blog/i-read-mindset-to-win-in)：培養成長心態，讓進步能長期持續
 
-共 80 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
+共 79 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**成果思維**》：逆向規劃目標，用8大工作系統提升績效，練就帶得走的工作力｜柳朗道　⭐<br>
   先問清楚對方要什麼，把做完變成做好的三個工作習慣<br>
@@ -176,9 +176,6 @@
 - 《**內在原力**》：9個設定，活出最好的人生版本｜愛瑞克<br>
   重新設定內在原力，活出最好的人生版本<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diaries-the-force-within)
-- 《**維斯塔繭居日記**》<br>
-  把時間分成五種類型，幫你在選擇時看清事情的優先順序<br>
-  [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)
 - 《**思考整理學**》：最多東大生、京大生讀過的一本書！｜外山滋比古<br>
   從滑翔翼人與飛機人談起，重新整理自己的思考方式<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing)

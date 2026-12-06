@@ -22,6 +22,7 @@
 - [「ヴィスタの小さな声」: 読書の癖](https://www.vista.tw/ja/blog/vistas-little-voice-the-quirks-of)：さまざまな読書の癖と、本に線を引かない読書習慣について語る｜Vista Cheng（2022）
 - [「Vista's Little Voice」: Vista Reading 2022/1/2 - 2022/1/8](https://www.vista.tw/ja/blog/vistas-little-voice-vista-reading-122022-182022)：今週の読書：Notionでの人生管理術、複業の新世代、情報整理術｜Vista Cheng（2022）
 - [読書会を運営するにはどうすればよいですか？ まずは本の読み方から始めましょう](https://www.vista.tw/ja/blog/how-to-run-a-book-club)：精読、スライド、共有まで、一冊の本を案内して読書会を運営するコツを整理｜Vista Cheng（2021）
+- [「ビスタコクーンダイアリー」：開巻有益](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)：時間を五つの種類に分け、選ぶときに物事の優先順位をはっきりさせる｜Vista Cheng（2021）
 - [「ビスタコクーンダイアリー」：ビスタブッククラブ](https://www.vista.tw/ja/blog/vista-cocoon-diary-vista-book-club)：在宅勤務の期間に読書会や企業向け読書会を運営した経験を共有する｜Vista Cheng（2021）
 - [『ネットセレブ商品、美人は老けやすい』を読んだ：三リスの栄枯盛衰から、事業運営の戦略的転換点を考える](https://www.vista.tw/ja/blog/i-read-internet-celebrity-products-beauty)：三只松鼠の盛衰から、ネットで人気の商品を手がける企業の戦略的転換点を考える｜Vista Cheng（2021）
 - [オンラインコース「ゲーミフィケーションと行動デザイン：魅力を生み出すための8つの核となる力」：ゲーミフィケーションデザイン、知ることから実行することへを視聴しました](https://www.vista.tw/ja/blog/i-watched-the-online-course-gamification)：ゲーミフィケーションと行動デザインの講座で、動機の知識を実践に移す方法を紹介｜Vista Cheng（2020）

@@ -11,7 +11,7 @@
 2. [『ディープ・ワーク』（《Deep Work 深度工作力》）](https://www.vista.tw/ja/blog/recommended-sequence-of-deep-work-deep-work-self-improvement)：いちばん良い時間を、集中が必要な深い仕事に充てる
 3. [『マインドセットで勝つ』（《心態致勝》）](https://www.vista.tw/ja/blog/i-read-mindset-to-win-in)：成長マインドセットを育て、進歩を長く続ける
 
-全 80 冊。⭐ は管理者がまず読んでほしいと選んだ本で、内容の確かさと役立つ範囲の広さで選んでおり、投票や売上の順位ではありません。ほかは最新の感想の日付順です。
+全 79 冊。⭐ は管理者がまず読んでほしいと選んだ本で、内容の確かさと役立つ範囲の広さで選んでおり、投票や売上の順位ではありません。ほかは最新の感想の日付順です。
 
 - 『**成果思考**』（繁体字版：《成果思維》）｜リュ・ランド　⭐<br>
   まず相手が何を求めているかを確かめ、「終わった」を「うまくできた」に変える三つの習慣<br>
@@ -178,9 +178,6 @@
 - 『**内なるフォース：最高の人生を生きる9つの設定**』（繁体字版：《內在原力》）｜愛瑞克<br>
   内なる力を設定し直し、最高のバージョンの自分の人生を生きる<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vesta-cocoon-diaries-the-force-within)
-- 『**ヴィスタの巣ごもり日記**』（繁体字版：《維斯塔繭居日記》）<br>
-  時間を五つの種類に分け、選ぶときに物事の優先順位をはっきりさせる<br>
-  [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)
 - 『**思考の整理学**』（繁体字版：《思考整理學》）｜外山滋比古<br>
   グライダー人間と飛行機人間の話から、自分の考え方を整理し直す<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-thinking-and-organizing)

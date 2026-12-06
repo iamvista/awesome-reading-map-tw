@@ -52,7 +52,7 @@
 - 『**トラフィックプール**』（繁体字版：《流量池》）｜楊飛<br>
   既存の顧客から新たな顧客を広げ、低コストでトラフィックを獲得して成果につなげる<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/recommended-sequence-for-traffic-pool-to-2)
-- 『**蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ**』（繁体字版：《解謎蔦屋》）<br>
+- 『**蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ**』（繁体字版：《解謎蔦屋》）｜川島蓉子<br>
   蔦屋書店から顧客維持とユーザー運営を学び、スーパーユーザーに価値と地位を提供する<br>
   [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management)
 - 『**AIマーケティング**』（繁体字版：《AI行銷學》）｜ラスムス・ホウリンド、コリン・シアラー<br>

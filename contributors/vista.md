@@ -7,7 +7,7 @@
 
 **利益揭露**：分享者自己也是作者，個人著作見 https://www.vista.tw/books 。這些書不列入地圖的書架。
 
-## 讀書心得與推薦（288）
+## 讀書心得與推薦（287）
 
 ### 閱讀、筆記與學習方法
 
@@ -228,7 +228,6 @@
 - [《一流的人，都懂得如何做選擇》｜讀書心得](https://www.vista.tw/blog/vista-cocoon-diary-first-class-people-know)：大人無法全都要，學會取捨並選出成功率較高的選項（2021）
 - [《內在原力》｜讀書心得](https://www.vista.tw/blog/vesta-cocoon-diaries-the-force-within)：重新設定內在原力，活出最好的人生版本（2021）
 - [《原子時間》｜讀書心得](https://www.vista.tw/blog/vista-cocoon-diary-atomic-time)：善用下班後的晚間時段，展開斜槓的第二人生（2021）
-- [《維斯塔繭居日記》｜讀書心得](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)：把時間分成五種類型，幫你在選擇時看清事情的優先順序（2021）
 - [《思考整理學》｜讀書心得](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing)：從滑翔翼人與飛機人談起，重新整理自己的思考方式（2021）
 - [《駭客思維》｜讀書心得](https://www.vista.tw/blog/vestal-cocoon-diary-hacker-thinking)：用聰明的方法抓出生活中的不合理，優化自己的人生（2021）
 - [《不辦清單》｜讀書心得](https://www.vista.tw/blog/i-read-dont-do-list-the)：用減法思維丟掉待辦清單與世俗眼光，舒服地過自己的人生（2020）

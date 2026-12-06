@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 书名索引
 
-共 277 本，依书名笔画排列。想照主题找，请回[总览](README.md)挑书架。
+共 276 本，依书名笔画排列。想照主题找，请回[总览](README.md)挑书架。
 
 | 书名 | 作者 | 书架 | 心得 |
 |---|---|---|---|
@@ -207,7 +207,7 @@
 | 《新竹清华一甲子》 | 陈力俊 | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/hsinchu-tsinghua-sixty-years-book-review) |
 | 《新媒体行业写作与推广108招》 | 陈志红 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing) |
 | 《会沟通的同事有秘密》 ⭐ | 艾琳．麦高夫 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/colleague-communication-secrets-book-review) |
-| 《解谜茑屋》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
+| 《解谜茑屋》 | 川岛蓉子 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
 | 《贾伯斯的信件匣》 | 马克．米利安 | [人文、历史、传记与生活](shelves/10-humanities.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-jobs-letter-box) |
 | 《跟华尔街之狼学销售》 | 乔登．贝尔福 | [职场、沟通与职涯](shelves/05-career.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/three-things-learning-to-sales-with) |
 | 《跟着考霸记笔记》 | 碓井孝介 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-take-notes-with-the) |
@@ -225,7 +225,6 @@
 | 《算力时代》 | 王伯达 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/compute-age-book-review) |
 | 《精准提问的关键技巧》 ⭐ | 樋口裕一 | [职场、沟通与职涯](shelves/05-career.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/precision-questioning-skills-ai-era) |
 | 《精实创业》 | 艾瑞克・莱斯 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use)、[Vista Cheng・读书心得（2012）](https://www.vista.tw/blog/lean-entrepreneurship-a-good-book-for) |
-| 《维斯塔茧居日记》 |  | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading) |
 | 《网路让我们变笨？》 | 尼可拉斯．卡尔 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/is-the-internet-making-us-dumb) |
 | 《聚焦20%高密度工作力》 | 古川武士 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/focus-20-high-density-work) |
 | 《苍蝇效应》 | 伊娃・凡登布鲁克、提姆・登海尔 | [自我成长、习惯与心态](shelves/07-growth.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-fly-effect) |

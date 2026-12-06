@@ -22,6 +22,7 @@
 - [《Vista的小聲音》：讀書的怪癖](https://www.vista.tw/blog/vistas-little-voice-the-quirks-of)：聊聊讀書的各種怪癖，以及不在書上畫線的閱讀習慣｜Vista Cheng（2022）
 - [《Vista的小聲音》：Vista讀書 1/2/2022 - 1/8/2022](https://www.vista.tw/blog/vistas-little-voice-vista-reading-122022-182022)：本週讀書分享：Notion 人生管理術、多職新世代與資訊彙整術｜Vista Cheng（2022）
 - [讀書會該如何經營？先從如何導讀一本書開始](https://www.vista.tw/blog/how-to-run-a-book-club)：從精讀、簡報到分享，整理導讀一本書的經營讀書會心法｜Vista Cheng（2021）
+- [《維斯塔繭居日記》：開卷有益](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)：把時間分成五種類型，幫你在選擇時看清事情的優先順序｜Vista Cheng（2021）
 - [《維斯塔繭居日記》：Vista讀書會](https://www.vista.tw/blog/vista-cocoon-diary-vista-book-club)：分享在家工作期間經營讀書會與企業讀書會的經驗｜Vista Cheng（2021）
 - [我讀《網紅產品，紅顏易老》：從三隻松鼠的興衰，思考企業經營的戰略轉折點](https://www.vista.tw/blog/i-read-internet-celebrity-products-beauty)：從三隻松鼠的興衰，看網紅產品的企業經營戰略轉折點｜Vista Cheng（2021）
 - [我看《遊戲化與行為設計：創造吸引力八個核心動力》線上課程：遊戲化設計，從知道到做到](https://www.vista.tw/blog/i-watched-the-online-course-gamification)：說明遊戲化與行為設計課程如何把動機知識落實到實際應用｜Vista Cheng（2020）

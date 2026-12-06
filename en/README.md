@@ -14,7 +14,7 @@ Book reviews and forewords scattered across blog posts, arranged onto ten topic 
 The map started with the book reviews Vista Cheng has written over the years on [vista.tw](https://www.vista.tw/), and every reader and author who loves books is welcome to [recommend a book or share a review](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 topic shelves | 277 books | 288 reviews and picks | 1 contributor
+10 topic shelves | 276 books | 287 reviews and picks | 1 contributor
 <!-- END:stats -->
 
 ---
@@ -65,7 +65,7 @@ The map started with the book reviews Vista Cheng has written over the years on 
 - **[04 | Startups, One-Person Companies and Side Hustles](shelves/04-startup.md)** (51 books): You want to leave a single employer and run your own business, starting with a clear business model.
 - **[05 | Work, Communication and Career](shelves/05-career.md)** (78 books): You feel stuck at work, communication isn't flowing and the next step is unclear; you want to find your own path.
 - **[06 | Management, Leadership and Teams](shelves/06-leadership.md)** (19 books): You are leading people for the first time or your team isn't gelling; you want to learn to hire well and delegate.
-- **[07 | Personal Growth, Habits and Mindset](shelves/07-growth.md)** (80 books): You want to build good habits and manage your time and focus, so each day is a little better than the last.
+- **[07 | Personal Growth, Habits and Mindset](shelves/07-growth.md)** (79 books): You want to build good habits and manage your time and focus, so each day is a little better than the last.
 - **[08 | AI, Technology and Digital Trends](shelves/08-ai-tech.md)** (35 books): Technology moves too fast; you want to understand how AI and digital transformation affect work and industries.
 - **[09 | Business, Economics and Industry](shelves/09-business.md)** (57 books): You want to understand how companies make money and how industries change, and to build business judgment.
 - **[10 | Humanities, History, Biography and Life](shelves/10-humanities.md)** (25 books): Beyond work, history, people and life stories that open up a wider view of the world.

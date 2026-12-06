@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 出版社索引
 
-共 67 家出版社、244 本书，依收录本数排列。出版社资料取自心得原文，原文没写的再查博客来等书目确认；33 本还查不到，列在最后，欢迎[补正](CONTRIBUTING.md)。
+共 67 家出版社、244 本书，依收录本数排列。出版社资料取自心得原文，原文没写的再查博客来等书目确认；32 本还查不到，列在最后，欢迎[补正](CONTRIBUTING.md)。
 
 [天下杂志](#天下杂志)（29）｜[天下文化](#天下文化)（27）｜[商周出版](#商周出版)（22）｜[商业周刊](#商业周刊)（14）｜[经济新潮社](#经济新潮社)（11）｜[时报出版](#时报出版)（10）｜[远流](#远流)（10）｜[采实文化](#采实文化)（9）｜[布克文化](#布克文化)（6）｜[春天出版](#春天出版)（6）｜[三采](#三采)（5）｜[今周刊](#今周刊)（5）｜[大块文化](#大块文化)（4）｜[方智](#方智)（4）｜[究竟](#究竟)（4）｜[宝鼎出版](#宝鼎出版)（4）｜[大田出版](#大田出版)（3）｜[方言文化](#方言文化)（3）｜[先觉](#先觉)（3）｜[幸福文化](#幸福文化)（3）｜[金尉](#金尉)（3）｜[新乐园](#新乐园)（3）｜[大是文化](#大是文化)（2）｜[台湾东贩](#台湾东贩)（2）｜[平安文化](#平安文化)（2）｜[如何出版](#如何出版)（2）｜[法意资产管理](#法意资产管理)（2）｜[核果文化](#核果文化)（2）｜[格致文化](#格致文化)（2）｜[创意市集](#创意市集)（2）｜[漫游者文化](#漫游者文化)（2）｜[积木文化](#积木文化)（2）｜[PCuSER电脑人文化](#pcuser电脑人文化)（2）｜[一心文化](#一心文化)（1）｜[大乐文化](#大乐文化)（1）｜[中国生产力中心](#中国生产力中心)（1）｜[五南](#五南)（1）｜[天培](#天培)（1）｜[任性出版](#任性出版)（1）｜[好优文化](#好优文化)（1）｜[早安财经](#早安财经)（1）｜[有光文化](#有光文化)（1）｜[有鹿文化](#有鹿文化)（1）｜[自由之丘](#自由之丘)（1）｜[行人](#行人)（1）｜[利奇佳](#利奇佳)（1）｜[易富文化](#易富文化)（1）｜[皇冠文化](#皇冠文化)（1）｜[悦知文化](#悦知文化)（1）｜[真文化](#真文化)（1）｜[财经传讯](#财经传讯)（1）｜[高等教育](#高等教育)（1）｜[推文社](#推文社)（1）｜[晨星](#晨星)（1）｜[毕方文化](#毕方文化)（1）｜[野人文化](#野人文化)（1）｜[博硕文化](#博硕文化)（1）｜[圆神](#圆神)（1）｜[碁峰](#碁峰)（1）｜[境好出版](#境好出版)（1）｜[旗标](#旗标)（1）｜[说故事管理顾问](#说故事管理顾问)（1）｜[写乐文化](#写乐文化)（1）｜[乐金文化](#乐金文化)（1）｜[橡实文化](#橡实文化)（1）｜[猫头鹰](#猫头鹰)（1）｜[联经](#联经)（1）
 
@@ -742,12 +742,11 @@
 | 《设计舒适的家》 | Flora | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-designing-a-comfortable-home) |
 | 《超成功钢琴教室行销大全》 | 藤拓弘 | [行销、品牌与社群](shelves/03-marketing.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-super-successful-piano-classroom) |
 | 《新媒体行业写作与推广108招》 | 陈志红 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing) |
-| 《解谜茑屋》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
+| 《解谜茑屋》 | 川岛蓉子 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
 | 《跟着考霸记笔记》 | 碓井孝介 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-take-notes-with-the) |
 | 《电商 Zero to One》 | 刘家升 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watched-e-commerce-zero-to-one-from-0-to) |
 | 《电脑玩物站长的笔记思考术》 | Esor | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique) |
 | 《梦想成真！唤醒你的手作魂》 | 田中正志 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening) |
-| 《维斯塔茧居日记》 |  | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading) |
 | 《蜻蜓效应》 | 珍妮佛．艾克、安迪．史密斯 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
 | 《复业时代来了》 | Daniel DiPiazza | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
 | 《学校不会教的人生阅读课》 | 宋怡慧 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/life-reading-ai-era) |

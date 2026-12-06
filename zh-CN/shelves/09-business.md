@@ -56,7 +56,7 @@
 - 《**The Model**》｜福田康隆<br>
   拆解日本 B2B 销售分工与成长流程，让业绩不再靠运气<br>
   [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck)
-- 《**解谜茑屋**》：TSUTAYA的未来生活提案实验所<br>
+- 《**解谜茑屋**》：TSUTAYA的未来生活提案实验所｜川岛蓉子<br>
   从茑屋书店学留存与用户经营，替超级用户创造价值与地位<br>
   [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management)
 - 《**DEALS 交易力**》：从商业合约设计到并购谈判的8堂实战课｜麦克・克劳斯纳、古汉・苏布拉曼尼安<br>

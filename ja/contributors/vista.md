@@ -7,7 +7,7 @@
 
 **利益開示**：この投稿者は著者でもあります。本人の著作は https://www.vista.tw/books にあり、本棚には載せていません。
 
-## 読書感想とおすすめ（288）
+## 読書感想とおすすめ（287）
 
 ### 読書、ノート、学び方
 
@@ -228,7 +228,6 @@
 - [『一流の人は選び方を知っている』（《一流的人，都懂得如何做選擇》）｜読書感想](https://www.vista.tw/ja/blog/vista-cocoon-diary-first-class-people-know)：大人はすべてを手に入れられない。取捨選択を学び、成功率の高い選択肢を選ぶ（2021）
 - [『内なるフォース：最高の人生を生きる9つの設定』（《內在原力》）｜読書感想](https://www.vista.tw/ja/blog/vesta-cocoon-diaries-the-force-within)：内なる力を設定し直し、最高のバージョンの自分の人生を生きる（2021）
 - [『アトミック・タイム：奇跡の夜4時間』（《原子時間》）｜読書感想](https://www.vista.tw/ja/blog/vista-cocoon-diary-atomic-time)：退勤後の夜の時間をうまく使い、複数の肩書きを持つ第二の人生を始める（2021）
-- [『ヴィスタの巣ごもり日記』（《維斯塔繭居日記》）｜読書感想](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)：時間を五つの種類に分け、選ぶときに物事の優先順位をはっきりさせる（2021）
 - [『思考の整理学』（《思考整理學》）｜読書感想](https://www.vista.tw/ja/blog/vista-cocoon-diary-thinking-and-organizing)：グライダー人間と飛行機人間の話から、自分の考え方を整理し直す（2021）
 - [『ハッカー思考』（《駭客思維》）｜読書感想](https://www.vista.tw/ja/blog/vestal-cocoon-diary-hacker-thinking)：賢い方法で生活の中の不合理を見つけ出し、自分の人生を最適化する（2021）
 - [『やらないことリスト』（《不辦清單》）｜読書感想](https://www.vista.tw/ja/blog/i-read-dont-do-list-the)：引き算の発想でやることリストと世間の目を手放し、心地よく自分の人生を生きる（2020）

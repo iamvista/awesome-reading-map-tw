@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 作者索引
 
-共 294 位作者、275 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。2 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
+共 295 位作者、276 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。0 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
 
 | 作者 | 书 |
 |---|---|
@@ -11,6 +11,7 @@
 | 小约瑟夫．雷格尔 | [《骇客思维》](https://www.vista.tw/blog/vestal-cocoon-diary-hacker-thinking) |
 | 山姆・理查德 | [《找到你的甜蜜点》](https://www.vista.tw/blog/find-your-sweet-spot) |
 | 川上彻也 | [《逼人买到剁手指的77个文案促购技巧》](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips) |
+| 川岛蓉子 | [《解谜茑屋》](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
 | 中村慎吾 | [《向不容出错、最会管理风险的NASA学决策》](https://www.vista.tw/blog/recommended-preface-to-learn-decision-making-from) |
 | 丹・诺理斯 | [《为什么粉丝都不理我？》](https://www.vista.tw/blog/why-are-my-fans-ignoring-me-2) |
 | 丹尼尔・品克 | [《什么时候是好时候》](https://www.vista.tw/blog/recommended-preface-to-when-is-a) |
@@ -299,8 +300,3 @@
 | Penny | [《用AI打造素人影响力》](https://www.vista.tw/blog/using-ai-to-create-amateur-influence) |
 | pha | [《不办清单》](https://www.vista.tw/blog/i-read-dont-do-list-the) |
 | Xdite | [《闪电式开发》](https://www.vista.tw/blog/reading-and-listening-experience-of-lightning) |
-
-## 作者待补
-
-- [《解谜茑屋》](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management)
-- [《维斯塔茧居日记》](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)

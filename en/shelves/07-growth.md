@@ -11,7 +11,7 @@
 2. [*Deep Work* (《Deep Work 深度工作力》)](https://www.vista.tw/en/blog/recommended-sequence-of-deep-work-deep-work-self-improvement): Save your best hours for deep, focused work
 3. [*Mindset: The New Psychology of Success* (《心態致勝》)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in): Build a growth mindset so progress lasts
 
-80 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
+79 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Outcome Thinking: Plan Backward from Goals and Raise Performance with Eight Work Systems*** (《成果思維》) · Ryu Rang-do ⭐<br>
   Ask what the other person wants first; three work habits that turn done into done well<br>
@@ -178,9 +178,6 @@
 - ***The Force Within: Nine Settings for Your Best Life*** (《內在原力》) · Eric<br>
   Reset your inner force and live the best version of your life<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vesta-cocoon-diaries-the-force-within)
-- ***Vista's Stay-at-Home Diary*** (《維斯塔繭居日記》)<br>
-  Sorting your time into five types helps you see priorities clearly when making choices<br>
-  [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/diary-of-the-vesta-cocoon-reading)
 - ***The Art of Organizing Your Thinking*** (《思考整理學》) · Shigehiko Toyama<br>
   Rethink how you think, starting from the contrast between glider people and airplane people<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vista-cocoon-diary-thinking-and-organizing)

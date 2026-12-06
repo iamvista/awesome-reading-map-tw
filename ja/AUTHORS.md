@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 著者別索引
 
-著者 293 人、275 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 2 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
+著者 294 人、276 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 0 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
 
 | 著者 | 本 |
 |---|---|
@@ -206,6 +206,7 @@
 | 税所弘 | [『朝型人間の新しい生活術』（《晨型人的新生活實踐術》）](https://www.vista.tw/ja/blog/recommended-preface-to-new-life-practices) |
 | 石田淳 | [『40歳を過ぎても「会社に欠かせない人材」であるための学びの技術』（《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》）](https://www.vista.tw/ja/blog/i-read-creating-learning-technologies-for) |
 | 川上徹也 | [『思わず買いすぎてしまう77のコピー術』（《逼人買到剁手指的77個文案促購技巧》）](https://www.vista.tw/ja/blog/recommended-preface-to-77-copywriting-tips) |
+| 川島蓉子 | [『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management) |
 | 宋怡慧 | [『学校では教えてくれない人生の読書の授業』（《學校不會教的人生閱讀課》）](https://www.vista.tw/ja/blog/life-reading-ai-era)、[『光のある教室』（《有光教室》）](https://www.vista.tw/ja/blog/light-classroom-book-review) |
 | 孫路弘 | [『AI時代の価値ある人脈術』（《AI 時代的高價值人脈學》）](https://www.vista.tw/ja/blog/ai-era-high-value-networking) |
 | 村山由紀子 | [『うっかり5キロ減！野菜でつくるなんちゃって麺49品』（《不小心就少了5公斤！49道蔬菜做的偽麵條料理》）](https://www.vista.tw/ja/blog/i-watched-accidentally-lost-5-kilograms) |
@@ -298,8 +299,3 @@
 | 黃春木 | [『高次の読解と思考』（《高層次閱讀與思考》）](https://www.vista.tw/ja/blog/vista-cocoon-diary-advanced-reading-and) ⭐ |
 | 黃日燦 | [『企業創生3：台湾の新たなレース』（《企業創生3．台灣新賽道》）](https://www.vista.tw/ja/blog/enterprise-creation-new-track) |
 | 黃樂仁 | [『意図的な直感』（《刻意直覺》）](https://www.vista.tw/ja/blog/deliberate-intuition-review) |
-
-## 著者不明
-
-- [『ヴィスタの巣ごもり日記』（《維斯塔繭居日記》）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)
-- [『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management)

@@ -244,13 +244,6 @@
     ]
   },
   {
-    "id": "diary-of-the-vesta-cocoon-reading",
-    "title": "維斯塔繭居日記",
-    "shelves": [
-      "growth"
-    ]
-  },
-  {
     "id": "digital-complications-is-google-making-us",
     "title": "數位併發症",
     "subtitle": "Google把我們變笨了嗎？",
@@ -2760,6 +2753,7 @@
     "id": "tsutaya-bookstore-taught-me-user-management",
     "title": "解謎蔦屋",
     "subtitle": "TSUTAYA的未來生活提案實驗所",
+    "author": "川島蓉子",
     "shelves": [
       "marketing",
       "business"

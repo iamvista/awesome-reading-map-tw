@@ -58,7 +58,7 @@
 - ***The Model*** (《The Model》) · Yasutaka Fukuda<br>
   Breaks down Japan's B2B sales division of labor and growth process so results don't depend on luck<br>
   [Vista Cheng・Book club notes (2025)](https://www.vista.tw/en/blog/sales-no-longer-rely-on-luck)
-- ***Decoding Tsutaya: TSUTAYA's Lab for Future Lifestyles*** (《解謎蔦屋》)<br>
+- ***Decoding Tsutaya: TSUTAYA's Lab for Future Lifestyles*** (《解謎蔦屋》) · Yoko Kawashima<br>
   Learn retention and user management from Tsutaya, creating value and status for super users<br>
   [Vista Cheng・Book club notes (2025)](https://www.vista.tw/en/blog/tsutaya-bookstore-taught-me-user-management)
 - ***DEALS: Eight Practical Lessons from Contract Design to M&A Negotiation*** (《DEALS 交易力》) · Michael Klausner, Guhan Subramanian<br>

@@ -1,7 +1,7 @@
 <!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
 # 出版社索引
 
-共 67 家出版社、244 本書，依收錄本數排列。出版社資料取自心得原文，原文沒寫的再查博客來等書目確認；33 本還查不到，列在最後，歡迎[補正](CONTRIBUTING.md)。
+共 67 家出版社、244 本書，依收錄本數排列。出版社資料取自心得原文，原文沒寫的再查博客來等書目確認；32 本還查不到，列在最後，歡迎[補正](CONTRIBUTING.md)。
 
 [天下雜誌](#天下雜誌)（29）｜[天下文化](#天下文化)（27）｜[商周出版](#商周出版)（22）｜[商業周刊](#商業周刊)（14）｜[經濟新潮社](#經濟新潮社)（11）｜[時報出版](#時報出版)（10）｜[遠流](#遠流)（10）｜[采實文化](#采實文化)（9）｜[布克文化](#布克文化)（6）｜[春天出版](#春天出版)（6）｜[三采](#三采)（5）｜[今周刊](#今周刊)（5）｜[大塊文化](#大塊文化)（4）｜[方智](#方智)（4）｜[究竟](#究竟)（4）｜[寶鼎出版](#寶鼎出版)（4）｜[大田出版](#大田出版)（3）｜[方言文化](#方言文化)（3）｜[先覺](#先覺)（3）｜[幸福文化](#幸福文化)（3）｜[金尉](#金尉)（3）｜[新樂園](#新樂園)（3）｜[大是文化](#大是文化)（2）｜[台灣東販](#台灣東販)（2）｜[平安文化](#平安文化)（2）｜[如何出版](#如何出版)（2）｜[法意資產管理](#法意資產管理)（2）｜[核果文化](#核果文化)（2）｜[格致文化](#格致文化)（2）｜[創意市集](#創意市集)（2）｜[漫遊者文化](#漫遊者文化)（2）｜[積木文化](#積木文化)（2）｜[PCuSER電腦人文化](#pcuser電腦人文化)（2）｜[一心文化](#一心文化)（1）｜[大樂文化](#大樂文化)（1）｜[中國生產力中心](#中國生產力中心)（1）｜[五南](#五南)（1）｜[天培](#天培)（1）｜[任性出版](#任性出版)（1）｜[好優文化](#好優文化)（1）｜[早安財經](#早安財經)（1）｜[有光文化](#有光文化)（1）｜[有鹿文化](#有鹿文化)（1）｜[自由之丘](#自由之丘)（1）｜[行人](#行人)（1）｜[利奇佳](#利奇佳)（1）｜[易富文化](#易富文化)（1）｜[皇冠文化](#皇冠文化)（1）｜[悅知文化](#悅知文化)（1）｜[真文化](#真文化)（1）｜[財經傳訊](#財經傳訊)（1）｜[高等教育](#高等教育)（1）｜[推文社](#推文社)（1）｜[晨星](#晨星)（1）｜[畢方文化](#畢方文化)（1）｜[野人文化](#野人文化)（1）｜[博碩文化](#博碩文化)（1）｜[圓神](#圓神)（1）｜[碁峯](#碁峯)（1）｜[境好出版](#境好出版)（1）｜[旗標](#旗標)（1）｜[說故事管理顧問](#說故事管理顧問)（1）｜[寫樂文化](#寫樂文化)（1）｜[樂金文化](#樂金文化)（1）｜[橡實文化](#橡實文化)（1）｜[貓頭鷹](#貓頭鷹)（1）｜[聯經](#聯經)（1）
 
@@ -742,12 +742,11 @@
 | 《設計舒適的家》 | Flora | [人文、歷史、傳記與生活](shelves/10-humanities.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-read-designing-a-comfortable-home) |
 | 《超成功鋼琴教室行銷大全》 | 藤拓弘 | [行銷、品牌與社群](shelves/03-marketing.md)、[創業、一人公司與斜槓](shelves/04-startup.md) | [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-super-successful-piano-classroom) |
 | 《新媒體行業寫作與推廣108招》 | 陳志紅 | [寫作、文案與內容創作](shelves/02-writing.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing) |
-| 《解謎蔦屋》 |  | [行銷、品牌與社群](shelves/03-marketing.md)、[商業、經濟與產業](shelves/09-business.md) | [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
+| 《解謎蔦屋》 | 川島蓉子 | [行銷、品牌與社群](shelves/03-marketing.md)、[商業、經濟與產業](shelves/09-business.md) | [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
 | 《跟著考霸記筆記》 | 碓井孝介 | [閱讀、筆記與學習方法](shelves/01-reading.md) | [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/i-read-take-notes-with-the) |
 | 《電商 Zero to One》 | 劉家昇 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watched-e-commerce-zero-to-one-from-0-to) |
 | 《電腦玩物站長的筆記思考術》 | Esor | [閱讀、筆記與學習方法](shelves/01-reading.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique) |
 | 《夢想成真！喚醒你的手作魂》 | 田中正志 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening) |
-| 《維斯塔繭居日記》 |  | [自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading) |
 | 《蜻蜓效應》 | 珍妮佛．艾克、安迪．史密斯 | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
 | 《複業時代來了》 | Daniel DiPiazza | [創業、一人公司與斜槓](shelves/04-startup.md)、[職場、溝通與職涯](shelves/05-career.md) | [Vista Cheng・讀書心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
 | 《學校不會教的人生閱讀課》 | 宋怡慧 | [閱讀、筆記與學習方法](shelves/01-reading.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/life-reading-ai-era) |

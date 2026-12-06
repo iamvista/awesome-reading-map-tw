@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 出版社別索引
 
-台湾の出版社 67 社、244 冊を掲載冊数の多い順に並べています。出版社名は中国語のまま表記しています。出版社は感想の本文から、本文にない場合は博客來などの書誌で確認しました。まだ分からない 33 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
+台湾の出版社 67 社、244 冊を掲載冊数の多い順に並べています。出版社名は中国語のまま表記しています。出版社は感想の本文から、本文にない場合は博客來などの書誌で確認しました。まだ分からない 32 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
 
 [天下雜誌](#天下雜誌)（29）｜[天下文化](#天下文化)（27）｜[商周出版](#商周出版)（22）｜[商業周刊](#商業周刊)（14）｜[經濟新潮社](#經濟新潮社)（11）｜[時報出版](#時報出版)（10）｜[遠流](#遠流)（10）｜[采實文化](#采實文化)（9）｜[布克文化](#布克文化)（6）｜[春天出版](#春天出版)（6）｜[三采](#三采)（5）｜[今周刊](#今周刊)（5）｜[大塊文化](#大塊文化)（4）｜[方智](#方智)（4）｜[究竟](#究竟)（4）｜[寶鼎出版](#寶鼎出版)（4）｜[大田出版](#大田出版)（3）｜[方言文化](#方言文化)（3）｜[先覺](#先覺)（3）｜[幸福文化](#幸福文化)（3）｜[金尉](#金尉)（3）｜[新樂園](#新樂園)（3）｜[大是文化](#大是文化)（2）｜[台灣東販](#台灣東販)（2）｜[平安文化](#平安文化)（2）｜[如何出版](#如何出版)（2）｜[法意資產管理](#法意資產管理)（2）｜[核果文化](#核果文化)（2）｜[格致文化](#格致文化)（2）｜[創意市集](#創意市集)（2）｜[漫遊者文化](#漫遊者文化)（2）｜[積木文化](#積木文化)（2）｜[PCuSER電腦人文化](#pcuser電腦人文化)（2）｜[一心文化](#一心文化)（1）｜[大樂文化](#大樂文化)（1）｜[中國生產力中心](#中國生產力中心)（1）｜[五南](#五南)（1）｜[天培](#天培)（1）｜[任性出版](#任性出版)（1）｜[好優文化](#好優文化)（1）｜[早安財經](#早安財經)（1）｜[有光文化](#有光文化)（1）｜[有鹿文化](#有鹿文化)（1）｜[自由之丘](#自由之丘)（1）｜[行人](#行人)（1）｜[利奇佳](#利奇佳)（1）｜[易富文化](#易富文化)（1）｜[皇冠文化](#皇冠文化)（1）｜[悅知文化](#悅知文化)（1）｜[真文化](#真文化)（1）｜[財經傳訊](#財經傳訊)（1）｜[高等教育](#高等教育)（1）｜[推文社](#推文社)（1）｜[晨星](#晨星)（1）｜[畢方文化](#畢方文化)（1）｜[野人文化](#野人文化)（1）｜[博碩文化](#博碩文化)（1）｜[圓神](#圓神)（1）｜[碁峯](#碁峯)（1）｜[境好出版](#境好出版)（1）｜[旗標](#旗標)（1）｜[說故事管理顧問](#說故事管理顧問)（1）｜[寫樂文化](#寫樂文化)（1）｜[樂金文化](#樂金文化)（1）｜[橡實文化](#橡實文化)（1）｜[貓頭鷹](#貓頭鷹)（1）｜[聯經](#聯經)（1）
 
@@ -726,7 +726,6 @@
 | 『EC Zero to One：0から1へ』（《電商 Zero to One》） | 劉家昇 | [起業、一人会社、複業](shelves/04-startup.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-watched-e-commerce-zero-to-one-from-0-to) |
 | 『LINEスタンプで月30万元』（《用LINE貼圖月入30萬！下載率NO.1的香蕉人角色經濟必勝技》） | 楊劍雄 | [起業、一人会社、複業](shelves/04-startup.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・推薦文（2015）](https://www.vista.tw/ja/blog/earn-300000-per-month-with-line) |
 | 『The Model』（《The Model》） | 福田康隆 | [ビジネス、経済、産業](shelves/09-business.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck) |
-| 『ヴィスタの巣ごもり日記』（《維斯塔繭居日記》） |  | [自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading) |
 | 『うっかり5キロ減！野菜でつくるなんちゃって麺49品』（《不小心就少了5公斤！49道蔬菜做的偽麵條料理》） | 村山由紀子 | [人文、歴史、伝記、暮らし](shelves/10-humanities.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-watched-accidentally-lost-5-kilograms) |
 | 『コミュニティ効果：小さな輪が世界を変える』（《社群效應》） | ポール・アダムス | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・推薦文（2012）](https://www.vista.tw/ja/blog/recommended-preface-to-community-effect-when) |
 | 『スーパーアウトプット！黄金の出力術』（《Super Output！黃金輸出術》） | 成毛眞 | [読書、ノート、学び方](shelves/01-reading.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/i-watch-super-output-gold-output-technique) |
@@ -748,7 +747,7 @@
 | 『人を見抜く力』（《識人之明》） | リチャード・デービス | [マネジメント、リーダーシップ、チーム](shelves/06-leadership.md)、[職場、コミュニケーション、キャリア](shelves/05-career.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/good-judgment-book-review) |
 | 『大人気サイトをすばやくつくる』（《快速打造超人氣網站》） | ステファニー・ダイアモンド | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書感想（2015）](https://www.vista.tw/ja/blog/quickly-build-a-super-popular-website) |
 | 『大成功するピアノ教室のマーケティング大全』（《超成功鋼琴教室行銷大全》） | 藤拓弘 | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[起業、一人会社、複業](shelves/04-startup.md) | [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-super-successful-piano-classroom) |
-| 『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》） |  | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management) |
+| 『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》） | 川島蓉子 | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management) |
 | 『複業の時代が来た』（《複業時代來了》） | ダニエル・ディピアッツァ | [起業、一人会社、複業](shelves/04-startup.md)、[職場、コミュニケーション、キャリア](shelves/05-career.md) | [Vista Cheng・読書感想（2023）](https://www.vista.tw/ja/blog/i-watched-the-era-of-resumption) |
 | 『複業人の13の小さな習慣』（《斜槓族的13個原子習慣》） | 王俊凱ほか | [起業、一人会社、複業](shelves/04-startup.md)、[自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・講演・インタビュー（2021）](https://www.vista.tw/ja/blog/the-13-atomic-habits-of-the) |
 | 『物語の弧』（《敘事弧》） | ジャック・ハート | [ライティング、コピー、コンテンツ制作](shelves/02-writing.md) | [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-narrative-arc-pulitzer-prize) |

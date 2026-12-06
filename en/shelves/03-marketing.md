@@ -52,7 +52,7 @@
 - ***The Traffic Pool*** (《流量池》) · Yang Fei<br>
   Grow from your existing base and link high-frequency touchpoints to win and convert traffic at lower cost<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/recommended-sequence-for-traffic-pool-to-2)
-- ***Decoding Tsutaya: TSUTAYA's Lab for Future Lifestyles*** (《解謎蔦屋》)<br>
+- ***Decoding Tsutaya: TSUTAYA's Lab for Future Lifestyles*** (《解謎蔦屋》) · Yoko Kawashima<br>
   Learn retention and user management from Tsutaya, creating value and status for super users<br>
   [Vista Cheng・Book club notes (2025)](https://www.vista.tw/en/blog/tsutaya-bookstore-taught-me-user-management)
 - ***Make It All About Me: Leveraging Omnichannel and AI for Marketing Success*** (《AI行銷學》) · Rasmus Houlind, Colin Shearer<br>

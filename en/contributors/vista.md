@@ -7,7 +7,7 @@ Professional trainer, author and editor of the Vista Newsletter. He has shared b
 
 **Disclosure**: this contributor is also an author; their own books are listed at https://www.vista.tw/books and are not placed on the shelves.
 
-## Reviews and picks (288)
+## Reviews and picks (287)
 
 ### Reading, Note-Taking and Learning
 
@@ -228,7 +228,6 @@ Professional trainer, author and editor of the Vista Newsletter. He has shared b
 - [*Top Performers Know How to Choose* (《一流的人，都懂得如何做選擇》) | Review](https://www.vista.tw/en/blog/vista-cocoon-diary-first-class-people-know): Adults can't have it all; learn to make trade-offs and pick the options with better odds of success (2021)
 - [*The Force Within: Nine Settings for Your Best Life* (《內在原力》) | Review](https://www.vista.tw/en/blog/vesta-cocoon-diaries-the-force-within): Reset your inner force and live the best version of your life (2021)
 - [*Atomic Time: Four Miraculous Evening Hours That Doubled My Income* (《原子時間》) | Review](https://www.vista.tw/en/blog/vista-cocoon-diary-atomic-time): Make use of your evening hours after work to start a second life on the side (2021)
-- [*Vista's Stay-at-Home Diary* (《維斯塔繭居日記》) | Review](https://www.vista.tw/en/blog/diary-of-the-vesta-cocoon-reading): Sorting your time into five types helps you see priorities clearly when making choices (2021)
 - [*The Art of Organizing Your Thinking* (《思考整理學》) | Review](https://www.vista.tw/en/blog/vista-cocoon-diary-thinking-and-organizing): Rethink how you think, starting from the contrast between glider people and airplane people (2021)
 - [*Hacker Thinking: Spot What Doesn't Make Sense and Optimize Your Life* (《駭客思維》) | Review](https://www.vista.tw/en/blog/vestal-cocoon-diary-hacker-thinking): Smart ways to spot what doesn't make sense in daily life and optimize your own (2021)
 - [*The Not-To-Do List: The Least Inspirational Philosophy Book Ever* (《不辦清單》) | Review](https://www.vista.tw/en/blog/i-read-dont-do-list-the): Use subtraction to drop to-do lists and social expectations, and live comfortably on your own terms (2020)

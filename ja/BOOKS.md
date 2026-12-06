@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 書名索引
 
-全 277 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
+全 276 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
 
 | 書名 | 著者 | 本棚 | 感想 |
 |---|---|---|---|
@@ -48,7 +48,6 @@
 | 『いつがよいタイミングか』（《什麼時候是好時候》） | ダニエル・ピンク | [自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-when-is-a) |
 | 『インスタグラマーの成功術』（《IG玩家成功術》） | ヘンリー・キャロル | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-sequence-of-ig-player-success-1) |
 | 『インターネットは私たちを愚かにするのか』（《網路讓我們變笨？》） | ニコラス・カー | [AI、テクノロジー、デジタルトレンド](shelves/08-ai-tech.md)、[読書、ノート、学び方](shelves/01-reading.md) | [Vista Cheng・読書感想（2015）](https://www.vista.tw/ja/blog/is-the-internet-making-us-dumb) |
-| 『ヴィスタの巣ごもり日記』（《維斯塔繭居日記》） |  | [自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading) |
 | 『ウォール街のウルフに学ぶセールス』（《跟華爾街之狼學銷售》） | ジョーダン・ベルフォート | [職場、コミュニケーション、キャリア](shelves/05-career.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/three-things-learning-to-sales-with) |
 | 『うちのオフィスには誰もいない！』（《我們辦公室沒有人！》） | 權自強 | [マネジメント、リーダーシップ、チーム](shelves/06-leadership.md) | [Vista Cheng・推薦文（2015）](https://www.vista.tw/ja/blog/there-is-no-one-in-our) |
 | 『うっかり5キロ減！野菜でつくるなんちゃって麺49品』（《不小心就少了5公斤！49道蔬菜做的偽麵條料理》） | 村山由紀子 | [人文、歴史、伝記、暮らし](shelves/10-humanities.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-watched-accidentally-lost-5-kilograms) |
@@ -242,7 +241,7 @@
 | 『朝型人間の新しい生活術』（《晨型人的新生活實踐術》） | 税所弘 | [自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-new-life-practices) |
 | 『超速ライティング』（《超速寫作》） | 呂白 | [ライティング、コピー、コンテンツ制作](shelves/02-writing.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/super-speed-writing-write-heart-breaking-key) |
 | 『陳日新のストーリーテリング・マーケティング』（《陳日新說故事行銷》） | 陳日新 | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[ライティング、コピー、コンテンツ制作](shelves/02-writing.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/reading-experience-of-storytelling-marketing-by) |
-| 『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》） |  | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management) |
+| 『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》） | 川島蓉子 | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management) |
 | 『低リスク起業』（《低風險創業》） | 樊登 | [起業、一人会社、複業](shelves/04-startup.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/low-risk-startup-system) |
 | 『土地が富を支配する』（《土地制富》） | マイク・バード | [ビジネス、経済、産業](shelves/09-business.md)、[人文、歴史、伝記、暮らし](shelves/10-humanities.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/land-trap-wealth-distribution) |
 | 『投資でいちばん大事なこと』（《投資最重要的事》） | ハワード・マークス | [ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書感想（2017）](https://www.vista.tw/ja/blog/reading-experience-of-the-most-important) |

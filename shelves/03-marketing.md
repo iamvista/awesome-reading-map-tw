@@ -50,7 +50,7 @@
 - 《**流量池**》｜楊飛<br>
   從存量找增量、高頻帶高頻，學會用較低成本獲取並轉化流量<br>
   [Vista Cheng・推薦序（2025）](https://www.vista.tw/blog/recommended-sequence-for-traffic-pool-to-2)
-- 《**解謎蔦屋**》：TSUTAYA的未來生活提案實驗所<br>
+- 《**解謎蔦屋**》：TSUTAYA的未來生活提案實驗所｜川島蓉子<br>
   從蔦屋書店學留存與用戶經營，替超級用戶創造價值與地位<br>
   [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management)
 - 《**AI行銷學**》｜拉斯穆斯．賀林、科林．謝爾<br>

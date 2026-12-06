@@ -50,7 +50,7 @@
 - 《**流量池**》｜杨飞<br>
   从存量找增量、高频带高频，学会用较低成本获取并转化流量<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-sequence-for-traffic-pool-to-2)
-- 《**解谜茑屋**》：TSUTAYA的未来生活提案实验所<br>
+- 《**解谜茑屋**》：TSUTAYA的未来生活提案实验所｜川岛蓉子<br>
   从茑屋书店学留存与用户经营，替超级用户创造价值与地位<br>
   [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management)
 - 《**AI行销学**》｜拉斯穆斯．贺林、科林．谢尔<br>
