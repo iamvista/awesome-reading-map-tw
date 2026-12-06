@@ -1,0 +1,2882 @@
+[
+  {
+    "book": "a-brief-discussion-on-consumer-insights",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights",
+    "url_en": "https://www.vista.tw/en/blog/a-brief-discussion-on-consumer-insights",
+    "url_ja": "https://www.vista.tw/ja/blog/a-brief-discussion-on-consumer-insights",
+    "date": "2018-02-23",
+    "summary": "從目標受眾到人物誌，整理內容產製前必做的消費者洞察"
+  },
+  {
+    "book": "a-calendar-used-by-top-business",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/a-calendar-used-by-top-business",
+    "url_en": "https://www.vista.tw/en/blog/a-calendar-used-by-top-business",
+    "url_ja": "https://www.vista.tw/ja/blog/a-calendar-used-by-top-business",
+    "date": "2018-07-14",
+    "summary": "整理六十六項行事曆與筆記技巧，讓記錄成為職場的第二大腦"
+  },
+  {
+    "book": "advertising-monetization-recommended-preface-an-engaging",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/advertising-monetization-recommended-preface-an-engaging",
+    "url_en": "https://www.vista.tw/en/blog/advertising-monetization-recommended-preface-an-engaging",
+    "url_ja": "https://www.vista.tw/ja/blog/advertising-monetization-recommended-preface-an-engaging",
+    "date": "2024-02-03",
+    "summary": "數位行銷人案頭必備，從心理學角度理解廣告為何有效"
+  },
+  {
+    "book": "ai-changes-your-customers-radio",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/ai-changes-your-customers",
+    "url_en": "https://www.vista.tw/en/blog/ai-changes-your-customers",
+    "url_ja": "https://www.vista.tw/ja/blog/ai-changes-your-customers",
+    "date": "2026-07-12",
+    "summary": "客戶改問 AI 之後，行銷人該如何重新佈局內容與品牌"
+  },
+  {
+    "book": "ai-changes-your-customers-radio",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/ai-changes-your-customers-radio",
+    "url_en": "https://www.vista.tw/en/blog/ai-changes-your-customers-radio",
+    "url_ja": "https://www.vista.tw/ja/blog/ai-changes-your-customers-radio",
+    "date": "2026-08-20",
+    "summary": "電臺導讀 AI 如何改變客戶找答案的方式，行銷人該怎麼調整"
+  },
+  {
+    "book": "ai-era-high-value-networking",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/ai-era-high-value-networking",
+    "url_en": "https://www.vista.tw/en/blog/ai-era-high-value-networking",
+    "url_ja": "https://www.vista.tw/ja/blog/ai-era-high-value-networking",
+    "date": "2026-07-13",
+    "summary": "先成為別人的貴人，再用 AI 提升連結力，建立真正有價值的人脈"
+  },
+  {
+    "book": "ai-era-one-person-company-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/ai-era-one-person-company-book-review",
+    "url_en": "https://www.vista.tw/en/blog/ai-era-one-person-company-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/ai-era-one-person-company-book-review",
+    "date": "2026-03-17",
+    "summary": "用低風險、小成本的方式，借力 AI 開啟一人公司的創業路"
+  },
+  {
+    "book": "ai-presentation-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/ai-presentation-book-review",
+    "url_en": "https://www.vista.tw/en/blog/ai-presentation-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/ai-presentation-book-review",
+    "date": "2026-01-26",
+    "summary": "把簡報拆成五個階段，教你串接 AI 工具建立完整工作流程"
+  },
+  {
+    "book": "altruistic-passbook-accumulate-every-day-and",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/altruistic-passbook-accumulate-every-day-and",
+    "url_en": "https://www.vista.tw/en/blog/altruistic-passbook-accumulate-every-day-and",
+    "url_ja": "https://www.vista.tw/ja/blog/altruistic-passbook-accumulate-every-day-and",
+    "date": "2020-04-24",
+    "summary": "從利他出發累積人際善意，讓給出去的終究回到自己身上"
+  },
+  {
+    "book": "amazon-2022-bezos-strategic-blueprint-for",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/amazon-2022-bezos-strategic-blueprint-for",
+    "url_en": "https://www.vista.tw/en/blog/amazon-2022-bezos-strategic-blueprint-for",
+    "url_ja": "https://www.vista.tw/ja/blog/amazon-2022-bezos-strategic-blueprint-for",
+    "date": "2020-04-30",
+    "summary": "拆解亞馬遜的商業模式與新技術布局，看懂這家巨擘的策略"
+  },
+  {
+    "book": "apple-vs-google-fight-of-the-century-recommended-preface",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/apple-vs-google-fight-of-the-century-recommended-preface",
+    "url_en": "https://www.vista.tw/en/blog/apple-vs-google-fight-of-the-century-recommended-preface",
+    "url_ja": "https://www.vista.tw/ja/blog/apple-vs-google-fight-of-the-century-recommended-preface",
+    "date": "2020-05-03",
+    "summary": "看兩大科技巨擘如何競爭，並悄悄改變我們的生活與未來"
+  },
+  {
+    "book": "becoming-a-person-with-history",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/becoming-a-person-with-history",
+    "url_en": "https://www.vista.tw/en/blog/becoming-a-person-with-history",
+    "url_ja": "https://www.vista.tw/ja/blog/becoming-a-person-with-history",
+    "date": "2026-09-13",
+    "summary": "AI 時代仍要學歷史，因為歷史教我們看懂事情為何走到現在"
+  },
+  {
+    "book": "big-data-work-force-how",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/big-data-work-force-how",
+    "url_en": "https://www.vista.tw/en/blog/big-data-work-force-how",
+    "url_ja": "https://www.vista.tw/ja/blog/big-data-work-force-how",
+    "date": "2015-04-04",
+    "summary": "從趨勢與實用角度認識大數據，了解它如何改變工作與商業"
+  },
+  {
+    "book": "book-of-elon-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/book-of-elon-review",
+    "url_en": "https://www.vista.tw/en/blog/book-of-elon-review",
+    "url_ja": "https://www.vista.tw/ja/blog/book-of-elon-review",
+    "date": "2026-07-20",
+    "summary": "學馬斯克的不是規模，而是把大賭注拆解成可計算步驟的方法"
+  },
+  {
+    "book": "breaking-through-mindset-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/breaking-through-mindset-review",
+    "url_en": "https://www.vista.tw/en/blog/breaking-through-mindset-review",
+    "url_ja": "https://www.vista.tw/ja/blog/breaking-through-mindset-review",
+    "date": "2026-03-19",
+    "summary": "用見局、佈局、破局三階段，看清自己身處的局勢並主動突圍"
+  },
+  {
+    "book": "business-studies-from-maker-entrepreneurship-mentor",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/business-studies-from-maker-entrepreneurship-mentor",
+    "url_en": "https://www.vista.tw/en/blog/business-studies-from-maker-entrepreneurship-mentor",
+    "url_ja": "https://www.vista.tw/ja/blog/business-studies-from-maker-entrepreneurship-mentor",
+    "date": "2020-05-31",
+    "summary": "讀書會紀實，從創客精神談如何做自己人生的創業者"
+  },
+  {
+    "book": "click-here-meta-marketing-principles",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/click-here-meta-marketing-principles",
+    "url_en": "https://www.vista.tw/en/blog/click-here-meta-marketing-principles",
+    "url_ja": "https://www.vista.tw/ja/blog/click-here-meta-marketing-principles",
+    "date": "2026-05-20",
+    "summary": "工具會變，原則不變，學會用判斷力看待數位行銷的各種新招"
+  },
+  {
+    "book": "colleague-communication-secrets-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/colleague-communication-secrets-book-review",
+    "url_en": "https://www.vista.tw/en/blog/colleague-communication-secrets-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/colleague-communication-secrets-book-review",
+    "date": "2026-10-07",
+    "summary": "學會職場沒人教的隱形溝通課，從開口前先想清楚期望結果開始"
+  },
+  {
+    "book": "compound-interest-thinking-make-small-changes",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/compound-interest-thinking-make-small-changes",
+    "url_en": "https://www.vista.tw/en/blog/compound-interest-thinking-make-small-changes",
+    "url_ja": "https://www.vista.tw/ja/blog/compound-interest-thinking-make-small-changes",
+    "date": "2023-09-02",
+    "summary": "用六種複利思維累積小改變，每天比昨天更聰明一點"
+  },
+  {
+    "book": "compute-age-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/compute-age-book-review",
+    "url_en": "https://www.vista.tw/en/blog/compute-age-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/compute-age-book-review",
+    "date": "2026-11-08",
+    "summary": "借工業革命當鏡子，看清算力如何重新劃分個人與國家的位置"
+  },
+  {
+    "book": "computer-toy-webmasters-note-taking-thinking-technique",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique",
+    "url_en": "https://www.vista.tw/en/blog/computer-toy-webmasters-note-taking-thinking-technique",
+    "url_ja": "https://www.vista.tw/ja/blog/computer-toy-webmasters-note-taking-thinking-technique",
+    "date": "2018-04-15",
+    "summary": "從實務出發的筆記心法，教你用寫筆記開創自己的未來"
+  },
+  {
+    "book": "creative-bias-recommended-preface-enjoy-the",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/creative-bias-recommended-preface-enjoy-the",
+    "url_en": "https://www.vista.tw/en/blog/creative-bias-recommended-preface-enjoy-the",
+    "url_ja": "https://www.vista.tw/ja/blog/creative-bias-recommended-preface-enjoy-the",
+    "date": "2017-12-31",
+    "summary": "看懂組織為何嘴上愛創意卻拒絕創意，學會突破這道偏見"
+  },
+  {
+    "book": "deliberate-intuition-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/deliberate-intuition-review",
+    "url_en": "https://www.vista.tw/en/blog/deliberate-intuition-review",
+    "url_ja": "https://www.vista.tw/ja/blog/deliberate-intuition-review",
+    "date": "2026-03-19",
+    "summary": "直覺不是玄學，而是可以刻意練習並用來輔助決策的能力"
+  },
+  {
+    "book": "diary-of-the-vesta-cocoon-reading",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading",
+    "url_en": "https://www.vista.tw/en/blog/diary-of-the-vesta-cocoon-reading",
+    "url_ja": "https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading",
+    "date": "2021-07-23",
+    "summary": "把時間分成五種類型，幫你在選擇時看清事情的優先順序"
+  },
+  {
+    "book": "digital-complications-is-google-making-us",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/digital-complications-is-google-making-us",
+    "url_en": "https://www.vista.tw/en/blog/digital-complications-is-google-making-us",
+    "url_ja": "https://www.vista.tw/ja/blog/digital-complications-is-google-making-us",
+    "date": "2020-05-03",
+    "summary": "從低頭族現象反思數位生活，檢視科技如何影響我們的習慣"
+  },
+  {
+    "book": "digital-marketing-textbook-profit-management-by",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/digital-marketing-textbook-profit-management-by",
+    "url_en": "https://www.vista.tw/en/blog/digital-marketing-textbook-profit-management-by",
+    "url_ja": "https://www.vista.tw/ja/blog/digital-marketing-textbook-profit-management-by",
+    "date": "2018-12-22",
+    "summary": "從銷售轉向體驗與參與，建立虛實整合的數位行銷思維"
+  },
+  {
+    "book": "discipline-to-freedom-liu-yiyou",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou",
+    "url_en": "https://www.vista.tw/en/blog/discipline-to-freedom-liu-yiyou",
+    "url_ja": "https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou",
+    "date": "2026-06-12",
+    "summary": "自律不是苦行，而是把自我管理與價值創造相乘換來自由"
+  },
+  {
+    "book": "done-recommended-sequence-get-everything-done",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/done-recommended-sequence-get-everything-done",
+    "url_en": "https://www.vista.tw/en/blog/done-recommended-sequence-get-everything-done",
+    "url_ja": "https://www.vista.tw/ja/blog/done-recommended-sequence-get-everything-done",
+    "date": "2018-12-29",
+    "summary": "時間管理經典，教你用方法論從容處理人生大小事"
+  },
+  {
+    "book": "doodle-recommended-preface-of-use-visual",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/doodle-recommended-preface-of-use-visual",
+    "url_en": "https://www.vista.tw/en/blog/doodle-recommended-preface-of-use-visual",
+    "url_ja": "https://www.vista.tw/ja/blog/doodle-recommended-preface-of-use-visual",
+    "date": "2022-03-18",
+    "summary": "用視覺筆記與圖文溝通，把學習和工作整理得更清楚"
+  },
+  {
+    "book": "earn-300000-per-month-with-line",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/earn-300000-per-month-with-line",
+    "url_en": "https://www.vista.tw/en/blog/earn-300000-per-month-with-line",
+    "url_ja": "https://www.vista.tw/ja/blog/earn-300000-per-month-with-line",
+    "date": "2015-04-05",
+    "summary": "從創業者實戰經驗學習如何經營角色品牌與貼圖經濟"
+  },
+  {
+    "book": "earn-more-without-working-a-composite",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/earn-more-without-working-a-composite",
+    "url_en": "https://www.vista.tw/en/blog/earn-more-without-working-a-composite",
+    "url_ja": "https://www.vista.tw/ja/blog/earn-more-without-working-a-composite",
+    "date": "2019-09-25",
+    "summary": "用複合式職涯打造多元收入，勾勒屬於自己的成功模式"
+  },
+  {
+    "book": "easy-discipline-jia-jiang-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/easy-discipline-jia-jiang-review",
+    "url_en": "https://www.vista.tw/en/blog/easy-discipline-jia-jiang-review",
+    "url_ja": "https://www.vista.tw/ja/blog/easy-discipline-jia-jiang-review",
+    "date": "2026-12-01",
+    "summary": "自律不必硬撐，重新設計做事方法就能讓困難的事變容易"
+  },
+  {
+    "book": "eighty-thousand-hours-career-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/eighty-thousand-hours-career-book-review",
+    "url_en": "https://www.vista.tw/en/blog/eighty-thousand-hours-career-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/eighty-thousand-hours-career-book-review",
+    "date": "2026-11-09",
+    "summary": "把一生約八萬小時的工作時間當作投資，思考怎麼花才划算"
+  },
+  {
+    "book": "emotionally-charged-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/emotionally-charged-book-review",
+    "url_en": "https://www.vista.tw/en/blog/emotionally-charged-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/emotionally-charged-book-review",
+    "date": "2026-09-04",
+    "summary": "主管帶人的情緒勞動是隱形成本，學會看見它並好好修復"
+  },
+  {
+    "book": "energy-compounding-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/energy-compounding-book-review",
+    "url_en": "https://www.vista.tw/en/blog/energy-compounding-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/energy-compounding-book-review",
+    "date": "2026-10-16",
+    "summary": "高壓下學會管理自己的能量，在成就、自我與關係間做選擇"
+  },
+  {
+    "book": "enterprise-creation-new-track",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/enterprise-creation-new-track",
+    "url_en": "https://www.vista.tw/en/blog/enterprise-creation-new-track",
+    "url_ja": "https://www.vista.tw/ja/blog/enterprise-creation-new-track",
+    "date": "2026-08-25",
+    "summary": "寫給想轉型卻不知從何下手的中小企業主，從行動缺口談起"
+  },
+  {
+    "book": "entrepreneurship-of-style-flower-shop-re-understanding",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/entrepreneurship-of-style-flower-shop-re-understanding",
+    "url_en": "https://www.vista.tw/en/blog/entrepreneurship-of-style-flower-shop-re-understanding",
+    "url_ja": "https://www.vista.tw/ja/blog/entrepreneurship-of-style-flower-shop-re-understanding",
+    "date": "2018-05-27",
+    "summary": "從兩位網路花店創辦人的對談，學習用數字思維經營生意"
+  },
+  {
+    "book": "entrepreneurship-start-from-1-from",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/entrepreneurship-start-from-1-from-0",
+    "url_en": "https://www.vista.tw/en/blog/entrepreneurship-start-from-1-from-0",
+    "url_ja": "https://www.vista.tw/ja/blog/entrepreneurship-start-from-1-from-0",
+    "date": "2019-08-06",
+    "summary": "站在前人肩膀上創業，不必每件事都從零開始摸索"
+  },
+  {
+    "book": "find-your-sweet-spot",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/find-your-sweet-spot",
+    "url_en": "https://www.vista.tw/en/blog/find-your-sweet-spot",
+    "url_ja": "https://www.vista.tw/ja/blog/find-your-sweet-spot",
+    "date": "2026-02-12",
+    "summary": "在人生擊球區找到自己的節奏，不必用別人的速度衡量成長"
+  },
+  {
+    "book": "focus-20-high-density-work",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/focus-20-high-density-work",
+    "url_en": "https://www.vista.tw/en/blog/focus-20-high-density-work",
+    "url_ja": "https://www.vista.tw/ja/blog/focus-20-high-density-work",
+    "date": "2025-10-25",
+    "summary": "放下完美主義，挑對工作並限定時間，成為高密度工作者"
+  },
+  {
+    "book": "focus-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/focus-book-review",
+    "url_en": "https://www.vista.tw/en/blog/focus-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/focus-book-review",
+    "date": "2026-03-19",
+    "summary": "專注力不是被偷走，而是自己交出去，學會守住它"
+  },
+  {
+    "book": "future-1000-days-who-we-become",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/future-1000-days-who-we-become",
+    "url_en": "https://www.vista.tw/en/blog/future-1000-days-who-we-become",
+    "url_ja": "https://www.vista.tw/ja/blog/future-1000-days-who-we-become",
+    "date": "2026-07-24",
+    "summary": "AI 改變的不只是工作，也在改變我們的耐性與判斷力"
+  },
+  {
+    "book": "global-thinking-local-marketing-recommended-preface",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/global-thinking-local-marketing-unique-segmentation",
+    "url_en": "https://www.vista.tw/en/blog/global-thinking-local-marketing-unique-segmentation",
+    "url_ja": "https://www.vista.tw/ja/blog/global-thinking-local-marketing-unique-segmentation",
+    "date": "2019-04-19",
+    "summary": "用五十個低成本做法，學會結合在地化元素的網路行銷"
+  },
+  {
+    "book": "global-thinking-local-marketing-recommended-preface",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/global-thinking-local-marketing-recommended-preface",
+    "url_en": "https://www.vista.tw/en/blog/global-thinking-local-marketing-recommended-preface",
+    "url_ja": "https://www.vista.tw/ja/blog/global-thinking-local-marketing-recommended-preface",
+    "date": "2020-05-03",
+    "summary": "用五十個低成本做法，學會結合在地化元素的網路行銷"
+  },
+  {
+    "book": "good-judgment-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/good-judgment-book-review",
+    "url_en": "https://www.vista.tw/en/blog/good-judgment-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/good-judgment-book-review",
+    "date": "2026-11-27",
+    "summary": "把識人拆解成可學的方法，避免只靠直覺與閱歷看人"
+  },
+  {
+    "book": "grasping-new-business-opportunities-in-the",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/grasping-new-business-opportunities-in-the",
+    "url_en": "https://www.vista.tw/en/blog/grasping-new-business-opportunities-in-the",
+    "url_ja": "https://www.vista.tw/ja/blog/grasping-new-business-opportunities-in-the",
+    "date": "2019-06-14",
+    "summary": "聽講心得，學習以顧客為核心重新思考訂閱制商業模式"
+  },
+  {
+    "book": "hao-reading-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/hao-reading-book-review",
+    "url_en": "https://www.vista.tw/en/blog/hao-reading-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/hao-reading-book-review",
+    "date": "2026-04-29",
+    "summary": "把讀過的書變成可用的觀點，適合讀完就忘的朋友"
+  },
+  {
+    "book": "have-you-written-today-book-excerpt",
+    "contributor": "vista",
+    "type": "excerpt",
+    "url": "https://www.vista.tw/blog/have-you-written-today-book-excerpt-1",
+    "url_en": "https://www.vista.tw/en/blog/have-you-written-today-book-excerpt-1",
+    "url_ja": "https://www.vista.tw/ja/blog/have-you-written-today-book-excerpt-1",
+    "date": "2018-12-31",
+    "summary": "把自我介紹寫得像廣告，讓世界從社群認識你"
+  },
+  {
+    "book": "how-do-you-measure-your-life",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/how-do-you-measure-your-life",
+    "url_en": "https://www.vista.tw/en/blog/how-do-you-measure-your-life",
+    "url_ja": "https://www.vista.tw/ja/blog/how-do-you-measure-your-life",
+    "date": "2013-01-04",
+    "summary": "用三個問題檢視人生目標，確認自己衡量成功的標準"
+  },
+  {
+    "book": "how-to-detonate-a-pop",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/how-to-detonate-a-pop",
+    "url_en": "https://www.vista.tw/en/blog/how-to-detonate-a-pop",
+    "url_ja": "https://www.vista.tw/ja/blog/how-to-detonate-a-pop",
+    "date": "2013-06-02",
+    "summary": "從時尚與音樂案例，看流行如何被引爆並調整行銷策略"
+  },
+  {
+    "book": "hsinchu-tsinghua-sixty-years-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/hsinchu-tsinghua-sixty-years-book-review",
+    "url_en": "https://www.vista.tw/en/blog/hsinchu-tsinghua-sixty-years-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/hsinchu-tsinghua-sixty-years-book-review",
+    "date": "2026-11-20",
+    "summary": "從新竹人的視角，讀一位院士的教育人生與治校思考"
+  },
+  {
+    "book": "humans-beat-ai-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/humans-beat-ai-book-review",
+    "url_en": "https://www.vista.tw/en/blog/humans-beat-ai-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/humans-beat-ai-book-review",
+    "date": "2026-03-15",
+    "summary": "AI 負責執行，人負責決定，微決策是人不可取代之處"
+  },
+  {
+    "book": "i-am-garyvee-the-ultimate-social",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/i-am-garyvee-the-ultimate-social",
+    "url_en": "https://www.vista.tw/en/blog/i-am-garyvee-the-ultimate-social",
+    "url_ja": "https://www.vista.tw/ja/blog/i-am-garyvee-the-ultimate-social",
+    "date": "2018-10-29",
+    "summary": "讀書會紀實，認識全心投入社群與內容創作的英雄之路"
+  },
+  {
+    "book": "i-am-not-a-robot-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-am-not-a-robot-book-review",
+    "url_en": "https://www.vista.tw/en/blog/i-am-not-a-robot-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/i-am-not-a-robot-book-review",
+    "date": "2026-10-30",
+    "summary": "記者把能交給 AI 的事全交出去一年，看見人還剩下什麼"
+  },
+  {
+    "book": "i-built-my-site-can-ai-read-it",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-built-my-site-can-ai-read-it",
+    "url_en": "https://www.vista.tw/en/blog/i-built-my-site-can-ai-read-it",
+    "url_ja": "https://www.vista.tw/ja/blog/i-built-my-site-can-ai-read-it",
+    "date": "2026-06-06",
+    "summary": "在零點擊時代，讓自己的網站被 AI 看懂並成為推薦來源"
+  },
+  {
+    "book": "i-read-108-tips-for-writing",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-108-tips-for-writing",
+    "url_en": "https://www.vista.tw/en/blog/i-read-108-tips-for-writing",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-108-tips-for-writing",
+    "date": "2025-01-26",
+    "summary": "用寫作經營新媒體與個人品牌，從理解產業開始累積專業"
+  },
+  {
+    "book": "i-read-ai-marketing-the-road-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-ai-marketing-the-road-to",
+    "url_en": "https://www.vista.tw/en/blog/i-read-ai-marketing-the-road-to",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-ai-marketing-the-road-to",
+    "date": "2025-10-23",
+    "summary": "以全通路與人工智慧推動企業轉型，掌握行銷新模式"
+  },
+  {
+    "book": "i-read-can-do-work-study-say",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-can-do-work-study-say",
+    "url_en": "https://www.vista.tw/en/blog/i-read-can-do-work-study-say",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-can-do-work-study-say",
+    "date": "2018-07-15",
+    "summary": "用 CAN DO 精神面對挑戰，把壞遭遇變成明天的好故事"
+  },
+  {
+    "book": "i-read-chapter-1-of-teaching",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-chapter-1-of-teaching",
+    "url_en": "https://www.vista.tw/en/blog/i-read-chapter-1-of-teaching",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-chapter-1-of-teaching",
+    "date": "2020-09-01",
+    "summary": "線上課程第一章心得，學習如何讓學員知道、學到與做到"
+  },
+  {
+    "book": "i-read-creating-learning-technologies-for",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-creating-learning-technologies-for",
+    "url_en": "https://www.vista.tw/en/blog/i-read-creating-learning-technologies-for",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-creating-learning-technologies-for",
+    "date": "2020-05-06",
+    "summary": "職涯中年不被淘汰，學會自我思考並以終為始規劃發展"
+  },
+  {
+    "book": "i-read-daily-practice-of-creative",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-daily-practice-of-creative",
+    "url_en": "https://www.vista.tw/en/blog/i-read-daily-practice-of-creative",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-daily-practice-of-creative",
+    "date": "2020-10-22",
+    "summary": "用日常練習連結左右腦，讓創意發想與寫作不再卡關"
+  },
+  {
+    "book": "i-read-designing-a-comfortable-home",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-designing-a-comfortable-home",
+    "url_en": "https://www.vista.tw/en/blog/i-read-designing-a-comfortable-home",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-designing-a-comfortable-home",
+    "date": "2019-04-18",
+    "summary": "室內設計師的居家設計心法，從書寫與設計創造舒適的家"
+  },
+  {
+    "book": "i-read-digital-transformation-for-leaders",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-digital-transformation-for-leaders",
+    "url_en": "https://www.vista.tw/en/blog/i-read-digital-transformation-for-leaders",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-digital-transformation-for-leaders",
+    "date": "2021-05-24",
+    "summary": "疫情之後數位轉型勢在必行，領導者要重新打造商業模式"
+  },
+  {
+    "book": "i-read-dont-do-list-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-dont-do-list-the",
+    "url_en": "https://www.vista.tw/en/blog/i-read-dont-do-list-the",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-dont-do-list-the",
+    "date": "2020-12-23",
+    "summary": "用減法思維丟掉待辦清單與世俗眼光，舒服地過自己的人生"
+  },
+  {
+    "book": "i-read-dreams-can-be-earned",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-dreams-can-be-earned",
+    "url_en": "https://www.vista.tw/en/blog/i-read-dreams-can-be-earned",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-dreams-can-be-earned",
+    "date": "2019-08-28",
+    "summary": "用說故事的方式講行銷原理，小事業也能找到獲利翻倍的節奏"
+  },
+  {
+    "book": "i-read-essential-adaptive-iq-for",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-essential-adaptive-iq-for",
+    "url_en": "https://www.vista.tw/en/blog/i-read-essential-adaptive-iq-for",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-essential-adaptive-iq-for",
+    "date": "2020-04-20",
+    "summary": "用十大成長途徑加上實際案例，帶領企業在VUCA時代應變"
+  },
+  {
+    "book": "i-read-future-resume-design-your",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-future-resume-design-your",
+    "url_en": "https://www.vista.tw/en/blog/i-read-future-resume-design-your",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-future-resume-design-your",
+    "date": "2020-05-20",
+    "summary": "用未來履歷書設定長期目標，提升自己在人生百年時代的市場價值"
+  },
+  {
+    "book": "i-read-how-to-make-products",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-how-to-make-products",
+    "url_en": "https://www.vista.tw/en/blog/i-read-how-to-make-products",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-how-to-make-products",
+    "date": "2019-02-05",
+    "summary": "前Pocky品牌經理分享實戰經驗，教你從消費者利益出發打造爆品"
+  },
+  {
+    "book": "i-read-how-to-plan-design",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-how-to-plan-design",
+    "url_en": "https://www.vista.tw/en/blog/i-read-how-to-plan-design",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-how-to-plan-design",
+    "date": "2020-05-03",
+    "summary": "用換位思考與視覺圖表，學會把設計創新落實成可執行的企劃"
+  },
+  {
+    "book": "i-read-it-knowledge-is-your",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-it-knowledge-is-your",
+    "url_en": "https://www.vista.tw/en/blog/i-read-it-knowledge-is-your",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-it-knowledge-is-your",
+    "date": "2019-03-08",
+    "summary": "文科生也能看懂的IT入門書，補上數位時代必備的基礎知識"
+  },
+  {
+    "book": "i-read-key-thinking-power-learn",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-key-thinking-power-learn",
+    "url_en": "https://www.vista.tw/en/blog/i-read-key-thinking-power-learn",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-key-thinking-power-learn",
+    "date": "2025-10-14",
+    "summary": "少想一點、刪除雜訊，學會乾淨思考讓決策和生活都變簡單"
+  },
+  {
+    "book": "i-read-knowledge-compound-interest-strategies",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies",
+    "url_en": "https://www.vista.tw/en/blog/i-read-knowledge-compound-interest-strategies",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-knowledge-compound-interest-strategies",
+    "date": "2025-11-07",
+    "summary": "從有效輸出出發，系統化累積內容與知識打造專家型個人品牌"
+  },
+  {
+    "book": "i-read-letter-to-young-journalists",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-letter-to-young-journalists",
+    "url_en": "https://www.vista.tw/en/blog/i-read-letter-to-young-journalists",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-letter-to-young-journalists",
+    "date": "2020-05-03",
+    "summary": "從記者生涯的回顧，重新思考媒體工作的價值與採訪寫作的本質"
+  },
+  {
+    "book": "i-read-machines-platforms-crowds-how",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-machines-platforms-crowds-how",
+    "url_en": "https://www.vista.tw/en/blog/i-read-machines-platforms-crowds-how",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-machines-platforms-crowds-how",
+    "date": "2020-05-25",
+    "summary": "用機器、平臺與群眾三個關鍵字，看懂數位革命的方向"
+  },
+  {
+    "book": "i-read-making-women-buy-online",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-making-women-buy-online",
+    "url_en": "https://www.vista.tw/en/blog/i-read-making-women-buy-online",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-making-women-buy-online",
+    "date": "2019-02-03",
+    "summary": "39個針對女性消費者的文案與設計技巧，寫出讓人怦然心動的賣點"
+  },
+  {
+    "book": "i-read-mindset-to-win-in",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-mindset-to-win-in",
+    "url_en": "https://www.vista.tw/en/blog/i-read-mindset-to-win-in",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-mindset-to-win-in",
+    "date": "2025-10-26",
+    "summary": "分辨定型心態與成長心態，用成長型思維追求卓越"
+  },
+  {
+    "book": "i-read-narrative-arc-pulitzer-prize",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize",
+    "url_en": "https://www.vista.tw/en/blog/i-read-narrative-arc-pulitzer-prize",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-narrative-arc-pulitzer-prize",
+    "date": "2025-11-08",
+    "summary": "從採訪寫作的覆盤，學會用敘事弧把故事說得動人"
+  },
+  {
+    "book": "i-read-one-persons-profit-model",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/i-read-one-persons-profit-model",
+    "url_en": "https://www.vista.tw/en/blog/i-read-one-persons-profit-model",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-one-persons-profit-model",
+    "date": "2018-07-10",
+    "summary": "用一張圖探索並設計個人的獲利模式與獨特價值主張"
+  },
+  {
+    "book": "i-read-perseverance-the-ultimate-ability",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-perseverance-the-ultimate-ability",
+    "url_en": "https://www.vista.tw/en/blog/i-read-perseverance-the-ultimate-ability",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-perseverance-the-ultimate-ability",
+    "date": "2018-07-13",
+    "summary": "把人生當成馬拉松，用熱情與堅持累積長期成果"
+  },
+  {
+    "book": "i-read-pick-up-a-pen",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-pick-up-a-pen-1",
+    "url_en": "https://www.vista.tw/en/blog/i-read-pick-up-a-pen-1",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-pick-up-a-pen-1",
+    "date": "2025-01-26",
+    "summary": "透過書寫生活日誌整理思緒，一步步寫出想要的人生"
+  },
+  {
+    "book": "i-read-playing-one-man-company-use",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-playing-one-man-company-use",
+    "url_en": "https://www.vista.tw/en/blog/i-read-playing-one-man-company-use",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-playing-one-man-company-use",
+    "date": "2020-06-07",
+    "summary": "用興趣驅動，經營不追求擴張的一人公司與理想的工作方式"
+  },
+  {
+    "book": "i-read-profit-model-from-zero",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-profit-model-from-zero",
+    "url_en": "https://www.vista.tw/en/blog/i-read-profit-model-from-zero",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-profit-model-from-zero",
+    "date": "2017-08-16",
+    "summary": "零成本、零經驗也能起步的網路創業與內容行銷指南"
+  },
+  {
+    "book": "i-read-source-code-becoming-bill",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-source-code-becoming-bill",
+    "url_en": "https://www.vista.tw/en/blog/i-read-source-code-becoming-bill",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-source-code-becoming-bill",
+    "date": "2025-02-19",
+    "summary": "由蓋茲親自回溯成長歷程，看他如何形成解決問題的性格"
+  },
+  {
+    "book": "i-read-starting-a-business-from",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-starting-a-business-from",
+    "url_en": "https://www.vista.tw/en/blog/i-read-starting-a-business-from",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-starting-a-business-from",
+    "date": "2023-06-26",
+    "summary": "以低成本、低風險的方式，把自己的經驗與知識變成生意"
+  },
+  {
+    "book": "i-read-super-successful-piano-classroom",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-super-successful-piano-classroom",
+    "url_en": "https://www.vista.tw/en/blog/i-read-super-successful-piano-classroom",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-super-successful-piano-classroom",
+    "date": "2020-04-19",
+    "summary": "不只適合教室經營者，從差異化出發學會打造個人與小型品牌"
+  },
+  {
+    "book": "i-read-take-notes-with-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-take-notes-with-the",
+    "url_en": "https://www.vista.tw/en/blog/i-read-take-notes-with-the",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-take-notes-with-the",
+    "date": "2021-05-06",
+    "summary": "用面向考試的筆記學習法，改善記不住、理不出重點的困擾"
+  },
+  {
+    "book": "i-read-techniques-for-dismantling-problems",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems",
+    "url_en": "https://www.vista.tw/en/blog/i-read-techniques-for-dismantling-problems",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-techniques-for-dismantling-problems",
+    "date": "2018-07-23",
+    "summary": "用30張思考圖表拆解問題，提升職場的分析與解題力"
+  },
+  {
+    "book": "i-read-the-age-of-value",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-age-of-value",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-age-of-value",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-age-of-value",
+    "date": "2020-05-02",
+    "summary": "從顧客的任務、痛點與獲益出發，設計出可獲利的價值主張"
+  },
+  {
+    "book": "i-read-the-emotional-economy-era",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-emotional-economy-era",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-emotional-economy-era",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-emotional-economy-era",
+    "date": "2021-05-13",
+    "summary": "掌握樂、悲、怒、懼、厭五大情緒，設計打動人心的商業模式"
+  },
+  {
+    "book": "i-read-the-era-of-participatory",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-era-of-participatory",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-era-of-participatory",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-era-of-participatory",
+    "date": "2020-05-07",
+    "summary": "小米共同創辦人分享讓用戶參與、口碑自然擴散的行銷做法"
+  },
+  {
+    "book": "i-read-the-highest-learning-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-highest-learning-to",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-highest-learning-to",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-highest-learning-to",
+    "date": "2020-04-21",
+    "summary": "從輸入、思辨到輸出，讓學到的知識真正變成成果"
+  },
+  {
+    "book": "i-read-the-last-time-we",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-last-time-we",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-last-time-we",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-last-time-we",
+    "date": "2025-07-04",
+    "summary": "兩位長者的溫柔對話，談苦痛與信仰也談死亡，最後留下喜悅"
+  },
+  {
+    "book": "i-read-the-lazy-mans-illustrated",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-lazy-mans-illustrated",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-lazy-mans-illustrated",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-lazy-mans-illustrated",
+    "date": "2019-07-24",
+    "summary": "換位思考、化繁為簡，把複雜知識做成一看就懂的圖解簡報"
+  },
+  {
+    "book": "i-read-the-practice-of-professional",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-practice-of-professional",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-practice-of-professional",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-practice-of-professional",
+    "date": "2025-01-14",
+    "summary": "在AI時代深化專業洞察，找到與技術結合的不可取代競爭力"
+  },
+  {
+    "book": "i-read-the-yield-of-thinking",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-yield-of-thinking",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-yield-of-thinking",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-yield-of-thinking",
+    "date": "2025-11-14",
+    "summary": "前台積電主管分享高效工作法，強化思考力、像經營者一樣解題"
+  },
+  {
+    "book": "i-read-this-is-your-store",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-this-is-your-store",
+    "url_en": "https://www.vista.tw/en/blog/i-read-this-is-your-store",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-this-is-your-store",
+    "date": "2020-04-26",
+    "summary": "從客單價、存貨與週轉率學店長實務，從零開始經營自己的店"
+  },
+  {
+    "book": "i-read-warren-buffetts-investment-principles",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-warren-buffetts-investment-principles",
+    "url_en": "https://www.vista.tw/en/blog/i-read-warren-buffetts-investment-principles",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-warren-buffetts-investment-principles",
+    "date": "2020-05-03",
+    "summary": "從巴菲特寫給合夥人的信，學價值投資與複利的底層思維"
+  },
+  {
+    "book": "i-read-where-do-first-class-people",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-where-do-first-class-people",
+    "url_en": "https://www.vista.tw/en/blog/i-read-where-do-first-class-people",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-where-do-first-class-people",
+    "date": "2025-11-09",
+    "summary": "教你選書、抓重點，不在既有信念上畫線而是吸收未知"
+  },
+  {
+    "book": "i-read-winning-in-the-ai-era",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-winning-in-the-ai-era",
+    "url_en": "https://www.vista.tw/en/blog/i-read-winning-in-the-ai-era",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-winning-in-the-ai-era",
+    "date": "2025-10-23",
+    "summary": "把自己當成商品，用價值主張在眾多競品中脫穎而出"
+  },
+  {
+    "book": "i-read-write-a-magical-note",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-write-a-magical-note",
+    "url_en": "https://www.vista.tw/en/blog/i-read-write-a-magical-note",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-write-a-magical-note",
+    "date": "2025-07-04",
+    "summary": "每天一張便利貼，用寫下、貼上與重新排列釐清自己想要什麼"
+  },
+  {
+    "book": "i-read-zangxingliu-briefing-thinking-technique",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-zangxingliu-briefing-thinking-technique",
+    "url_en": "https://www.vista.tw/en/blog/i-read-zangxingliu-briefing-thinking-technique",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-zangxingliu-briefing-thinking-technique",
+    "date": "2019-06-03",
+    "summary": "跳脫傳統簡報框架，先找到說服邏輯再放飛靈感設計簡報"
+  },
+  {
+    "book": "i-use-modular-presentations-to-solve",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/i-use-modular-presentations-to-solve",
+    "url_en": "https://www.vista.tw/en/blog/i-use-modular-presentations-to-solve",
+    "url_ja": "https://www.vista.tw/ja/blog/i-use-modular-presentations-to-solve",
+    "date": "2020-02-22",
+    "summary": "從目標受眾的角度出發，用模組化方法設計好簡報"
+  },
+  {
+    "book": "i-watch-self-traffic-life-creating-a",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watch-self-traffic-life-creating-a",
+    "url_en": "https://www.vista.tw/en/blog/i-watch-self-traffic-life-creating-a",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watch-self-traffic-life-creating-a",
+    "date": "2019-02-07",
+    "summary": "從獨特銷售主張出發，經營網路事業比賣東西更重要"
+  },
+  {
+    "book": "i-watch-super-output-gold-output-technique",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/i-watch-super-output-gold-output-technique",
+    "url_en": "https://www.vista.tw/en/blog/i-watch-super-output-gold-output-technique",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watch-super-output-gold-output-technique",
+    "date": "2020-07-12",
+    "summary": "把輸入的資訊轉成內容與金錢，從內容輸出走到外觀輸出"
+  },
+  {
+    "book": "i-watch-technology-choice-think-carefully",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watch-technology-choice-think-carefully",
+    "url_en": "https://www.vista.tw/en/blog/i-watch-technology-choice-think-carefully",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watch-technology-choice-think-carefully",
+    "date": "2025-10-26",
+    "summary": "用三個提問審慎思考公平、風險與自主，做出更好的科技選擇"
+  },
+  {
+    "book": "i-watch-the-dragonfly-effect-when",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when",
+    "url_en": "https://www.vista.tw/en/blog/i-watch-the-dragonfly-effect-when",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watch-the-dragonfly-effect-when",
+    "date": "2018-12-30",
+    "summary": "運用掌握重點、抓住目光、建立關係、採取行動四片翅膀經營社群"
+  },
+  {
+    "book": "i-watched-accidentally-lost-5-kilograms",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-accidentally-lost-5-kilograms",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-accidentally-lost-5-kilograms",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-accidentally-lost-5-kilograms",
+    "date": "2018-08-03",
+    "summary": "用蔬菜做成偽麵條的低澱粉食譜，適合夏日清爽飲食"
+  },
+  {
+    "book": "i-watched-banknote-grade-writing-creating-super",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-banknote-grade-writing-creating-super",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-banknote-grade-writing-creating-super",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-banknote-grade-writing-creating-super",
+    "date": "2022-11-28",
+    "summary": "20堂文字力課程，打造能帶來成果的超級文字力"
+  },
+  {
+    "book": "i-watched-coach-myself-from-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-coach-myself-from-the",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-coach-myself-from-the",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-coach-myself-from-the",
+    "date": "2020-05-22",
+    "summary": "從球場到職場的經驗，教你以自律與學習當自己的教練"
+  },
+  {
+    "book": "i-watched-deals-trading-power-understand-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-deals-trading-power-understand-the",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-deals-trading-power-understand-the",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-deals-trading-power-understand-the",
+    "date": "2025-10-06",
+    "summary": "用經濟學思維看懂交易結構，設計出創造價值的合約與談判"
+  },
+  {
+    "book": "i-watched-deleted-to-only-twenty",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-deleted-to-only-twenty",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-deleted-to-only-twenty",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-deleted-to-only-twenty",
+    "date": "2025-01-25",
+    "summary": "用邏輯思考刪到只剩二十字，讓文案與說話更淺顯易懂有力"
+  },
+  {
+    "book": "i-watched-detonating-the-membership-economy",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-detonating-the-membership-economy",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-detonating-the-membership-economy",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-detonating-the-membership-economy",
+    "date": "2020-04-17",
+    "summary": "從組織、漏斗到留住會員的七個關鍵，看懂會員經濟的獲利邏輯"
+  },
+  {
+    "book": "i-watched-diary-of-making-it",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-diary-of-making-it",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-diary-of-making-it",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-diary-of-making-it",
+    "date": "2020-04-19",
+    "summary": "每天五分鐘記錄辦到的小事，用小成就累積成長與自信"
+  },
+  {
+    "book": "i-watched-dreams-come-true-awakening",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-dreams-come-true-awakening",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-dreams-come-true-awakening",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-dreams-come-true-awakening",
+    "date": "2019-02-01",
+    "summary": "把手作興趣商品化的100件事，用內容替品牌加值"
+  },
+  {
+    "book": "i-watched-e-commerce-zero-to-one-from-0-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-e-commerce-zero-to-one-from-0-to",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-e-commerce-zero-to-one-from-0-to",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-e-commerce-zero-to-one-from-0-to",
+    "date": "2018-07-10",
+    "summary": "從零開始經營電商，以Hack精神分享團圓堅果的實戰心得"
+  },
+  {
+    "book": "i-watched-from-0-to",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/from-0-to-1-uncovering-the",
+    "url_en": "https://www.vista.tw/en/blog/from-0-to-1-uncovering-the",
+    "url_ja": "https://www.vista.tw/ja/blog/from-0-to-1-uncovering-the",
+    "date": "2015-04-01",
+    "summary": "創業要做出獨特的事，從無到有才是真正的創新"
+  },
+  {
+    "book": "i-watched-from-0-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-from-0-to-1",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-from-0-to-1",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-from-0-to-1",
+    "date": "2020-05-02",
+    "summary": "協助創業者思考如何創造獨特價值、找到正確的發展方向"
+  },
+  {
+    "book": "i-watched-homework-doing-co-ltd",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-homework-doing-co-ltd",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-homework-doing-co-ltd",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-homework-doing-co-ltd",
+    "date": "2020-04-26",
+    "summary": "勾起童年回憶，也啟發了作者走上創業與自由工作之路的童書"
+  },
+  {
+    "book": "i-watched-i-heard-you-are",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-i-heard-you-are",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-i-heard-you-are",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-i-heard-you-are",
+    "date": "2019-01-30",
+    "summary": "寫給創業者的鼓勵，在磨難中看見人生的意義"
+  },
+  {
+    "book": "i-watched-if-im-not-melancholy",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-if-im-not-melancholy",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-if-im-not-melancholy",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy",
+    "date": "2020-05-08",
+    "summary": "在憂鬱與煩惱中累積成就，換個角度看待工作與職場成功"
+  },
+  {
+    "book": "i-watched-learning-to-think-innovatively",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-learning-to-think-innovatively",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-learning-to-think-innovatively",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-learning-to-think-innovatively",
+    "date": "2025-10-05",
+    "summary": "從願景、顧客到故事七大心法，學習把創新變成生活方式"
+  },
+  {
+    "book": "i-watched-marketing-with-anyone-tell",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-marketing-with-anyone-tell",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-marketing-with-anyone-tell",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-marketing-with-anyone-tell",
+    "date": "2019-02-04",
+    "summary": "用引人入勝的故事行銷，幫助顧客圓夢也提升銷售力"
+  },
+  {
+    "book": "i-watched-motivation-revolution-use-creativity",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-motivation-revolution-use-creativity",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-motivation-revolution-use-creativity",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-motivation-revolution-use-creativity",
+    "date": "2019-02-01",
+    "summary": "用創意與專業連結緣份，找到不為了錢工作的人生使用說明書"
+  },
+  {
+    "book": "i-watched-one-click-to-profit",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-one-click-to-profit",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-one-click-to-profit",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-one-click-to-profit",
+    "date": "2025-11-08",
+    "summary": "300個共享經濟時代的獲利點子，教你盤點資源開拓多角人生"
+  },
+  {
+    "book": "i-watched-the-era-of-resumption",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-the-era-of-resumption",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-the-era-of-resumption",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-the-era-of-resumption",
+    "date": "2023-07-01",
+    "summary": "從π型人到零工經濟，學習用多重職業創造多份收入"
+  },
+  {
+    "book": "i-watched-the-giants-notes-a",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-the-giants-notes-a",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-the-giants-notes-a",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-the-giants-notes-a",
+    "date": "2024-05-16",
+    "summary": "把寫筆記變成記錄與思考的習慣，是一種輸出與成長的方法"
+  },
+  {
+    "book": "i-watched-the-magic-of-unorganized",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-the-magic-of-unorganized",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-the-magic-of-unorganized",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-the-magic-of-unorganized",
+    "date": "2019-02-03",
+    "summary": "不必人人都整理，亂中求勝也能找到適合自己的生活節奏"
+  },
+  {
+    "book": "illustrated-wealth-draw-your-first-map",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/illustrated-wealth-draw-your-first-map",
+    "url_en": "https://www.vista.tw/en/blog/illustrated-wealth-draw-your-first-map",
+    "url_ja": "https://www.vista.tw/ja/blog/illustrated-wealth-draw-your-first-map",
+    "date": "2026-06-07",
+    "summary": "用一張圖設計會自己賺錢的系統，也畫出願意重來一次的人生"
+  },
+  {
+    "book": "influencer-marketing-practical-guide-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/influencer-marketing-practical-guide-review",
+    "url_en": "https://www.vista.tw/en/blog/influencer-marketing-practical-guide-review",
+    "url_ja": "https://www.vista.tw/ja/blog/influencer-marketing-practical-guide-review",
+    "date": "2026-03-17",
+    "summary": "找對的人比找紅的人重要，行銷人必懂的網紅行銷實戰指南"
+  },
+  {
+    "book": "inspiration-unlocked-use-20-drawers-of",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/inspiration-unlocked-use-20-drawers-of",
+    "url_en": "https://www.vista.tw/en/blog/inspiration-unlocked-use-20-drawers-of",
+    "url_ja": "https://www.vista.tw/ja/blog/inspiration-unlocked-use-20-drawers-of",
+    "date": "2024-02-25",
+    "summary": "用20個抽屜整理靈感來源，把資訊轉化為創新的思維"
+  },
+  {
+    "book": "intelligence-inflation-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/intelligence-inflation-book-review",
+    "url_en": "https://www.vista.tw/en/blog/intelligence-inflation-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/intelligence-inflation-book-review",
+    "date": "2026-08-03",
+    "summary": "當AI讓智慧變便宜，思考個人與產業的新護城河在哪裡"
+  },
+  {
+    "book": "is-the-internet-making-us-dumb",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/is-the-internet-making-us-dumb",
+    "url_en": "https://www.vista.tw/en/blog/is-the-internet-making-us-dumb",
+    "url_ja": "https://www.vista.tw/ja/blog/is-the-internet-making-us-dumb",
+    "date": "2015-03-30",
+    "summary": "反思網路如何改變大腦與閱讀，找回與世界對話的深度思緒"
+  },
+  {
+    "book": "kai-fu-lee-ai-future-enterprise-transformation",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/kai-fu-lee-ai-future-enterprise-transformation",
+    "url_en": "https://www.vista.tw/en/blog/kai-fu-lee-ai-future-enterprise-transformation",
+    "url_ja": "https://www.vista.tw/ja/blog/kai-fu-lee-ai-future-enterprise-transformation",
+    "date": "2026-09-01",
+    "summary": "解析企業砸錢導入AI卻只有四成賺回來的原因，給CEO的轉型指南"
+  },
+  {
+    "book": "key-expression-techniques-that-are-easy",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/key-expression-techniques-that-are-easy",
+    "url_en": "https://www.vista.tw/en/blog/key-expression-techniques-that-are-easy",
+    "url_ja": "https://www.vista.tw/ja/blog/key-expression-techniques-that-are-easy",
+    "date": "2019-08-07",
+    "summary": "用淺顯易懂的公式練習說明力，讓聽眾一聽就懂並採取行動"
+  },
+  {
+    "book": "land-trap-wealth-distribution",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/land-trap-wealth-distribution",
+    "url_en": "https://www.vista.tw/en/blog/land-trap-wealth-distribution",
+    "url_ja": "https://www.vista.tw/ja/blog/land-trap-wealth-distribution",
+    "date": "2026-05-10",
+    "summary": "從土地與房價出發，重新理解財富分配與知識工作者的價值"
+  },
+  {
+    "book": "life-reading-ai-era",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/life-reading-ai-era",
+    "url_en": "https://www.vista.tw/en/blog/life-reading-ai-era",
+    "url_ja": "https://www.vista.tw/ja/blog/life-reading-ai-era",
+    "date": "2026-08-30",
+    "summary": "在答案隨手可得的AI時代，學會讀懂自己的人生閱讀課"
+  },
+  {
+    "book": "light-classroom-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/light-classroom-book-review",
+    "url_en": "https://www.vista.tw/en/blog/light-classroom-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/light-classroom-book-review",
+    "date": "2026-10-08",
+    "summary": "寫給培訓工作者，在高壓與效率之中營造有光的學習空間"
+  },
+  {
+    "book": "low-risk-startup-system",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/low-risk-startup-system",
+    "url_en": "https://www.vista.tw/en/blog/low-risk-startup-system",
+    "url_ja": "https://www.vista.tw/ja/blog/low-risk-startup-system",
+    "date": "2026-02-18",
+    "summary": "整合兩本創業書，拆解打造自動獲利系統的七個關鍵步驟"
+  },
+  {
+    "book": "luoyang-zhigui",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/luoyang-zhigui",
+    "url_en": "https://www.vista.tw/en/blog/luoyang-zhigui",
+    "url_ja": "https://www.vista.tw/ja/blog/luoyang-zhigui",
+    "date": "2022-01-08",
+    "summary": "洞察顧客隱而未知的需求，掌握關鍵時刻影響顧客決策"
+  },
+  {
+    "book": "manager-work-method-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/manager-work-method-book-review",
+    "url_en": "https://www.vista.tw/en/blog/manager-work-method-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/manager-work-method-book-review",
+    "date": "2026-09-20",
+    "summary": "在AI會給答案的時代，主管更要自己定義問題帶領團隊"
+  },
+  {
+    "book": "marketing-is-an-organic-creature-looking",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/marketing-is-an-organic-creature-looking",
+    "url_en": "https://www.vista.tw/en/blog/marketing-is-an-organic-creature-looking",
+    "url_ja": "https://www.vista.tw/ja/blog/marketing-is-an-organic-creature-looking",
+    "date": "2013-09-09",
+    "summary": "從反脆弱的角度看行銷，讓企業與個人在變動中愈挫愈強"
+  },
+  {
+    "book": "mckinsey-ceo-for-all-seasons-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review",
+    "url_en": "https://www.vista.tw/en/blog/mckinsey-ceo-for-all-seasons-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/mckinsey-ceo-for-all-seasons-book-review",
+    "date": "2026-10-13",
+    "summary": "麥肯錫研究兩千位執行長，看CEO如何隨不同季節蛻變"
+  },
+  {
+    "book": "mental-rehearsal-uncertain-times",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/mental-rehearsal-uncertain-times",
+    "url_en": "https://www.vista.tw/en/blog/mental-rehearsal-uncertain-times",
+    "url_ja": "https://www.vista.tw/ja/blog/mental-rehearsal-uncertain-times",
+    "date": "2026-08-10",
+    "summary": "用每天五分鐘的心智預演，在不確定的時代先把反應練熟"
+  },
+  {
+    "book": "money-is-a-choice-not-a-math-problem",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/money-is-a-choice-not-a-math-problem",
+    "url_en": "https://www.vista.tw/en/blog/money-is-a-choice-not-a-math-problem",
+    "url_ja": "https://www.vista.tw/ja/blog/money-is-a-choice-not-a-math-problem",
+    "date": "2026-06-04",
+    "summary": "把花錢當成價值的選擇題，學會花得懂、花得值"
+  },
+  {
+    "book": "more-motivation-is-your-ability-live",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/more-motivation-is-your-ability-live",
+    "url_en": "https://www.vista.tw/en/blog/more-motivation-is-your-ability-live",
+    "url_ja": "https://www.vista.tw/ja/blog/more-motivation-is-your-ability-live",
+    "date": "2018-04-20",
+    "summary": "多做讓自己心動的事，用多動力拓展斜槓人生"
+  },
+  {
+    "book": "mufan-wujiang-memoir-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/mufan-wujiang-memoir-book-review",
+    "url_en": "https://www.vista.tw/en/blog/mufan-wujiang-memoir-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/mufan-wujiang-memoir-book-review",
+    "date": "2026-10-12",
+    "summary": "一部不修飾也不辯護的回憶錄，寫下平凡人的半生"
+  },
+  {
+    "book": "not-sacrifice-but-fulfillment-to-every",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/not-sacrifice-but-fulfillment-to-every",
+    "url_en": "https://www.vista.tw/en/blog/not-sacrifice-but-fulfillment-to-every",
+    "url_ja": "https://www.vista.tw/ja/blog/not-sacrifice-but-fulfillment-to-every",
+    "date": "2025-07-11",
+    "summary": "母職、教養與自我實現交織，工作媽媽寫給自己的人生手札"
+  },
+  {
+    "book": "ogsm-2-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/ogsm-2-book-review",
+    "url_en": "https://www.vista.tw/en/blog/ogsm-2-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/ogsm-2-book-review",
+    "date": "2026-11-04",
+    "summary": "用一張表把公司策略接到每個人手上的工作，讓團隊對齊目標"
+  },
+  {
+    "book": "omurice-added-value",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/omurice-added-value",
+    "url_en": "https://www.vista.tw/en/blog/omurice-added-value",
+    "url_ja": "https://www.vista.tw/ja/blog/omurice-added-value",
+    "date": "2026-07-17",
+    "summary": "AI 抹平作業之後，學會為商品與自己創造附加價值"
+  },
+  {
+    "book": "one-hit-will-hit-reading-experience",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/participate-in-one-hit-thoughts-from",
+    "url_en": "https://www.vista.tw/en/blog/participate-in-one-hit-thoughts-from",
+    "url_ja": "https://www.vista.tw/ja/blog/participate-in-one-hit-thoughts-from",
+    "date": "2019-05-11",
+    "summary": "簡報的價值在於讓目標受眾改變思維並採取行動"
+  },
+  {
+    "book": "one-hit-will-hit-reading-experience",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/one-hit-will-hit-reading-experience",
+    "url_en": "https://www.vista.tw/en/blog/one-hit-will-hit-reading-experience",
+    "url_ja": "https://www.vista.tw/ja/blog/one-hit-will-hit-reading-experience",
+    "date": "2021-11-27",
+    "summary": "設計有效的簡報，要先從擬定內容策略與釐清目的開始"
+  },
+  {
+    "book": "outcome-thinking-ryu-rang-do-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/outcome-thinking-ryu-rang-do-review",
+    "url_en": "https://www.vista.tw/en/blog/outcome-thinking-ryu-rang-do-review",
+    "url_ja": "https://www.vista.tw/ja/blog/outcome-thinking-ryu-rang-do-review",
+    "date": "2026-12-06",
+    "summary": "先問清楚對方要什麼，把做完變成做好的三個工作習慣"
+  },
+  {
+    "book": "platform-revolution-embrace-the-platform-and",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/platform-revolution-embrace-the-platform-and",
+    "url_en": "https://www.vista.tw/en/blog/platform-revolution-embrace-the-platform-and",
+    "url_ja": "https://www.vista.tw/ja/blog/platform-revolution-embrace-the-platform-and",
+    "date": "2015-03-29",
+    "summary": "從平臺生態圈的角度，看懂社交、購物、遊戲與媒體的商業模式"
+  },
+  {
+    "book": "precision-questioning-skills-ai-era",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/precision-questioning-skills-ai-era",
+    "url_en": "https://www.vista.tw/en/blog/precision-questioning-skills-ai-era",
+    "url_ja": "https://www.vista.tw/ja/blog/precision-questioning-skills-ai-era",
+    "date": "2026-01-20",
+    "summary": "把提問練成可複製的技術，在會議、談判與 AI 對話中掌握主導權"
+  },
+  {
+    "book": "presentation-17-wins-1-loss-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review",
+    "url_en": "https://www.vista.tw/en/blog/presentation-17-wins-1-loss-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/presentation-17-wins-1-loss-book-review",
+    "date": "2026-11-27",
+    "summary": "把簡報當成提案談判，開口前的功課決定了大半勝負"
+  },
+  {
+    "book": "presentation-technique-book-review",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/presentation-technique-book-review",
+    "url_en": "https://www.vista.tw/en/blog/presentation-technique-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/presentation-technique-book-review",
+    "date": "2026-03-22",
+    "summary": "從傳播學視角看簡報的本質，以及 AI 時代上臺的人為何仍是你"
+  },
+  {
+    "book": "primal-intelligence",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/primal-intelligence",
+    "url_en": "https://www.vista.tw/en/blog/primal-intelligence",
+    "url_ja": "https://www.vista.tw/ja/blog/primal-intelligence",
+    "date": "2026-07-04",
+    "summary": "重新打開直覺、想像力、情緒與常識，把判斷與品味留給自己"
+  },
+  {
+    "book": "project-x-from-job-hunting-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/project-x-from-job-hunting-to",
+    "url_en": "https://www.vista.tw/en/blog/project-x-from-job-hunting-to",
+    "url_ja": "https://www.vista.tw/ja/blog/project-x-from-job-hunting-to",
+    "date": "2018-02-19",
+    "summary": "從求職到職場應對，凡事先往後想兩步再行動"
+  },
+  {
+    "book": "protagonist-mode-growth-mindset",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/protagonist-mode-growth-mindset",
+    "url_en": "https://www.vista.tw/en/blog/protagonist-mode-growth-mindset",
+    "url_ja": "https://www.vista.tw/ja/blog/protagonist-mode-growth-mindset",
+    "date": "2026-02-19",
+    "summary": "成長不需要找，只需要做；不需要苦，只需要誠"
+  },
+  {
+    "book": "quickly-build-a-super-popular-website",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/quickly-build-a-super-popular-website",
+    "url_en": "https://www.vista.tw/en/blog/quickly-build-a-super-popular-website",
+    "url_ja": "https://www.vista.tw/ja/blog/quickly-build-a-super-popular-website",
+    "date": "2015-04-02",
+    "summary": "掌握視覺傳達的訣竅，用案例與觀念圖事半功倍做網路行銷"
+  },
+  {
+    "book": "reading-and-listening-experience-of-lightning",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/reading-and-listening-experience-of-lightning",
+    "url_en": "https://www.vista.tw/en/blog/reading-and-listening-experience-of-lightning",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-and-listening-experience-of-lightning",
+    "date": "2019-02-25",
+    "summary": "強化解決問題的能力，從新創團隊常踩的陷阱學起"
+  },
+  {
+    "book": "reading-experience-of-building-360-degree-marketing",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-building-360-degree-marketing",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-building-360-degree-marketing",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-building-360-degree-marketing",
+    "date": "2021-10-16",
+    "summary": "從產品經理的視角，學會打造產品力與整合行銷"
+  },
+  {
+    "book": "reading-experience-of-creativity-from-scratch",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-creativity-from-scratch",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-creativity-from-scratch",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-creativity-from-scratch",
+    "date": "2020-05-03",
+    "summary": "創意是一門可練習的藝術，用五個步驟讓發想有跡可循"
+  },
+  {
+    "book": "reading-experience-of-creativity-from-scratch",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-creativity-from-scratch",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-creativity-from-scratch",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-creativity-from-scratch",
+    "date": "2021-11-02",
+    "summary": "創意是一門可練習的藝術，用五個步驟讓發想有跡可循"
+  },
+  {
+    "book": "reading-experience-of-if-you-want",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/reading-experience-of-if-you-want",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-if-you-want",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-if-you-want",
+    "date": "2021-11-19",
+    "summary": "像記帳一樣記錄時間，把最好的時段留給自己"
+  },
+  {
+    "book": "reading-experience-of-screenwriting-class-at",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-screenwriting-class-at",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-screenwriting-class-at",
+    "date": "2018-12-24",
+    "summary": "為零經驗的編劇初學者打破知識詛咒，從入門一路帶到入行"
+  },
+  {
+    "book": "reading-experience-of-small-group-effect",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/reading-experience-of-small-group-effect",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-small-group-effect",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-small-group-effect",
+    "date": "2021-11-28",
+    "summary": "善用利益驅動力，把社群經營好的三個基準點"
+  },
+  {
+    "book": "reading-experience-of-storytelling-marketing-by",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-storytelling-marketing-by",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-storytelling-marketing-by",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-storytelling-marketing-by",
+    "date": "2018-12-19",
+    "summary": "挖掘故事的感動瞬間，用說故事的架構溝通與行銷"
+  },
+  {
+    "book": "reading-experience-of-tadanori-yokoo-and",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-tadanori-yokoo-and",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-tadanori-yokoo-and",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-tadanori-yokoo-and",
+    "date": "2021-10-29",
+    "summary": "十位年過八旬的創作者談把握當下，一輩子都能持續創作"
+  },
+  {
+    "book": "reading-experience-of-the-money-you",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/money-flows-back-book-review-wealth-mindset",
+    "url_en": "https://www.vista.tw/en/blog/money-flows-back-book-review-wealth-mindset",
+    "url_ja": "https://www.vista.tw/ja/blog/money-flows-back-book-review-wealth-mindset",
+    "date": "2019-04-09",
+    "summary": "打破用錢的迷思，用九項心流體驗啟動金錢螺旋"
+  },
+  {
+    "book": "reading-experience-of-the-money-you",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-the-money-you",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-the-money-you",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-the-money-you",
+    "date": "2022-01-01",
+    "summary": "花錢重在選擇與集中，為興趣冒險找到成功的鑰匙"
+  },
+  {
+    "book": "reading-experience-of-the-most-important",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-the-most-important",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-the-most-important",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-the-most-important",
+    "date": "2017-10-01",
+    "summary": "聽大師的話先建立投資的先備知識，別讓投資受傷"
+  },
+  {
+    "book": "reading-experience-of-whole-network-marketing",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reading-experience-of-whole-network-marketing",
+    "url_en": "https://www.vista.tw/en/blog/reading-experience-of-whole-network-marketing",
+    "url_ja": "https://www.vista.tw/ja/blog/reading-experience-of-whole-network-marketing",
+    "date": "2021-11-01",
+    "summary": "從理解產品、需求與市場做起，釐清雜亂的行銷思路"
+  },
+  {
+    "book": "rebirth-from-adversity-how-to-strengthen",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/rebirth-from-adversity-how-to-strengthen",
+    "url_en": "https://www.vista.tw/en/blog/rebirth-from-adversity-how-to-strengthen",
+    "url_ja": "https://www.vista.tw/ja/blog/rebirth-from-adversity-how-to-strengthen",
+    "date": "2025-05-08",
+    "summary": "用 CO2RE 模型與 LEAD 四步驟強化逆商，在變局中從逆境重生"
+  },
+  {
+    "book": "recommended-preface-of-mit-golden-entrepreneurship",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-of-mit-golden-entrepreneurship",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-of-mit-golden-entrepreneurship",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-of-mit-golden-entrepreneurship",
+    "date": "2018-07-14",
+    "summary": "創業就是要一步一腳印，按部就班走完系統化的創業流程"
+  },
+  {
+    "book": "recommended-preface-to-77-copywriting-tips",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-77-copywriting-tips",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-77-copywriting-tips",
+    "date": "2025-11-08",
+    "summary": "文案寫作是一段精神旅程，用實用技巧寫出讓人想買的文字"
+  },
+  {
+    "book": "recommended-preface-to-a-complete-collection",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-a-complete-collection",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-a-complete-collection",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-a-complete-collection",
+    "date": "2020-04-18",
+    "summary": "從建立好習慣開始，用幸福公式打造理想人生"
+  },
+  {
+    "book": "recommended-preface-to-adults-weekend-entrepreneurship",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-adults-weekend-entrepreneurship",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-adults-weekend-entrepreneurship",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-adults-weekend-entrepreneurship",
+    "date": "2020-08-31",
+    "summary": "上班族利用周末，用低風險方式開創斜槓事業"
+  },
+  {
+    "book": "recommended-preface-to-atomic-time-dont",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-atomic-time",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-atomic-time",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-atomic-time",
+    "date": "2021-07-29",
+    "summary": "善用下班後的晚間時段，展開斜槓的第二人生"
+  },
+  {
+    "book": "recommended-preface-to-atomic-time-dont",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-atomic-time-dont",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-atomic-time-dont",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-atomic-time-dont",
+    "date": "2021-11-04",
+    "summary": "不求做得好但求做得久，善用下班後的時間經營第二人生"
+  },
+  {
+    "book": "recommended-preface-to-breaking-trends-your",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-breaking-trends-your",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-breaking-trends-your",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-breaking-trends-your",
+    "date": "2019-04-10",
+    "summary": "少數關鍵如何帶動潮流，理解影響力的引爆點"
+  },
+  {
+    "book": "recommended-preface-to-building-popular-jukeli",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-building-popular-jukeli-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-building-popular-jukeli-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-building-popular-jukeli-1",
+    "date": "2020-04-18",
+    "summary": "做出客戶真正想要的產品與服務，用多管道找到集客力"
+  },
+  {
+    "book": "recommended-preface-to-cash-level-literary-power",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-cash-level-literary-power",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-cash-level-literary-power",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-cash-level-literary-power",
+    "date": "2022-03-26",
+    "summary": "打造文字力，把眼球與流量轉換為實際訂單"
+  },
+  {
+    "book": "recommended-preface-to-community-effect-when",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-community-effect-when",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-community-effect-when",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-community-effect-when",
+    "date": "2012-09-13",
+    "summary": "從社群網站的小圈圈，看社群如何改變我們的生活"
+  },
+  {
+    "book": "recommended-preface-to-competition-starts-from",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-competition-starts-from-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-competition-starts-from-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-competition-starts-from-1",
+    "date": "2020-04-19",
+    "summary": "從網球內在遊戲的觀點，學會靠實戰演練真正學會"
+  },
+  {
+    "book": "recommended-preface-to-dami-economics-information",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-dami-economics-information",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-dami-economics-information",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-dami-economics-information",
+    "date": "2020-03-25",
+    "summary": "向自閉症者取經，學會抵抗資訊焦慮並維持客觀"
+  },
+  {
+    "book": "recommended-preface-to-deliberate-self-study-that",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-deliberate-self-study-that",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-deliberate-self-study-that",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-deliberate-self-study-that",
+    "date": "2019-05-12",
+    "summary": "刻意自學的三階段，把讀書的輸入轉為輸出"
+  },
+  {
+    "book": "recommended-preface-to-domineering-masayoshi-sons",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-domineering-masayoshi-sons-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-domineering-masayoshi-sons-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-domineering-masayoshi-sons-1",
+    "date": "2020-04-25",
+    "summary": "透過孫正義核心幕僚的視角，理解他以小博大的領導哲學"
+  },
+  {
+    "book": "recommended-preface-to-dual-track-transformation-the",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-dual-track-transformation-the-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-dual-track-transformation-the-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-dual-track-transformation-the-1",
+    "date": "2020-04-18",
+    "summary": "企業轉型要兼顧既有業務升級與新市場開發"
+  },
+  {
+    "book": "recommended-preface-to-efficient-reading-methods",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-efficient-reading-methods",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-efficient-reading-methods",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-efficient-reading-methods",
+    "date": "2025-11-08",
+    "summary": "學習高所得者的高效閱讀，讓閱讀成為豐富人生的習慣"
+  },
+  {
+    "book": "recommended-preface-to-finding-your-ideal",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-finding-your-ideal",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal",
+    "date": "2019-09-07",
+    "summary": "獨立工作者用16個祕訣勾勒事業藍圖，找到理想客戶"
+  },
+  {
+    "book": "recommended-preface-to-iron-rules-for",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-iron-rules-for-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-iron-rules-for-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-iron-rules-for-1",
+    "date": "2020-05-31",
+    "summary": "建立自家官網的主場優勢，不必全靠平臺也能把商品賣好"
+  },
+  {
+    "book": "recommended-preface-to-jobs-letter-box",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-jobs-letter-box",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-jobs-letter-box",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-jobs-letter-box",
+    "date": "2019-04-20",
+    "summary": "從賈伯斯的信件，重新認識這位創業家的思維與風格"
+  },
+  {
+    "book": "recommended-preface-to-key-thoughts-on",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/key-thoughts-on-big-data-action",
+    "url_en": "https://www.vista.tw/en/blog/key-thoughts-on-big-data-action",
+    "url_ja": "https://www.vista.tw/ja/blog/key-thoughts-on-big-data-action",
+    "date": "2015-03-31",
+    "summary": "以阿里巴巴實戰經驗，建立有價值才有產值的大數據思維"
+  },
+  {
+    "book": "recommended-preface-to-key-thoughts-on",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-key-thoughts-on",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-key-thoughts-on",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-key-thoughts-on",
+    "date": "2020-03-11",
+    "summary": "以人為本看大數據，用數據解決工作與生活的實際問題"
+  },
+  {
+    "book": "recommended-preface-to-lean-entrepreneurship-use",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/lean-entrepreneurship-a-good-book-for",
+    "url_en": "https://www.vista.tw/en/blog/lean-entrepreneurship-a-good-book-for",
+    "url_ja": "https://www.vista.tw/ja/blog/lean-entrepreneurship-a-good-book-for",
+    "date": "2012-09-13",
+    "summary": "創業者可隨時翻閱的工具書，檢視運作商業模式的各種細節"
+  },
+  {
+    "book": "recommended-preface-to-lean-entrepreneurship-use",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-lean-entrepreneurship-use",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-lean-entrepreneurship-use",
+    "date": "2019-05-19",
+    "summary": "用小實驗快速驗證想法，挽起袖子動手做才是創業的起點"
+  },
+  {
+    "book": "recommended-preface-to-learn-decision-making-from",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-learn-decision-making-from",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-learn-decision-making-from",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-learn-decision-making-from",
+    "date": "2018-11-28",
+    "summary": "借鏡 NASA 管理風險的方法，在不確定中做出好決策"
+  },
+  {
+    "book": "recommended-preface-to-let-the-elephant",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-let-the-elephant",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-let-the-elephant",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-let-the-elephant",
+    "date": "2018-04-13",
+    "summary": "矽谷創業教父寫給創業者的指南，值得時常翻閱"
+  },
+  {
+    "book": "recommended-preface-to-live-broadcast-marketing",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-live-broadcast-marketing",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-live-broadcast-marketing",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-live-broadcast-marketing",
+    "date": "2020-05-22",
+    "summary": "從媒體到電商，系統整理直播的發展脈絡與七大法則"
+  },
+  {
+    "book": "recommended-preface-to-logistics-winning-e-commerce",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-logistics-winning-e-commerce",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-logistics-winning-e-commerce",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-logistics-winning-e-commerce",
+    "date": "2020-04-18",
+    "summary": "電子商務是物流、金流與資訊流的戰役，從亞馬遜看物流的重要"
+  },
+  {
+    "book": "recommended-preface-to-mckinsey-thinking-techniques",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-mckinsey-thinking-techniques",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-mckinsey-thinking-techniques",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-mckinsey-thinking-techniques",
+    "date": "2024-02-06",
+    "summary": "把麥肯錫的思考技術，立刻用在簡報、邏輯表達與寫作"
+  },
+  {
+    "book": "recommended-preface-to-mckinseys-precision-questioning",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-mckinseys-precision-questioning",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-mckinseys-precision-questioning",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-mckinseys-precision-questioning",
+    "date": "2018-12-28",
+    "summary": "用提問釐清問題本質，找到該前進的方向"
+  },
+  {
+    "book": "recommended-preface-to-new-life-practices",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-new-life-practices",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-new-life-practices",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-new-life-practices",
+    "date": "2020-05-03",
+    "summary": "按圖索驥調適心態與作息，成為快樂的晨型人"
+  },
+  {
+    "book": "recommended-preface-to-relying-on-relationships",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-relying-on-relationships",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-relying-on-relationships",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-relying-on-relationships",
+    "date": "2020-04-29",
+    "summary": "社群經濟時代，靠口碑與關係讓商品賣不停"
+  },
+  {
+    "book": "recommended-preface-to-shopping-revolution-to",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-shopping-revolution-to",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-shopping-revolution-to",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-shopping-revolution-to",
+    "date": "2020-01-02",
+    "summary": "從顧客的愉悅、優勢與利益出發，展現商品的獨特價值"
+  },
+  {
+    "book": "recommended-preface-to-simon-learning-method",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-simon-learning-method",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-simon-learning-method",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-simon-learning-method",
+    "date": "2023-08-10",
+    "summary": "用組塊拆解知識，在半年內掌握一門新學問"
+  },
+  {
+    "book": "recommended-preface-to-the-era-of",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-era-of-2",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-era-of-2",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-era-of-2",
+    "date": "2020-04-26",
+    "summary": "讓創業少走冤枉路，用系統方法打造受市場追捧的產品"
+  },
+  {
+    "book": "recommended-preface-to-the-era-of-b",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-era-of",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-era-of",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-era-of",
+    "date": "2012-11-27",
+    "summary": "資訊不再稀缺的時代，懂得策展才是核心能力"
+  },
+  {
+    "book": "recommended-preface-to-the-fly-effect",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-fly-effect",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-fly-effect",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-fly-effect",
+    "date": "2023-08-01",
+    "summary": "戴上行為科學的眼鏡，看懂影響日常決策的小事"
+  },
+  {
+    "book": "recommended-preface-to-the-king-of",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-king-of",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-king-of",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of",
+    "date": "2018-04-04",
+    "summary": "善用內容的力量，系統學習內容產製的觀念與流程"
+  },
+  {
+    "book": "recommended-preface-to-the-realm-that",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-realm-that",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-realm-that",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-realm-that",
+    "date": "2020-06-30",
+    "summary": "強化閱讀的體驗與思考，讓讀書帶你抵達更深的境界"
+  },
+  {
+    "book": "recommended-preface-to-the-rules-of",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-read-the-rules-of-profiting",
+    "url_en": "https://www.vista.tw/en/blog/i-read-the-rules-of-profiting",
+    "url_ja": "https://www.vista.tw/ja/blog/i-read-the-rules-of-profiting",
+    "date": "2019-05-07",
+    "summary": "真誠分享與實踐，素人也能一步步走上自媒體獲利之路"
+  },
+  {
+    "book": "recommended-preface-to-the-rules-of",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-rules-of",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-rules-of",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-rules-of",
+    "date": "2021-11-18",
+    "summary": "素人也能靠真誠分享與實踐，一步步經營自媒體"
+  },
+  {
+    "book": "recommended-preface-to-the-science-of",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-science-of-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-science-of-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-science-of-1",
+    "date": "2019-04-22",
+    "summary": "用七種誘因理解注意力科學，在分心時代抓住眾人目光"
+  },
+  {
+    "book": "recommended-preface-to-the-second-brain",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-the-second-brain",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-the-second-brain",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-the-second-brain",
+    "date": "2023-08-05",
+    "summary": "建立知識管理體系，用第二大腦迎接 AI 時代的終身學習"
+  },
+  {
+    "book": "recommended-preface-to-we-create-the",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-we-create-the-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-we-create-the-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-we-create-the-1",
+    "date": "2020-05-03",
+    "summary": "建立假設的獨特框架，用各種視角覺知世界"
+  },
+  {
+    "book": "recommended-preface-to-wechat-legend-zhang",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-wechat-legend-zhang",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-wechat-legend-zhang",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-wechat-legend-zhang",
+    "date": "2019-09-02",
+    "summary": "從微信創辦人的歷程，學習極簡主義與用戶體驗的淬煉"
+  },
+  {
+    "book": "recommended-preface-to-when-is-a",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-when-is-a",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-when-is-a",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-when-is-a",
+    "date": "2018-06-01",
+    "summary": "建立快慢有致的生活節奏，掌握做事的好時機"
+  },
+  {
+    "book": "recommended-preface-to-why-top-notch-executives",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-preface-to-why-top-notch-executives",
+    "url_en": "https://www.vista.tw/en/blog/recommended-preface-to-why-top-notch-executives",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-preface-to-why-top-notch-executives",
+    "date": "2020-04-18",
+    "summary": "學習優秀主管的工作習慣與思維模式，用週間行事曆管理時間"
+  },
+  {
+    "book": "recommended-sequence-for-the-misunderstanding-of",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of",
+    "url_en": "https://www.vista.tw/en/blog/recommended-sequence-for-the-misunderstanding-of",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-sequence-for-the-misunderstanding-of",
+    "date": "2024-02-03",
+    "summary": "懂得洞察數據，做行銷才能避開平均數的陷阱"
+  },
+  {
+    "book": "recommended-sequence-for-traffic-pool-to",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-sequence-for-traffic-pool-to-2",
+    "url_en": "https://www.vista.tw/en/blog/recommended-sequence-for-traffic-pool-to-2",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-sequence-for-traffic-pool-to-2",
+    "date": "2025-10-28",
+    "summary": "從存量找增量、高頻帶高頻，學會用較低成本獲取並轉化流量"
+  },
+  {
+    "book": "recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "url_en": "https://www.vista.tw/en/blog/recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-sequence-of-deep-work-deep-work-self-improvement",
+    "date": "2017-07-25",
+    "summary": "在訊息不斷打斷的年代，杜絕淺薄，找回專注工作的深度能力"
+  },
+  {
+    "book": "recommended-sequence-of-ig-player-success",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/recommended-sequence-of-ig-player-success-1",
+    "url_en": "https://www.vista.tw/en/blog/recommended-sequence-of-ig-player-success-1",
+    "url_ja": "https://www.vista.tw/ja/blog/recommended-sequence-of-ig-player-success-1",
+    "date": "2020-05-29",
+    "summary": "用攝影技巧與經營理念，把 Instagram 帳號經營得有品味又有人追蹤"
+  },
+  {
+    "book": "reverse-division-of-labor",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/reverse-division-of-labor",
+    "url_en": "https://www.vista.tw/en/blog/reverse-division-of-labor",
+    "url_ja": "https://www.vista.tw/ja/blog/reverse-division-of-labor",
+    "date": "2026-07-13",
+    "summary": "一個人搭配一支 AI 軍團，重新想像分工與個人能做到的事"
+  },
+  {
+    "book": "sales-no-longer-rely-on-luck",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/sales-no-longer-rely-on-luck",
+    "url_en": "https://www.vista.tw/en/blog/sales-no-longer-rely-on-luck",
+    "url_ja": "https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck",
+    "date": "2025-11-01",
+    "summary": "拆解日本 B2B 銷售分工與成長流程，讓業績不再靠運氣"
+  },
+  {
+    "book": "scrum-ai-multiplier-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/scrum-ai-multiplier-book-review",
+    "url_en": "https://www.vista.tw/en/blog/scrum-ai-multiplier-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/scrum-ai-multiplier-book-review",
+    "date": "2026-09-04",
+    "summary": "把敏捷管理與 AI 協作結合，一人公司也能用 SCRUM 提升產出"
+  },
+  {
+    "book": "self-created-thinking-life-is-an-eternal",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/self-created-thinking-life-is-an-eternal",
+    "url_en": "https://www.vista.tw/en/blog/self-created-thinking-life-is-an-eternal",
+    "url_ja": "https://www.vista.tw/ja/blog/self-created-thinking-life-is-an-eternal",
+    "date": "2021-05-26",
+    "summary": "把職涯當新創經營，持續迭代、累積盟友，每次轉換都加分"
+  },
+  {
+    "book": "self-discipline-dedication-and-good-communication-skills",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/self-discipline-dedication-and-good-communication-skills",
+    "url_en": "https://www.vista.tw/en/blog/self-discipline-dedication-and-good-communication-skills",
+    "url_ja": "https://www.vista.tw/ja/blog/self-discipline-dedication-and-good-communication-skills",
+    "date": "2018-01-06",
+    "summary": "迎接零工經濟，自律、敬業與溝通是多重身分必備的三件事"
+  },
+  {
+    "book": "self-home-entrepreneurship-bible-teaches-you-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/self-home-entrepreneurship-bible-teaches-you-to",
+    "url_en": "https://www.vista.tw/en/blog/self-home-entrepreneurship-bible-teaches-you-to",
+    "url_ja": "https://www.vista.tw/ja/blog/self-home-entrepreneurship-bible-teaches-you-to",
+    "date": "2020-05-27",
+    "summary": "用九宮格盤點資源，開拓多元收入來源，在家也能一人創業"
+  },
+  {
+    "book": "selling-trust-not-products",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/selling-trust-not-products",
+    "url_en": "https://www.vista.tw/en/blog/selling-trust-not-products",
+    "url_ja": "https://www.vista.tw/ja/blog/selling-trust-not-products",
+    "date": "2026-05-12",
+    "summary": "AI 時代客戶為何跟你買，靠的是讓人覺得非你不可的信任"
+  },
+  {
+    "book": "shape-of-taste-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/shape-of-taste-book-review",
+    "url_en": "https://www.vista.tw/en/blog/shape-of-taste-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/shape-of-taste-book-review",
+    "date": "2026-11-30",
+    "summary": "看懂情緒與感官如何左右我們買什麼、吃什麼"
+  },
+  {
+    "book": "silicon-valleys-most-powerful-product-project",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/silicon-valleys-most-powerful-product-project",
+    "url_en": "https://www.vista.tw/en/blog/silicon-valleys-most-powerful-product-project",
+    "url_ja": "https://www.vista.tw/ja/blog/silicon-valleys-most-powerful-product-project",
+    "date": "2019-04-30",
+    "summary": "想走產品經理之路，從零到一打造產品的實踐流程"
+  },
+  {
+    "book": "simple-thinking-lines-former-ceo-reveals",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/simple-thinking-lines-former-ceo-reveals",
+    "url_en": "https://www.vista.tw/en/blog/simple-thinking-lines-former-ceo-reveals",
+    "url_ja": "https://www.vista.tw/ja/blog/simple-thinking-lines-former-ceo-reveals",
+    "date": "2020-02-23",
+    "summary": "從 LINE 前執行長的經驗，學會把複雜的事想簡單再做到位"
+  },
+  {
+    "book": "smart-etf-investment-method-it-doesnt",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/smart-etf-investment-method-it-doesnt",
+    "url_en": "https://www.vista.tw/en/blog/smart-etf-investment-method-it-doesnt",
+    "url_ja": "https://www.vista.tw/ja/blog/smart-etf-investment-method-it-doesnt",
+    "date": "2022-03-15",
+    "summary": "不必看懂財報，用簡單明瞭的 ETF 方法為退休金避開常見的坑"
+  },
+  {
+    "book": "social-influence-social-roi-we-are-all",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/social-influence-social-roi-we-are-all",
+    "url_en": "https://www.vista.tw/en/blog/social-influence-social-roi-we-are-all",
+    "url_ja": "https://www.vista.tw/ja/blog/social-influence-social-roi-we-are-all",
+    "date": "2015-04-03",
+    "summary": "從實務案例看社群媒體如何帶來影響力與成效"
+  },
+  {
+    "book": "social-science-research-writing-tsai",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/social-science-research-writing-tsai",
+    "url_en": "https://www.vista.tw/en/blog/social-science-research-writing-tsai",
+    "url_ja": "https://www.vista.tw/ja/blog/social-science-research-writing-tsai",
+    "date": "2026-02-20",
+    "summary": "把學術寫作當成可系統化的流程，從認知校正一路到順利投稿"
+  },
+  {
+    "book": "start-your-novel-journey-with-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/start-your-novel-journey-with-the",
+    "url_en": "https://www.vista.tw/en/blog/start-your-novel-journey-with-the",
+    "url_ja": "https://www.vista.tw/ja/blog/start-your-novel-journey-with-the",
+    "date": "2020-03-03",
+    "summary": "從說故事的技巧入門，學會讓讀者欲罷不能的小說寫法"
+  },
+  {
+    "book": "startup-of-you-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/startup-of-you-book-review",
+    "url_en": "https://www.vista.tw/en/blog/startup-of-you-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/startup-of-you-book-review",
+    "date": "2026-10-07",
+    "summary": "用 ABZ 計畫先想好退路，把職涯當新創來經營"
+  },
+  {
+    "book": "stop-blindly-pursuing-traffic-the-secret",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret",
+    "url_en": "https://www.vista.tw/en/blog/stop-blindly-pursuing-traffic-the-secret",
+    "url_ja": "https://www.vista.tw/ja/blog/stop-blindly-pursuing-traffic-the-secret",
+    "date": "2025-12-04",
+    "summary": "小電商創業先顧好自己的能量，再談選品、行銷與長久經營"
+  },
+  {
+    "book": "sun-yun-suan-biography",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/sun-yun-suan-biography",
+    "url_en": "https://www.vista.tw/en/blog/sun-yun-suan-biography",
+    "url_ja": "https://www.vista.tw/ja/blog/sun-yun-suan-biography",
+    "date": "2026-04-29",
+    "summary": "重讀工程師精神，看一位行政院長如何把臺灣扛起來"
+  },
+  {
+    "book": "super-speed-writing-write-heart-breaking-key",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/super-speed-writing-write-heart-breaking-key",
+    "url_en": "https://www.vista.tw/en/blog/super-speed-writing-write-heart-breaking-key",
+    "url_ja": "https://www.vista.tw/ja/blog/super-speed-writing-write-heart-breaking-key",
+    "date": "2020-07-10",
+    "summary": "掌握讀者思維，用短短幾十秒寫出打動人心的關鍵句"
+  },
+  {
+    "book": "superagency-direction-over-answers",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/superagency-direction-over-answers",
+    "url_en": "https://www.vista.tw/en/blog/superagency-direction-over-answers",
+    "url_ja": "https://www.vista.tw/ja/blog/superagency-direction-over-answers",
+    "date": "2026-08-09",
+    "summary": "AI 讓答案變便宜之後，稀缺的是你想去哪裡的方向感"
+  },
+  {
+    "book": "techniques-for-getting-on-stage-master",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/techniques-for-getting-on-stage-master",
+    "url_en": "https://www.vista.tw/en/blog/techniques-for-getting-on-stage-master",
+    "url_ja": "https://www.vista.tw/ja/blog/techniques-for-getting-on-stage-master",
+    "date": "2015-03-29",
+    "summary": "掌握上臺簡報與表達的細節，累積自信與臨場表現"
+  },
+  {
+    "book": "test-tools-21-thinking-tools-to-effectively",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively",
+    "url_en": "https://www.vista.tw/en/blog/test-tools-21-thinking-tools-to-effectively",
+    "url_ja": "https://www.vista.tw/ja/blog/test-tools-21-thinking-tools-to-effectively",
+    "date": "2025-11-07",
+    "summary": "用備忘錄、九宮格、心智圖等思考道具，持續激發企劃與創意"
+  },
+  {
+    "book": "the-13-atomic-habits-of-the",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/the-13-atomic-habits-of-the",
+    "url_en": "https://www.vista.tw/en/blog/the-13-atomic-habits-of-the",
+    "url_ja": "https://www.vista.tw/ja/blog/the-13-atomic-habits-of-the",
+    "date": "2021-11-07",
+    "summary": "十三位作者分享斜槓族如何靠好習慣跨界發展"
+  },
+  {
+    "book": "the-best-year-5-steps-to",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/the-best-year-5-steps-to",
+    "url_en": "https://www.vista.tw/en/blog/the-best-year-5-steps-to",
+    "url_ja": "https://www.vista.tw/ja/blog/the-best-year-5-steps-to",
+    "date": "2018-11-30",
+    "summary": "寫下目標、擬定可行計畫，動手設計屬於自己的一年"
+  },
+  {
+    "book": "the-most-critical-thing-to-success",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/the-most-critical-thing-to-success",
+    "url_en": "https://www.vista.tw/en/blog/the-most-critical-thing-to-success",
+    "url_ja": "https://www.vista.tw/ja/blog/the-most-critical-thing-to-success",
+    "date": "2019-04-25",
+    "summary": "學會管控不如預期的突發狀況，過上快慢有致的人生"
+  },
+  {
+    "book": "the-prophet-gibran-reading-guide",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/the-prophet-gibran-reading-guide",
+    "url_en": "https://www.vista.tw/en/blog/the-prophet-gibran-reading-guide",
+    "url_ja": "https://www.vista.tw/ja/blog/the-prophet-gibran-reading-guide",
+    "date": "2026-06-02",
+    "summary": "百年前的詩意智慧如何照進今日生活，以及這本書該怎麼讀"
+  },
+  {
+    "book": "the-soul-of-money-post-reading-experiment",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/the-soul-of-money-post-reading-experiment",
+    "url_en": "https://www.vista.tw/en/blog/the-soul-of-money-post-reading-experiment",
+    "url_ja": "https://www.vista.tw/ja/blog/the-soul-of-money-post-reading-experiment",
+    "date": "2018-05-15",
+    "summary": "用三千元做讀後實驗，體會金錢流動帶來的連結與影響"
+  },
+  {
+    "book": "the-story-of-life-is-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/the-story-of-life-is-the",
+    "url_en": "https://www.vista.tw/en/blog/the-story-of-life-is-the",
+    "url_ja": "https://www.vista.tw/ja/blog/the-story-of-life-is-the",
+    "date": "2025-05-22",
+    "summary": "用自己的故事取代數據說服，學會有溫度地表達與連結他人"
+  },
+  {
+    "book": "the-systems-leader-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/the-systems-leader-review",
+    "url_en": "https://www.vista.tw/en/blog/the-systems-leader-review",
+    "url_ja": "https://www.vista.tw/ja/blog/the-systems-leader-review",
+    "date": "2026-07-16",
+    "summary": "拆解領導者面對的五大交叉壓力，一人公司也適用"
+  },
+  {
+    "book": "there-is-no-one-in-our",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/there-is-no-one-in-our",
+    "url_en": "https://www.vista.tw/en/blog/there-is-no-one-in-our",
+    "url_ja": "https://www.vista.tw/ja/blog/there-is-no-one-in-our",
+    "date": "2015-03-31",
+    "summary": "善用雲端服務，以信任管理遠距與自由工作團隊"
+  },
+  {
+    "book": "think-like-amazon-digital-growth",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/think-like-amazon-digital-growth",
+    "url_en": "https://www.vista.tw/en/blog/think-like-amazon-digital-growth",
+    "url_ja": "https://www.vista.tw/ja/blog/think-like-amazon-digital-growth",
+    "date": "2026-01-15",
+    "summary": "不是學做大，而是學亞馬遜的 Day 1 心態與數位成長做法"
+  },
+  {
+    "book": "thoughts-and-challenges-of-starting-a",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/thoughts-and-challenges-of-starting-a",
+    "url_en": "https://www.vista.tw/en/blog/thoughts-and-challenges-of-starting-a",
+    "url_ja": "https://www.vista.tw/ja/blog/thoughts-and-challenges-of-starting-a",
+    "date": "2020-06-01",
+    "summary": "掌握一人公司的起步心法與原則，再回頭讀第一本更有收穫"
+  },
+  {
+    "book": "three-minute-logic",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/three-minute-logic",
+    "url_en": "https://www.vista.tw/en/blog/three-minute-logic",
+    "url_ja": "https://www.vista.tw/ja/blog/three-minute-logic",
+    "date": "2026-02-13",
+    "summary": "AI 時代更需要邏輯力，九個啟發幫你把想法說清楚"
+  },
+  {
+    "book": "three-things-learning-to-sales-with",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/three-things-learning-to-sales-with",
+    "url_en": "https://www.vista.tw/en/blog/three-things-learning-to-sales-with",
+    "url_ja": "https://www.vista.tw/ja/blog/three-things-learning-to-sales-with",
+    "date": "2018-01-04",
+    "summary": "從直線銷售說服系統，學產品、信任與關係三件事"
+  },
+  {
+    "book": "transformation-principles-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/transformation-principles-book-review",
+    "url_en": "https://www.vista.tw/en/blog/transformation-principles-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/transformation-principles-book-review",
+    "date": "2026-11-08",
+    "summary": "先問問題有多大，再問市場有多大，學頂尖投資人的選擇邏輯"
+  },
+  {
+    "book": "tsutaya-bookstore-taught-me-user-management",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management",
+    "url_en": "https://www.vista.tw/en/blog/tsutaya-bookstore-taught-me-user-management",
+    "url_ja": "https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management",
+    "date": "2025-10-26",
+    "summary": "從蔦屋書店學留存與用戶經營，替超級用戶創造價值與地位"
+  },
+  {
+    "book": "using-ai-to-create-amateur-influence",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/using-ai-to-create-amateur-influence",
+    "url_en": "https://www.vista.tw/en/blog/using-ai-to-create-amateur-influence",
+    "url_ja": "https://www.vista.tw/ja/blog/using-ai-to-create-amateur-influence",
+    "date": "2025-06-09",
+    "summary": "素人也能用 AI 找到定位、經營內容，勇敢創造並踏實轉彎"
+  },
+  {
+    "book": "vesta-cocoon-diaries-the-force-within",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vesta-cocoon-diaries-the-force-within",
+    "url_en": "https://www.vista.tw/en/blog/vesta-cocoon-diaries-the-force-within",
+    "url_ja": "https://www.vista.tw/ja/blog/vesta-cocoon-diaries-the-force-within",
+    "date": "2021-08-06",
+    "summary": "重新設定內在原力，活出最好的人生版本"
+  },
+  {
+    "book": "vesta-cocoon-diary-dear-john",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vesta-cocoon-diary-dear-john",
+    "url_en": "https://www.vista.tw/en/blog/vesta-cocoon-diary-dear-john",
+    "url_ja": "https://www.vista.tw/ja/blog/vesta-cocoon-diary-dear-john",
+    "date": "2021-08-02",
+    "summary": "以平實筆觸記下人生故事，讀來溫暖又有啟發"
+  },
+  {
+    "book": "vesta-cocoon-diary-nine-steps-to",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vesta-cocoon-diary-nine-steps-to",
+    "url_en": "https://www.vista.tw/en/blog/vesta-cocoon-diary-nine-steps-to",
+    "url_ja": "https://www.vista.tw/ja/blog/vesta-cocoon-diary-nine-steps-to",
+    "date": "2021-08-29",
+    "summary": "按九個步驟擬定離職創業計畫，為自己工作"
+  },
+  {
+    "book": "vestal-cocoon-diary-hacker-thinking",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vestal-cocoon-diary-hacker-thinking",
+    "url_en": "https://www.vista.tw/en/blog/vestal-cocoon-diary-hacker-thinking",
+    "url_ja": "https://www.vista.tw/ja/blog/vestal-cocoon-diary-hacker-thinking",
+    "date": "2021-06-29",
+    "summary": "用聰明的方法抓出生活中的不合理，優化自己的人生"
+  },
+  {
+    "book": "viewing-kyoto-from-the-bookstore-window",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window",
+    "url_en": "https://www.vista.tw/en/blog/viewing-kyoto-from-the-bookstore-window",
+    "url_ja": "https://www.vista.tw/ja/blog/viewing-kyoto-from-the-bookstore-window",
+    "date": "2012-10-08",
+    "summary": "從惠文社的選書哲學，看一本書如何成為通往書店的藏寶圖"
+  },
+  {
+    "book": "vista-cocoon-diary-advanced-reading-and",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-advanced-reading-and",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-advanced-reading-and",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-advanced-reading-and",
+    "date": "2021-08-27",
+    "summary": "克服長文閱讀障礙，學會抓重點、批判思考與論證寫作"
+  },
+  {
+    "book": "vista-cocoon-diary-first-class-people-know",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-first-class-people-know",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-first-class-people-know",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-first-class-people-know",
+    "date": "2021-08-19",
+    "summary": "大人無法全都要，學會取捨並選出成功率較高的選項"
+  },
+  {
+    "book": "vista-cocoon-diary-high-impact-aesthetic-copywriting",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-high-impact-aesthetic-copywriting",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-high-impact-aesthetic-copywriting",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-high-impact-aesthetic-copywriting",
+    "date": "2021-07-07",
+    "summary": "在各大社群平臺寫出有品味又有效果的文案技巧"
+  },
+  {
+    "book": "vista-cocoon-diary-notes-from-the",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-notes-from-the",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-notes-from-the",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-notes-from-the",
+    "date": "2021-08-13",
+    "summary": "把銷售力當成免疫力，賣的是價值、服務與夢想而非產品"
+  },
+  {
+    "book": "vista-cocoon-diary-scenario-marketing-model",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-scenario-marketing-model",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-scenario-marketing-model",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-scenario-marketing-model",
+    "date": "2021-06-17",
+    "summary": "用場景打造完美顧客體驗，在媒體雜訊中說服消費者"
+  },
+  {
+    "book": "vista-cocoon-diary-the-study-of",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-the-study-of",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-the-study-of",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-the-study-of",
+    "date": "2021-07-31",
+    "summary": "從行為經濟學與心理學出發，用六步驟打造顧客首選品牌"
+  },
+  {
+    "book": "vista-cocoon-diary-thinking-and-organizing",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing",
+    "url_en": "https://www.vista.tw/en/blog/vista-cocoon-diary-thinking-and-organizing",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-cocoon-diary-thinking-and-organizing",
+    "date": "2021-07-06",
+    "summary": "從滑翔翼人與飛機人談起，重新整理自己的思考方式"
+  },
+  {
+    "book": "vista-reading-club-introduction-to-traffic",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/vista-reading-club-introduction-to-traffic",
+    "url_en": "https://www.vista.tw/en/blog/vista-reading-club-introduction-to-traffic",
+    "url_ja": "https://www.vista.tw/ja/blog/vista-reading-club-introduction-to-traffic",
+    "date": "2024-02-04",
+    "summary": "透過五十二個練習定位品牌、創作內容並與粉絲互動"
+  },
+  {
+    "book": "want-to-become-a-freelance-worker",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/want-to-become-a-freelance-worker",
+    "url_en": "https://www.vista.tw/en/blog/want-to-become-a-freelance-worker",
+    "url_ja": "https://www.vista.tw/ja/blog/want-to-become-a-freelance-worker",
+    "date": "2019-02-03",
+    "summary": "成為自由工作者的真實生活寫照與理想生活提案"
+  },
+  {
+    "book": "want-to-build-a-personal-brand",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/want-to-build-a-personal-brand-1",
+    "url_en": "https://www.vista.tw/en/blog/want-to-build-a-personal-brand-1",
+    "url_ja": "https://www.vista.tw/ja/blog/want-to-build-a-personal-brand-1",
+    "date": "2020-05-22",
+    "summary": "斜槓藝人的個人品牌經驗，在變動年代尋找突圍方法"
+  },
+  {
+    "book": "wealth-management-after-retirement",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/wealth-management-after-retirement",
+    "url_en": "https://www.vista.tw/en/blog/wealth-management-after-retirement",
+    "url_ja": "https://www.vista.tw/ja/blog/wealth-management-after-retirement",
+    "date": "2026-02-11",
+    "summary": "從法律面規劃養老與遺產，讓老後資產不變成紛爭"
+  },
+  {
+    "book": "wenjies-introduction-to-the-era-of",
+    "contributor": "vista",
+    "type": "reading-group",
+    "url": "https://www.vista.tw/blog/wenjies-introduction-to-the-era-of",
+    "url_en": "https://www.vista.tw/en/blog/wenjies-introduction-to-the-era-of",
+    "url_ja": "https://www.vista.tw/ja/blog/wenjies-introduction-to-the-era-of",
+    "date": "2013-06-12",
+    "summary": "跳離價格競爭，從商品走向服務與體驗的經濟價值"
+  },
+  {
+    "book": "what-time-investment-method-to-increase",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/what-time-investment-method-to-increase",
+    "url_en": "https://www.vista.tw/en/blog/what-time-investment-method-to-increase",
+    "url_ja": "https://www.vista.tw/ja/blog/what-time-investment-method-to-increase",
+    "date": "2020-04-26",
+    "summary": "把時間投資在有興趣又能賺錢的事，創造有意義的時間"
+  },
+  {
+    "book": "why-are-my-fans-ignoring-me",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/why-are-my-fans-ignoring-me-2",
+    "url_en": "https://www.vista.tw/en/blog/why-are-my-fans-ignoring-me-2",
+    "url_ja": "https://www.vista.tw/ja/blog/why-are-my-fans-ignoring-me-2",
+    "date": "2020-05-02",
+    "summary": "不花廣告費，也能學到內容行銷的實戰入門做法"
+  },
+  {
+    "book": "why-customers-will-pay-good-professionalism",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/why-customers-will-pay-good-professionalism",
+    "url_en": "https://www.vista.tw/en/blog/why-customers-will-pay-good-professionalism",
+    "url_ja": "https://www.vista.tw/ja/blog/why-customers-will-pay-good-professionalism",
+    "date": "2019-05-01",
+    "summary": "專業人士從顧客體驗旅程切入，促進訂單轉化"
+  },
+  {
+    "book": "why-do-proposal-masters-use-triangles",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/why-do-proposal-masters-use-triangles",
+    "url_en": "https://www.vista.tw/en/blog/why-do-proposal-masters-use-triangles",
+    "url_ja": "https://www.vista.tw/ja/blog/why-do-proposal-masters-use-triangles",
+    "date": "2018-10-24",
+    "summary": "建立自己的靈感資料庫，讓提案題材隨時可取用"
+  },
+  {
+    "book": "why-greatness-cannot-be-planned-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/why-greatness-cannot-be-planned-review",
+    "url_en": "https://www.vista.tw/en/blog/why-greatness-cannot-be-planned-review",
+    "url_ja": "https://www.vista.tw/ja/blog/why-greatness-cannot-be-planned-review",
+    "date": "2026-11-19",
+    "summary": "目標訂得愈準反而離偉大愈遠，探索比目標更重要"
+  },
+  {
+    "book": "work-reorganized-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/work-reorganized-book-review",
+    "url_en": "https://www.vista.tw/en/blog/work-reorganized-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/work-reorganized-book-review",
+    "date": "2026-09-24",
+    "summary": "AI 接手任務後，看清自己還剩下哪些不可取代的價值"
+  },
+  {
+    "book": "workplace-iceberg-stop-inner-drain",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/workplace-iceberg-stop-inner-drain",
+    "url_en": "https://www.vista.tw/en/blog/workplace-iceberg-stop-inner-drain",
+    "url_ja": "https://www.vista.tw/ja/blog/workplace-iceberg-stop-inner-drain",
+    "date": "2026-08-04",
+    "summary": "看懂職場內耗的四種求生姿態，把腦中重播的未完成事放下"
+  },
+  {
+    "book": "you-can-be-more-than-just",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/i-watched-you-can-be-more",
+    "url_en": "https://www.vista.tw/en/blog/i-watched-you-can-be-more",
+    "url_ja": "https://www.vista.tw/ja/blog/i-watched-you-can-be-more",
+    "date": "2018-07-08",
+    "summary": "在不景氣的年代開拓多元收入，斜槓青年開啟複業時代的行動指南"
+  },
+  {
+    "book": "you-can-be-more-than-just",
+    "contributor": "vista",
+    "type": "talk",
+    "url": "https://www.vista.tw/blog/you-can-be-more-than-just",
+    "url_en": "https://www.vista.tw/en/blog/you-can-be-more-than-just",
+    "url_ja": "https://www.vista.tw/ja/blog/you-can-be-more-than-just",
+    "date": "2023-06-26",
+    "summary": "講座分享如何盤點資源、優化流程，變身成功複業家"
+  },
+  {
+    "book": "you-just-look-hardworking-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/you-just-look-hardworking-book-review",
+    "url_en": "https://www.vista.tw/en/blog/you-just-look-hardworking-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/you-just-look-hardworking-book-review",
+    "date": "2026-03-16",
+    "summary": "別讓假努力消耗精力，找回真正往前推進的方向"
+  },
+  {
+    "book": "youll-understand-at-a-glance-from",
+    "contributor": "vista",
+    "type": "foreword",
+    "url": "https://www.vista.tw/blog/youll-understand-at-a-glance-from",
+    "url_en": "https://www.vista.tw/en/blog/youll-understand-at-a-glance-from",
+    "url_ja": "https://www.vista.tw/ja/blog/youll-understand-at-a-glance-from",
+    "date": "2019-08-19",
+    "summary": "以終為始，先想清楚簡報的目的與結論再動手製作"
+  }
+]

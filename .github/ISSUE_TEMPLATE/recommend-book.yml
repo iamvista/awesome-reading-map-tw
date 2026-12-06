@@ -1,0 +1,70 @@
+name: 推薦一本好書（Recommend a book）
+description: 不必寫長篇心得，說出書名和一兩句推薦理由就好
+title: "[推薦好書] 《》"
+labels: ["recommend-book"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你推薦！送出的內容會公開在這個 issue 裡，請不要填電話、住址等個人資料。
+        已經寫好完整心得的話，請改用「分享讀書心得」表單。
+  - type: input
+    id: title
+    attributes:
+      label: 書名
+      description: 繁體中文版書名，外文書請附原文書名
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 譯本請寫原作者中文譯名
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 推薦理由（60 字內）
+      description: 這本書能幫讀者解決什麼問題，或適合在什麼處境下讀
+    validations:
+      required: true
+  - type: dropdown
+    id: shelf
+    attributes:
+      label: 適合放在哪一座書架
+      options:
+        - 01 閱讀、筆記與學習方法
+        - 02 寫作、文案與內容創作
+        - 03 行銷、品牌與社群
+        - 04 創業、一人公司與斜槓
+        - 05 職場、溝通與職涯
+        - 06 管理、領導與團隊
+        - 07 自我成長、習慣與心態
+        - 08 AI、科技與數位趨勢
+        - 09 商業、經濟與產業
+        - 10 人文、歷史、傳記與生活
+        - 不確定，請維護者判斷
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 你的顯示名稱
+      description: 地圖上要顯示的推薦人名稱，暱稱也可以
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: 你的網站或社群（選填）
+      description: 會放在你的分享者頁面
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 確認事項
+      options:
+        - label: 我同意以上推薦內容以 CC BY 4.0 公開在這份地圖中，日後可隨時要求修改或撤下
+          required: true
+        - label: 我不是這本書的作者（作者介紹自己的書請在備註說明，會放在分享者頁面）
+          required: false

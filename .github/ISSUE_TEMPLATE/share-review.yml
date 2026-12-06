@@ -1,0 +1,85 @@
+name: 分享讀書心得（Share a book review）
+description: 已經公開發表的讀書心得，提交網址收進地圖
+title: "[讀書心得] 《》"
+labels: ["share-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你分享！送出前請先看過[收錄標準](https://github.com/iamvista/awesome-reading-map-tw/blob/main/CONTRIBUTING.md)。
+        心得要公開可讀、不用付費或登入；出版社邀稿或業配請在心得裡揭露。
+  - type: input
+    id: title
+    attributes:
+      label: 書名
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 譯本請寫原作者中文譯名
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 心得網址
+      description: 完整網址，部落格、方格子、Medium、電子報皆可
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: 文章類型
+      options:
+        - 讀書心得
+        - 推薦序
+        - 讀書會紀錄
+        - 講座與訪談
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句話重點（40 字內）
+      description: 這本書能幫讀者什麼，或你最大的收穫。請避免「必讀」「神作」這類用語
+    validations:
+      required: true
+  - type: dropdown
+    id: shelf
+    attributes:
+      label: 適合放在哪一座書架
+      options:
+        - 01 閱讀、筆記與學習方法
+        - 02 寫作、文案與內容創作
+        - 03 行銷、品牌與社群
+        - 04 創業、一人公司與斜槓
+        - 05 職場、溝通與職涯
+        - 06 管理、領導與團隊
+        - 07 自我成長、習慣與心態
+        - 08 AI、科技與數位趨勢
+        - 09 商業、經濟與產業
+        - 10 人文、歷史、傳記與生活
+        - 不確定，請維護者判斷
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 你的顯示名稱
+    validations:
+      required: true
+  - type: textarea
+    id: intro
+    attributes:
+      label: 一段自我介紹與網站（第一次分享才需要，60 字內）
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 確認事項
+      options:
+        - label: 這篇心得是我寫的，或經作者授權代為提交
+          required: true
+        - label: 我同意書名、一句話重點與網址以 CC BY 4.0 公開在這份地圖中（心得全文著作權仍屬於我）
+          required: true

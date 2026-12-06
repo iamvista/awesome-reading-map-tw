@@ -1,0 +1,67 @@
+# Taiwan Reading Map
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Language: English](https://img.shields.io/badge/Language-English-blue.svg)](README.md)
+
+<!-- BEGIN:lang -->
+<!-- END:lang -->
+
+Book reviews and forewords scattered across blog posts, arranged onto ten topic shelves by **the problem you are trying to solve right now**. Every book comes with a one-line takeaway and a link to the full review, so before you start reading you know **what the book can do for you and when it is worth reading**.
+
+> Most of the books on this map are Traditional Chinese editions published in Taiwan, and most reviews are written in Chinese. Where an English version of a review exists on the author's website, the links point to it. English book titles are translations for reference unless they are the original English titles.
+
+The map started with the book reviews Vista Cheng has written over the years on [vista.tw](https://www.vista.tw/), and every reader and author who loves books is welcome to [recommend a book or share a review](CONTRIBUTING.md).
+
+<!-- BEGIN:stats -->
+<!-- END:stats -->
+
+---
+
+## Three principles
+
+1. **Books first, not people.** One book can carry reviews from different people so readers can compare perspectives; every review states its source.
+2. **Say what it does for you.** Every book has a one-line takeaway instead of a vague "great read", so you can decide whether it is worth your time.
+3. **Disclosure.** Forewords are written at a publisher's invitation and are always labeled "Foreword"; contributors' own books are not placed on the shelves, only listed on their own page and marked as such.
+
+---
+
+## Get started
+
+**Start from where you are stuck:**
+
+<!-- BEGIN:tasks -->
+<!-- END:tasks -->
+
+**The ten topic shelves:**
+
+<!-- BEGIN:shelves -->
+<!-- END:shelves -->
+
+**Not sure where to begin? Try these first:**
+
+<!-- BEGIN:featured -->
+<!-- END:featured -->
+
+---
+
+## Full lists
+
+- [Book Index](BOOKS.md): every book on the map
+- [Essays on Reading](ON-READING.md): how to read, take notes and run a book club
+- [Contributors](CONTRIBUTORS.md): the reviews from each contributor
+
+## Share with us
+
+We hope this map becomes a shared bookshelf. You can:
+
+- **Recommend a good book**: no long review needed, just the title and a sentence or two on why. [Recommend it with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml).
+- **Share your book review**: if you have published a review on a blog, Vocus, Medium or a newsletter, [submit the link with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml).
+- **Authors introducing their own books**: authors are welcome to share reviews of other good books; your own books will be listed on your contributor page and marked as your work.
+
+No GitHub account? You can also send it through the [vista.tw contact form](https://www.vista.tw/contact). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
+
+## License
+
+The book data and one-line takeaways are released under [CC BY 4.0](LICENSE); the full reviews linked from here remain the copyright of their authors. The build scripts are released under the MIT License.
+
+Sister maps: [Taiwan AI Learning Resources Map](https://github.com/iamvista/awesome-ai-learning-tw) | [AI for Academic Research and Writing Resources Map](https://github.com/iamvista/awesome-ai-academic-research-zh)

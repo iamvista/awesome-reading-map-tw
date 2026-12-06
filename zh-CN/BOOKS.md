@@ -1,0 +1,284 @@
+<!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
+# 书名索引
+
+共 277 本，依书名笔画排列。想照主题找，请回[总览](README.md)挑书架。
+
+| 书名 | 作者 | 书架 | 心得 |
+|---|---|---|---|
+| 《17胜1败！高胜率简报强化术》 | 新名史典 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/presentation-17-wins-1-loss-book-review) |
+| 《一人公司起步的思维与挑战》 |  | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/thoughts-and-challenges-of-starting-a) |
+| 《一流的人，都懂得如何做选择》 | 土井英司 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-first-class-people-know) |
+| 《一流的人读书，都在哪里画线？》 ⭐ | 土井英司 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-where-do-first-class-people) |
+| 《一流商业人士都在用的行事历．备忘录．笔记活用术》 |  | [阅读、笔记与学习方法](shelves/01-reading.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/a-calendar-used-by-top-business) |
+| 《一看就懂！从NG到OK！制霸职场的简报・资料表达术》 | 天野畅子 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/youll-understand-at-a-glance-from) |
+| 《一个人的获利模式》 |  | [创业、一人公司与斜杠](shelves/04-startup.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/i-read-one-persons-profit-model) |
+| 《一击必中！给职场人的简报策略书》 | 郑君平 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/one-hit-will-hit-reading-experience)、[Vista Cheng・讲座与访谈（2019）](https://www.vista.tw/blog/participate-in-one-hit-thoughts-from) |
+| 《一键获利》 | 尼克．洛普 | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-one-click-to-profit) |
+| 《一听就懂的重点表达术》 |  | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/key-expression-techniques-that-are-easy) |
+| 《人比AI凶》 | 万维钢 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/humans-beat-ai-book-review) |
+| 《人生是永远的测试版》 | 雷德．霍夫曼、Ben Casnocha | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/startup-of-you-book-review) |
+| 《八万小时职涯复利》 ⭐ | 比尔．格利 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/eighty-thousand-hours-career-book-review) |
+| 《三分钟逻辑课》 ⭐ | 蒋巍巍 | [自我成长、习惯与心态](shelves/07-growth.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/three-minute-logic) |
+| 《上台的技术》 | 王永福 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/techniques-for-getting-on-stage-master) |
+| 《土地制富》 | 麦克・伯德 | [商业、经济与产业](shelves/09-business.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/land-trap-wealth-distribution) |
+| 《大人的周末创业》 | 藤井孝一 | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-adults-weekend-entrepreneurship) |
+| 《大数据@工作力》 | 汤玛斯．戴文波特 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/big-data-work-force-how) |
+| 《大数据的关键思考》 | 车品觉 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-key-thoughts-on)、[Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/key-thoughts-on-big-data-action) |
+| 《小群效应》 | 徐志斌 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书会纪录（2021）](https://www.vista.tw/blog/reading-experience-of-small-group-effect) |
+| 《小电商赚大钱》 | 李子建 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・讲座与访谈（2025）](https://www.vista.tw/blog/stop-blindly-pursuing-traffic-the-secret) |
+| 《小说课之王》 | 许荣哲 | [写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/start-your-novel-journey-with-the) |
+| 《工作大重组》 ⭐ | 莱恩．罗斯兰斯基、阿尼许．拉曼 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/work-reorganized-book-review) |
+| 《工作妈妈学会的事》 | 丘美珍 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/not-sacrifice-but-fulfillment-to-every) |
+| 《不上班赚更多》 | 艾玛・甘侬 | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/earn-more-without-working-a-composite) |
+| 《不小心就少了5公斤！49道蔬菜做的伪面条料理》 | 村山由纪子 | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watched-accidentally-lost-5-kilograms) |
+| 《不改变就无法生存》 | 西野亮广 | [行销、品牌与社群](shelves/03-marketing.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/want-to-build-a-personal-brand-1) |
+| 《不忧郁，哪算是工作》 |  | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-if-im-not-melancholy) |
+| 《不靠人类过一年》 | 乔安娜．斯特恩 | [AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/i-am-not-a-robot-book-review) |
+| 《不整理的人生魔法》 ⭐ | 提姆．哈福特 | [自我成长、习惯与心态](shelves/07-growth.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-the-magic-of-unorganized) |
+| 《不办清单》 | pha | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-dont-do-list-the) |
+| 《五十岁，我走到了乌江边》 | 慕凡 | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/mufan-wujiang-memoir-book-review) |
+| 《什么时候是好时候》 | 丹尼尔・品克 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-when-is-a) |
+| 《内在原力》 | 爱瑞克 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diaries-the-force-within) |
+| 《内容行销的王道》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of) |
+| 《内容的力量》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights) |
+| 《反脆弱》 | 纳西姆．尼可拉斯．塔雷伯 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2013）](https://www.vista.tw/blog/marketing-is-an-organic-creature-looking) |
+| 《巴菲特的投资原则》 | 杰瑞米．米勒 | [商业、经济与产业](shelves/09-business.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-warren-buffetts-investment-principles) |
+| 《引诱科学》 | 班・帕尔 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-the-science-of-1) |
+| 《引爆会员经济》 | 萝比．凯尔曼．巴克斯特 | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-detonating-the-membership-economy) |
+| 《引爆趋势》 | 麦尔坎・葛拉威尔 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-breaking-trends-your) |
+| 《心态致胜》 ⭐ | 杜维克 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-mindset-to-win-in) |
+| 《比赛，从心开始》 | 提摩西・高威 | [自我成长、习惯与心态](shelves/07-growth.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-competition-starts-from-1) |
+| 《主角模式》 | 樊登 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/protagonist-mode-growth-mindset) |
+| 《主管的最强工作术》 | 彭建文 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/manager-work-method-book-review) |
+| 《代做功课股份有限公司》 | 古田足日 | [人文、历史、传记与生活](shelves/10-humanities.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-homework-doing-co-ltd) |
+| 《只有「读」书能抵达的境界》 | 斋藤孝 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-the-realm-that) |
+| 《巨人的笔记》 ⭐ | 金翼汉 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2024）](https://www.vista.tw/blog/i-watched-the-giants-notes-a) |
+| 《平台革命》 | 陈威如、余卓轩 | [商业、经济与产业](shelves/09-business.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/platform-revolution-embrace-the-platform-and) |
+| 《平均数的误解》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of) |
+| 《打造360度行销产品力》 | 伊芳 | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/reading-experience-of-building-360-degree-marketing) |
+| 《打造年过40仍是「公司不可或缺的人才」价值的学习的技术》 | 石田淳 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-creating-learning-technologies-for) |
+| 《打造理想人生的习惯大全》 |  | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-a-complete-collection) |
+| 《打造爆红集客力》 | 盖布瑞・温伯格、贾斯汀・梅尔斯 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-building-popular-jukeli-1) |
+| 《未来 1000天》 |  | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/future-1000-days-who-we-become) |
+| 《未来履历书》 | 高桥恭介、田中道昭 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-future-resume-design-your) |
+| 《用AI打造素人影响力》 | Penny | [行销、品牌与社群](shelves/03-marketing.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/using-ai-to-create-amateur-influence) |
+| 《用LINE贴图月入30万！下载率NO.1的香蕉人角色经济必胜技》 | 杨剑雄 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/earn-300000-per-month-with-line) |
+| 《企业创生3．台湾新赛道》 | 黄日灿 | [商业、经济与产业](shelves/09-business.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/enterprise-creation-new-track) |
+| 《先知》 | 咖啡因 | [人文、历史、传记与生活](shelves/10-humanities.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/the-prophet-gibran-reading-guide) |
+| 《全球800CEO必备的应变智商》 | 蒂芬妮．波瓦 | [商业、经济与产业](shelves/09-business.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-essential-adaptive-iq-for) |
+| 《全球思维，在地发威》 | 欧嘉．米兹赫希 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/global-thinking-local-marketing-recommended-preface)、[Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/global-thinking-local-marketing-unique-segmentation) |
+| 《全网行销》 | 许朝阳 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/reading-experience-of-whole-network-marketing) |
+| 《向不容出错、最会管理风险的NASA学决策》 | 中村慎吾 | [管理、领导与团队](shelves/06-leadership.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-learn-decision-making-from) |
+| 《在 AI 时代胜出》 | 永井孝尚 | [职场、沟通与职涯](shelves/05-career.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-winning-in-the-ai-era) |
+| 《在网上让「女性」抢购》 | 谷本理惠子 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-making-women-buy-online) |
+| 《多动力就是你的富能力》 | 堀江贵文 | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/more-motivation-is-your-ability-live) |
+| 《如何让商品畅销又长销？》 | 太田昌宏 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-how-to-make-products) |
+| 《年收入增加10倍的时间投资法》 | 胜间和代 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/what-time-investment-method-to-increase) |
+| 《成功最关键的事》 | DaiGo | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/the-most-critical-thing-to-success) |
+| 《成果思维》 ⭐ | 柳朗道 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/outcome-thinking-ryu-rang-do-review) |
+| 《成为有历史的人》 | 吴宜蓉 | [人文、历史、传记与生活](shelves/10-humanities.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/becoming-a-person-with-history) |
+| 《有光教室》 | 宋怡慧 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/light-classroom-book-review) |
+| 《老后财富管理必修课》 | 张丽瑱、王冠玮 | [商业、经济与产业](shelves/09-business.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/wealth-management-after-retirement) |
+| 《考具》 |  | [写作、文案与内容创作](shelves/02-writing.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively) |
+| 《自宅创业圣经》 |  | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/self-home-entrepreneurship-bible-teaches-you-to) |
+| 《自律到自由的本事》 | 刘奕酉 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou) |
+| 《自流量生活》 | 斯科特．福克斯 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watch-self-traffic-life-creating-a) |
+| 《自家网站大卖的铁则》 | 竹内谦礼 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-iron-rules-for-1) |
+| 《自创思维》 | 雷德．霍夫曼 | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2021）](https://www.vista.tw/blog/self-created-thinking-life-is-an-eternal) |
+| 《自媒体百万获利法则》 | 许维真 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2021）](https://www.vista.tw/blog/recommended-preface-to-the-rules-of)、[Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-the-rules-of-profiting) |
+| 《行销人不可不懂的网红行销实战学》 |  | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/influencer-marketing-practical-guide-review) |
+| 《西蒙学习法》 |  | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-simon-learning-method) |
+| 《低风险创业》 | 樊登 | [创业、一人公司与斜杠](shelves/04-startup.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/low-risk-startup-system) |
+| 《你今天写了没？》 | 金敏植 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・书摘（2018）](https://www.vista.tw/blog/have-you-written-today-book-excerpt-1) |
+| 《你只是看起来很努力》 | 李尚龙 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/you-just-look-hardworking-book-review) |
+| 《你可以不只是上班族》 | 克里斯．古利博 | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・讲座与访谈（2023）](https://www.vista.tw/blog/you-can-be-more-than-just)、[Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watched-you-can-be-more) |
+| 《你要如何衡量你的人生？》 | 克雷顿．克里斯汀生、詹姆斯．欧沃斯、凯伦．狄伦 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2013）](https://www.vista.tw/blog/how-do-you-measure-your-life) |
+| 《利他存折》 | 梅塔 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/altruistic-passbook-accumulate-every-day-and) |
+| 《删到只剩二十字》 | 利普舒兹信元夏代 | [写作、文案与内容创作](shelves/02-writing.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-deleted-to-only-twenty) |
+| 《忘形流简报思考术》 | 张忘形 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-zangxingliu-briefing-thinking-technique) |
+| 《快成长时代》 | 艾许・莫瑞亚 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-the-era-of-2) |
+| 《快速打造超人气网站》 | 史蒂芬妮・戴蒙 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/quickly-build-a-super-popular-website) |
+| 《我用模组化简报，解决99.9%的工作难题》 | 刘奕酉 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/i-use-modular-presentations-to-solve) |
+| 《我是GaryVee》 | Gary Vaynerchuk | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/i-am-garyvee-the-ultimate-social) |
+| 《我们用「假设」创造世界》 | 佐渡岛庸平 | [商业、经济与产业](shelves/09-business.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-we-create-the-1) |
+| 《我们办公室没有人！》 | 权自强 | [管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/there-is-no-one-in-our) |
+| 《找出理想客户》 |  | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal) |
+| 《找到你的甜蜜点》 | 山姆・理查德 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/find-your-sweet-spot) |
+| 《投资最重要的事》 | 霍华・马克斯 | [商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2017）](https://www.vista.tw/blog/reading-experience-of-the-most-important) |
+| 《每天写一张神可贴，九成愿望都能实现！》 | 坂下仁 | [自我成长、习惯与心态](shelves/07-growth.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-write-a-magical-note) |
+| 《系统领导》 ⭐ | 罗伯．西格尔 | [管理、领导与团队](shelves/06-leadership.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/the-systems-leader-review) |
+| 《亚马逊2022》 | 田中道昭 | [商业、经济与产业](shelves/09-business.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/amazon-2022-bezos-strategic-blueprint-for) |
+| 《亚马逊数位成长思维》 | 约翰・罗斯曼 | [商业、经济与产业](shelves/09-business.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/think-like-amazon-digital-growth) |
+| 《刻意直觉》 | 黄乐仁 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/deliberate-intuition-review) |
+| 《拆解问题的技术》 |  | [职场、沟通与职涯](shelves/05-career.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems) |
+| 《物流致胜》 | 角井亮一 | [商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-logistics-winning-e-commerce) |
+| 《直播行销革命》 |  | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-live-broadcast-marketing) |
+| 《知识复利》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies) |
+| 《矽谷最夯・产品专案管理全书》 | 马蒂．凯根 | [商业、经济与产业](shelves/09-business.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/silicon-valleys-most-powerful-product-project) |
+| 《社交影响力》 | 梁志成 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/social-influence-social-roi-we-are-all) |
+| 《社会科学研究与论文写作》 ⭐ | 蔡今中 | [写作、文案与内容创作](shelves/02-writing.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/social-science-research-writing-tsai) |
+| 《社群效应》 |  | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2012）](https://www.vista.tw/blog/recommended-preface-to-community-effect-when) |
+| 《花掉的钱都会自己流回来》 | Daigo | [自我成长、习惯与心态](shelves/07-growth.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2022）](https://www.vista.tw/blog/reading-experience-of-the-money-you)、[Vista Cheng・读书会纪录（2019）](https://www.vista.tw/blog/money-flows-back-book-review-wealth-mindset) |
+| 《花钱有道》 | 郝旭烈 | [自我成长、习惯与心态](shelves/07-growth.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/money-is-a-choice-not-a-math-problem) |
+| 《金钱的灵魂》 |  | [自我成长、习惯与心态](shelves/07-growth.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/the-soul-of-money-post-reading-experiment) |
+| 《思考整理学》 |  | [自我成长、习惯与心态](shelves/07-growth.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing) |
+| 《思维的良率》 ⭐ | 彭建文 | [职场、沟通与职涯](shelves/05-career.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-the-yield-of-thinking) |
+| 《恒毅力》 ⭐ | 安琪拉．达克沃斯 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-perseverance-the-ultimate-ability) |
+| 《流量池》 | 杨飞 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-sequence-for-traffic-pool-to-2) |
+| 《流量变现笔记》 |  | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书会纪录（2024）](https://www.vista.tw/blog/vista-reading-club-introduction-to-traffic) |
+| 《为什么一流主管都用跨页周间行事历》 | 田岛弓子 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-why-top-notch-executives) |
+| 《为什么客户会买单》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/why-customers-will-pay-good-professionalism) |
+| 《为什么粉丝都不理我？》 | 丹・诺理斯 | [行销、品牌与社群](shelves/03-marketing.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/why-are-my-fans-ignoring-me-2) |
+| 《为什么伟大不能被计划》 ⭐ | 肯尼斯．史丹利、乔尔．雷曼 | [自我成长、习惯与心态](shelves/07-growth.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review) |
+| 《为什么提案高手都用三角形笔记？》 | 高桥晋平 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/why-do-proposal-masters-use-triangles) |
+| 《为自己工作的九个步骤》 | 凯利．欧柏布纳 | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diary-nine-steps-to) |
+| 《科技选择》 | 费维克．华德瓦、亚历克斯．沙基佛 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watch-technology-choice-think-carefully) |
+| 《要忙，就忙得有意义》 ⭐ | 萝拉・范德康 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书会纪录（2021）](https://www.vista.tw/blog/reading-experience-of-if-you-want) |
+| 《订阅经济》 | 左轩霆 | [商业、经济与产业](shelves/09-business.md) | [Vista Cheng・讲座与访谈（2019）](https://www.vista.tw/blog/grasping-new-business-opportunities-in-the) |
+| 《原子时间》 ⭐ | 柳韩彬 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2021）](https://www.vista.tw/blog/recommended-preface-to-atomic-time-dont)、[Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-atomic-time) |
+| 《原始智慧》 ⭐ | 安格斯・弗莱契 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/primal-intelligence) |
+| 《原始码》 | 比尔・盖兹 | [人文、历史、传记与生活](shelves/10-humanities.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-source-code-becoming-bill) |
+| 《孙运璇传》 | 杨艾俐 | [人文、历史、传记与生活](shelves/10-humanities.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/sun-yun-suan-biography) |
+| 《峰值体验》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2022）](https://www.vista.tw/blog/luoyang-zhigui) |
+| 《拿起笔开始写，你的人生就会改变》 | 亚当．杰克森 | [写作、文案与内容创作](shelves/02-writing.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-pick-up-a-pen-1) |
+| 《破局思维》 |  | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/breaking-through-mindset-review) |
+| 《能量复利》 | 郑婉婷 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/energy-compounding-book-review) |
+| 《逆分工》 ⭐ | 林之晨、蔡祈岩 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/reverse-division-of-labor) |
+| 《郝会读书》 ⭐ | 郝旭烈 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/hao-reading-book-review) |
+| 《闪电式开发》 | Xdite | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・讲座与访谈（2019）](https://www.vista.tw/blog/reading-and-listening-experience-of-lightning) |
+| 《马斯克宝典》 | Eric Jorgenson | [创业、一人公司与斜杠](shelves/04-startup.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/book-of-elon-review) |
+| 《高所得者的高效阅读法》 ⭐ | 金川显教 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-preface-to-efficient-reading-methods) |
+| 《高层次阅读与思考》 ⭐ | 黄春木 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-advanced-reading-and) |
+| 《高影响力的美感文案学》 | 黄思齐 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-high-impact-aesthetic-copywriting) |
+| 《做对大脑练习，表现就升级》 ⭐ | 玛雅・瑞丘秋 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/mental-rehearsal-uncertain-times) |
+| 《动机革命》 | 尾原和启 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-motivation-revolution-use-creativity) |
+| 《参与感行销时代》 | 黎万强 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-the-era-of-participatory) |
+| 《专业变现的修练》 | 国分峰树 | [职场、沟通与职涯](shelves/05-career.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-the-practice-of-professional) |
+| 《强大心理韧性的逆商思维》 | 保罗・史托兹 | [自我成长、习惯与心态](shelves/07-growth.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/rebirth-from-adversity-how-to-strengthen) |
+| 《强势品牌成长学》 | 王直上 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-the-study-of) |
+| 《从0到1》 | 彼得．提尔、布莱克．马斯特 | [创业、一人公司与斜杠](shelves/04-startup.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-from-0-to-1)、[Vista Cheng・推荐序（2015）](https://www.vista.tw/blog/from-0-to-1-uncovering-the) |
+| 《从０创业》 | 吉江胜、北野哲正 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2023）](https://www.vista.tw/blog/i-read-starting-a-business-from) |
+| 《从0开始的获利模式》 | 于为畅 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2017）](https://www.vista.tw/blog/i-read-profit-model-from-zero) |
+| 《从书店窗口看京都》 |  | [人文、历史、传记与生活](shelves/10-humanities.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window) |
+| 《情绪经济时代》 |  | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-the-emotional-economy-era) |
+| 《情绪过劳》 | 迪娜．邓翰．史密斯、艾莉西亚．格兰迪 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/emotionally-charged-book-review) |
+| 《叙事弧》 | 杰克・哈特 | [写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize) |
+| 《教练自己》 | 张嗣汉 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-coach-myself-from-the) |
+| 《教学的技术》 | 王永福 | [职场、沟通与职涯](shelves/05-career.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-chapter-1-of-teaching) |
+| 《斜杠族的13个原子习惯》 |  | [创业、一人公司与斜杠](shelves/04-startup.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・讲座与访谈（2021）](https://www.vista.tw/blog/the-13-atomic-habits-of-the) |
+| 《晨型人的新生活实践术》 | 税所弘 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-new-life-practices) |
+| 《现学现用的麦肯锡思考技术》 | 周国元 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/recommended-preface-to-mckinsey-thinking-techniques) |
+| 《第二大脑》 |  | [阅读、笔记与学习方法](shelves/01-reading.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-second-brain) |
+| 《被操控的美味密码》 | 克里斯．卢克赫斯特 | [人文、历史、传记与生活](shelves/10-humanities.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/shape-of-taste-book-review) |
+| 《设计要怎么企划》 | Ken Nah | [商业、经济与产业](shelves/09-business.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-how-to-plan-design) |
+| 《设计舒适的家》 | Flora | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-designing-a-comfortable-home) |
+| 《透视职场冰山》 | 李崇义 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/workplace-iceberg-stop-inner-drain) |
+| 《这是你的店》 | 姜礼国 | [商业、经济与产业](shelves/09-business.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-this-is-your-store) |
+| 《陈日新说故事行销》 | 陈日新 | [行销、品牌与社群](shelves/03-marketing.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/reading-experience-of-storytelling-marketing-by) |
+| 《顶尖投资人眼中的未来好公司》 | 贺曼特．塔涅贾、凯文．曼尼 | [商业、经济与产业](shelves/09-business.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/transformation-principles-book-review) |
+| 《顶尖销售的底层思维》 | 范永银 | [职场、沟通与职涯](shelves/05-career.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/selling-trust-not-products) |
+| 《顶尖CEO的蜕变修炼》 | 卡罗琳．杜瓦、斯科特．凯勒、维克拉姆．马尔霍特拉、科特．史卓文克 | [管理、领导与团队](shelves/06-leadership.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review) |
+| 《麦肯锡精准提问术》 | 大嶋祥誉 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-mckinseys-precision-questioning) |
+| 《麻省理工MIT黄金创业课》 | 比尔・奥莱特 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-of-mit-golden-entrepreneurship) |
+| 《最后一次相遇，我们只谈喜悦》 |  | [人文、历史、传记与生活](shelves/10-humanities.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-the-last-time-we) |
+| 《最高学以致用法》 ⭐ | 桦泽紫苑 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-the-highest-learning-to) |
+| 《最棒的一年》 | 麦可．海亚特 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/the-best-year-5-steps-to) |
+| 《创客创业导师程天纵的经营学》 |  | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书会纪录（2020）](https://www.vista.tw/blog/business-studies-from-maker-entrepreneurship-mentor) |
+| 《创意，从无到有》 ⭐ | 杨杰美 | [写作、文案与内容创作](shelves/02-writing.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/reading-experience-of-creativity-from-scratch)、[Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-creativity-from-scratch) |
+| 《创意的20个抽屉》 | 内田和成 | [写作、文案与内容创作](shelves/02-writing.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书会纪录（2024）](https://www.vista.tw/blog/inspiration-unlocked-use-20-drawers-of) |
+| 《创意的偏见》 | 珍妮佛．穆勒 | [管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・推荐序（2017）](https://www.vista.tw/blog/creative-bias-recommended-preface-enjoy-the) |
+| 《创意思考的日常练习》 | 内田和成 | [写作、文案与内容创作](shelves/02-writing.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-daily-practice-of-creative) |
+| 《创业。从１开始》 |  | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/entrepreneurship-start-from-1-from-0) |
+| 《场景行销模式》 | 马修．史威兹 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-scenario-marketing-model) |
+| 《智慧通膨下的新商机》 | 程世嘉 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/intelligence-inflation-book-review) |
+| 《策展的时代》 | 佐佐木俊尚 | [行销、品牌与社群](shelves/03-marketing.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・推荐序（2012）](https://www.vista.tw/blog/recommended-preface-to-the-era-of) |
+| 《给年轻记者的信》 | 塞缪尔．弗里德曼 | [写作、文案与内容创作](shelves/02-writing.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-letter-to-young-journalists) |
+| 《超成功钢琴教室行销大全》 | 藤拓弘 | [行销、品牌与社群](shelves/03-marketing.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-super-successful-piano-classroom) |
+| 《超有料！职场第一实用的 AI 简报术》 | 廖韦评 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/ai-presentation-book-review) |
+| 《超级代理效应》 | 雷德．霍夫曼、葛雷格．比托 | [AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/superagency-direction-over-answers) |
+| 《超速写作》 | 吕白 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/super-speed-writing-write-heart-breaking-key) |
+| 《超业笔记》 | 郑立德 | [职场、沟通与职涯](shelves/05-career.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-notes-from-the) |
+| 《周末热炒店的编剧课》 |  | [写作、文案与内容创作](shelves/02-writing.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at) |
+| 《钞级文字》 | 林郁棠 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2022）](https://www.vista.tw/blog/i-watched-banknote-grade-writing-creating-super) |
+| 《钞级文字力》 | 林郁棠 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/recommended-preface-to-cash-level-literary-power) |
+| 《涂鸦吧！用视觉模板翻转人生》 |  | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/doodle-recommended-preface-of-use-visual) |
+| 《微信传奇张小龙》 |  | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-wechat-legend-zhang) |
+| 《搞定！》 | 戴维．艾伦 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/done-recommended-sequence-get-everything-done) |
+| 《新竹清华一甲子》 | 陈力俊 | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/hsinchu-tsinghua-sixty-years-book-review) |
+| 《新媒体行业写作与推广108招》 | 陈志红 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing) |
+| 《会沟通的同事有秘密》 ⭐ | 艾琳．麦高夫 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/colleague-communication-secrets-book-review) |
+| 《解谜茑屋》 |  | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management) |
+| 《贾伯斯的信件匣》 |  | [人文、历史、传记与生活](shelves/10-humanities.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-jobs-letter-box) |
+| 《跟华尔街之狼学销售》 | 乔登．贝尔福 | [职场、沟通与职涯](shelves/05-career.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/three-things-learning-to-sales-with) |
+| 《跟着考霸记笔记》 | 碓井孝介 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-take-notes-with-the) |
+| 《跟贾伯斯学创新思考》 ⭐ | 卡曼・盖洛 | [商业、经济与产业](shelves/09-business.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-learning-to-think-innovatively) |
+| 《跟谁行销都成交》 | 唐纳．米勒 | [行销、品牌与社群](shelves/03-marketing.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-marketing-with-anyone-tell) |
+| 《逼人买到剁手指的77个文案促购技巧》 | 川上彻也 | [写作、文案与内容创作](shelves/02-writing.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips) |
+| 《达蜜经济学》 |  | [人文、历史、传记与生活](shelves/10-humanities.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-dami-economics-information) |
+| 《零工经济来了》 |  | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/self-discipline-dedication-and-good-communication-skills) |
+| 《电商 Zero to One》 | 刘家升 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watched-e-commerce-zero-to-one-from-0-to) |
+| 《电脑玩物站长的笔记思考术》 | Esor | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique) |
+| 《图解致富》 |  | [商业、经济与产业](shelves/09-business.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2026）](https://www.vista.tw/blog/illustrated-wealth-draw-your-first-map) |
+| 《梦想可以当饭吃》 | 皮特・威廉斯 | [创业、一人公司与斜杠](shelves/04-startup.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-dreams-can-be-earned) |
+| 《梦想成真！唤醒你的手作魂》 | 田中正志 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening) |
+| 《畅玩一人公司》 ⭐ | 保罗．贾维斯 | [创业、一人公司与斜杠](shelves/04-startup.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-playing-one-man-company-use) |
+| 《算力时代》 | 王伯达 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/compute-age-book-review) |
+| 《精准提问的关键技巧》 ⭐ | 樋口裕一 | [职场、沟通与职涯](shelves/05-career.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/precision-questioning-skills-ai-era) |
+| 《精实创业》 | 艾瑞克・莱斯 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-lean-entrepreneurship-use)、[Vista Cheng・读书心得（2012）](https://www.vista.tw/blog/lean-entrepreneurship-a-good-book-for) |
+| 《维斯塔茧居日记》 |  | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading) |
+| 《网路让我们变笨？》 | 尼可拉斯．卡尔 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/is-the-internet-making-us-dumb) |
+| 《聚焦20%高密度工作力》 |  | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/focus-20-high-density-work) |
+| 《苍蝇效应》 | 伊娃・凡登布鲁克、提姆・登海尔 | [自我成长、习惯与心态](shelves/07-growth.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-fly-effect) |
+| 《蜻蜓效应》 |  | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
+| 《轻松自律》 | 蒋甲 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/easy-discipline-jia-jiang-review) |
+| 《领导者的数位转型》 | 马可．颜西提、卡林．拉哈尼 | [商业、经济与产业](shelves/09-business.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-digital-transformation-for-leaders) |
+| 《价值主张年代》 | 亚历山大‧奥斯瓦尔德 | [商业、经济与产业](shelves/09-business.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-the-age-of-value) |
+| 《广告变现》 | 惠特曼 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/advertising-monetization-recommended-preface-an-engaging) |
+| 《数字力就是赚钱力》 | 古屋悟司 | [创业、一人公司与斜杠](shelves/04-startup.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・讲座与访谈（2018）](https://www.vista.tw/blog/entrepreneurship-of-style-flower-shop-re-understanding) |
+| 《数位行销教科书》 | 牧田幸裕 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/digital-marketing-textbook-profit-management-by) |
+| 《数位并发症》 |  | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/digital-complications-is-google-making-us) |
+| 《复利思维》 |  | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/compound-interest-thinking-make-small-changes) |
+| 《复业时代来了》 |  | [创业、一人公司与斜杠](shelves/04-startup.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
+| 《谁也偷不走你的专注力》 |  | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/focus-book-review) |
+| 《谁在操纵你的选择》 | 希娜．爱恩嘉 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2013）](https://www.vista.tw/blog/how-to-detonate-a-pop) |
+| 《请为这道蛋包饭创造附加价值》 | 柿内尚文 | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/omurice-added-value) |
+| 《请开始说你的故事》 ⭐ | 飞蛾组织五位核心讲师 | [写作、文案与内容创作](shelves/02-writing.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/the-story-of-life-is-the) |
+| 《靠关系就能卖不停》 | 藤村正宏 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-relying-on-relationships) |
+| 《学校不会教的人生阅读课》 | 宋怡慧 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/life-reading-ai-era) |
+| 《机器、平台、群众》 | 安德鲁・麦克费、艾瑞克・布林优夫森 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-machines-platforms-crowds-how) |
+| 《横尾忠则X9位经典创作者的生命对话》 | 横尾忠则 | [人文、历史、传记与生活](shelves/10-humanities.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/reading-experience-of-tadanori-yokoo-and) |
+| 《亲爱的约翰》 |  | [人文、历史、传记与生活](shelves/10-humanities.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diary-dear-john) |
+| 《办到了日记》 | 永谷研一 | [自我成长、习惯与心态](shelves/07-growth.md)、[阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-diary-of-making-it) |
+| 《骇客思维》 | 小约瑟夫．雷格尔 | [自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vestal-cocoon-diary-hacker-thinking) |
+| 《聪明的ETF投资法》 | 雨果 | [商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/smart-etf-investment-method-it-doesnt) |
+| 《购物革命》 | 芭芭拉・卡恩 | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-shopping-revolution-to) |
+| 《点击成长》 ⭐ | 亚历克斯・舒兹 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/click-here-meta-marketing-principles) |
+| 《简单思考》 | 森川亮 | [商业、经济与产业](shelves/09-business.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/simple-thinking-lines-former-ceo-reveals) |
+| 《简报的技术》 | 王永福 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/presentation-technique-book-review) |
+| 《双轨转型》 | 史考特・安东尼、克拉克・吉伯特、马克・强生 | [商业、经济与产业](shelves/09-business.md)、[管理、领导与团队](shelves/06-leadership.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-dual-track-transformation-the-1) |
+| 《离开公司，我过得还不错》 | 刘扬铭 | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/want-to-become-a-freelance-worker) |
+| 《懒人图解简报术》 | 林长扬 | [职场、沟通与职涯](shelves/05-career.md)、[写作、文案与内容创作](shelves/02-writing.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-the-lazy-mans-illustrated) |
+| 《识人之明》 | 理查．戴维斯 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/good-judgment-book-review) |
+| 《关键思考力》 ⭐ | 达瑞斯‧佛鲁 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-key-thinking-power-learn) |
+| 《霸气》 | 嶋聡 | [管理、领导与团队](shelves/06-leadership.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-domineering-masayoshi-sons-1) |
+| 《听说你在创业》 |  | [创业、一人公司与斜杠](shelves/04-startup.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-i-heard-you-are) |
+| 《读书变成「高报酬投资」的刻意自学》 ⭐ | 本山胜宽 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-deliberate-self-study-that) |
+| 《体验经济时代》 |  | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书会纪录（2013）](https://www.vista.tw/blog/wenjies-introduction-to-the-era-of) |
+| 《让大象飞》 | 史蒂文・霍夫曼 | [创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-let-the-elephant) |
+| 《AI 未来已来》 | 李开复 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/kai-fu-lee-ai-future-enterprise-transformation) |
+| 《AI 全域搜寻实战》 | Harris | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/i-built-my-site-can-ai-read-it) |
+| 《AI 改变了你的客户》 ⭐ | 马克・薛佛 | [行销、品牌与社群](shelves/03-marketing.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/ai-changes-your-customers-radio)、[Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/ai-changes-your-customers) |
+| 《AI 时代的高价值人脉学》 | 孙路弘 | [职场、沟通与职涯](shelves/05-career.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/ai-era-high-value-networking) |
+| 《AI行销学》 | 拉斯穆斯．贺林、科林．谢尔 | [行销、品牌与社群](shelves/03-marketing.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-ai-marketing-the-road-to) |
+| 《AI时代的一人公司经营学》 ⭐ | 洪儒明 | [创业、一人公司与斜杠](shelves/04-startup.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/ai-era-one-person-company-book-review) |
+| 《Apple vs. Google 世纪大格斗》 |  | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/apple-vs-google-fight-of-the-century-recommended-preface) |
+| 《CAN DO工作学》 | 浦孟涵 | [职场、沟通与职涯](shelves/05-career.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-can-do-work-study-say) |
+| 《DEALS 交易力》 | 麦克・克劳斯纳、古汉・苏布拉曼尼安 | [商业、经济与产业](shelves/09-business.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-deals-trading-power-understand-the) |
+| 《Deep Work 深度工作力》 ⭐ | 卡尔・纽波特 | [自我成长、习惯与心态](shelves/07-growth.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・推荐序（2017）](https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement) |
+| 《IG玩家成功术》 | 亨利．凯洛 | [行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-sequence-of-ig-player-success-1) |
+| 《IT知识，就是你的竞争力》 | GLOBIS商学院 | [AI、科技与数位趋势](shelves/08-ai-tech.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-it-knowledge-is-your) |
+| 《OGSM 2.0 带出高协作团队》 ⭐ | 张敏敏 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/ogsm-2-book-review) |
+| 《SCRUM》 ⭐ |  | [管理、领导与团队](shelves/06-leadership.md)、[AI、科技与数位趋势](shelves/08-ai-tech.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/scrum-ai-multiplier-book-review) |
+| 《Super Output！黄金输出术》 | 成毛真 | [阅读、笔记与学习方法](shelves/01-reading.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/i-watch-super-output-gold-output-technique) |
+| 《The Model》 |  | [商业、经济与产业](shelves/09-business.md)、[行销、品牌与社群](shelves/03-marketing.md) | [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck) |
+| 《X计划》 | 刘恭甫 | [职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/project-x-from-job-hunting-to) |

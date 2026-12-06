@@ -1,0 +1,78 @@
+# 参与分享
+
+谢谢你愿意让这座书柜更丰富。任何爱读书的网友与作者都可以参与，不需要会写程式。
+
+1. **推荐一本好书**：[开推荐表单](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)，写书名、作者与一两句推荐理由。
+2. **分享你的读书心得**：[开心得表单](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)，附上已公开的心得网址。
+3. **回报失效连结或错字**：[开 issue](https://github.com/iamvista/awesome-reading-map-tw/issues/new)，或直接开 PR。
+4. **不使用 GitHub**：把同样的资料寄到 https://www.vista.tw/contact 。
+
+第一次分享的人，维护者会替你建立分享者页面；你的名称、介绍与网站以你提供的为准，日后可随时要求修改或撤下。
+
+## 收录标准
+
+**推荐好书**
+
+- 说得出这本书能帮读者解决什么问题，或适合在什么处境下读。
+- 以繁体中文版为主；外文书请附原文书名。
+- 不收盗版、不收网路上免费流传的扫描档连结。
+
+**读书心得**
+
+- 心得是你自己写的，公开可读、不用付费或登入就看得到全文。
+- 有自己的观点或实践，不是只把目录或书摘复制一遍。
+- 出版社邀稿、业配或推荐序都可以收，但要在心得里揭露；地图上会标示「推荐序」。
+- 作者自己的著作不列入书架，会放在你的分享者页面并注明是个人著作；欢迎作者多分享读其他书的心得。
+
+我们不依交情决定收谁：符合标准就收。
+
+## 资料格式
+
+想直接开 PR 的话，资料都在 `data/`，改完跑一次建置。
+
+`data/books.json`：一本书一笔。
+
+```json
+{
+  "id": "book-kebab-id",
+  "title": "书名（不含《》）",
+  "subtitle": "副标题，没有就省略",
+  "author": "作者，译本写原作者中文译名",
+  "shelves": ["growth"],
+  "featured": false
+}
+```
+
+`data/reviews.json`：一篇心得或推荐一笔，用 `book` 对应书的 id。
+
+```json
+{
+  "book": "book-kebab-id",
+  "contributor": "分享者 slug",
+  "type": "review",
+  "url": "https://心得完整网址",
+  "date": "2026-12-01",
+  "summary": "一句话说明这本书能帮读者什么，40 字内"
+}
+```
+
+`type` 可用：`review`（读书心得）、`foreword`（推荐序）、`reading-group`（读书会纪录）、`talk`（讲座与访谈）、`excerpt`（书摘）、`recommend`（只推荐、没有心得网址）。
+
+书架 id 见 `data/shelves.json`；分享者资料在 `data/contributors.json`；谈阅读方法、不针对单一本书的文章放 `data/essays.json`。`featured: true` 会排在书架最前面，并可能出现在首页。
+
+## 用字规范
+
+- 正体中文、台湾用语：写「台」不写「台」（书名原文用「台」者照原文），「批次」不写「批量」。
+- 中文句子使用全形标点，中英文之间留一个半形空格。
+- 一句话介绍写具体收获，不写「神器」「必读」「秒懂」这类夸大用语。
+
+## 本机检查
+
+```bash
+npm ci
+node scripts/build.mjs          # 由 data/ 产生各页
+node scripts/build.mjs --check  # 只比对，CI 用
+node scripts/lint-zh.mjs        # 用字检查
+```
+
+`shelves/`、`contributors/`、`zh-CN/`、`BOOKS.md`、`CONTRIBUTORS.md`、`ON-READING.md` 与 README 的标记区块都是产生档，请改 `data/` 后重跑，不要手改。
