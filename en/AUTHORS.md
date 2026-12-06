@@ -29,7 +29,7 @@
 | Boris Yang | [*Earning NT$300,000 a Month from LINE Stickers* (《用LINE貼圖月入30萬！下載率NO.1的香蕉人角色經濟必勝技》)](https://www.vista.tw/en/blog/earn-300000-per-month-with-line) |
 | Cal Newport | [*Deep Work* (《Deep Work 深度工作力》)](https://www.vista.tw/en/blog/recommended-sequence-of-deep-work-deep-work-self-improvement) ⭐ |
 | Carmine Gallo | [*The Innovation Secrets of Steve Jobs* (《跟賈伯斯學創新思考》)](https://www.vista.tw/en/blog/i-watched-learning-to-think-innovatively) ⭐ |
-| Carol S. Dweck | [*Mindset for Success: The New Psychology of Success* (《心態致勝》)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in) ⭐ |
+| Carol S. Dweck | [*Mindset: The New Psychology of Success* (《心態致勝》)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in) ⭐ |
 | Carolyn Dewar | [*A CEO for All Seasons: Mastering the Cycles of Leadership* (《頂尖CEO的蛻變修煉》)](https://www.vista.tw/en/blog/mckinsey-ceo-for-all-seasons-book-review) |
 | Chang Li-chen | [*Essential Wealth Management for Later Life* (《老後財富管理必修課》)](https://www.vista.tw/en/blog/wealth-management-after-retirement) |
 | Chang Min-min | [*OGSM 2.0 for Highly Collaborative Teams: One Sheet to Align Strategy and Action* (《OGSM 2.0 帶出高協作團隊》)](https://www.vista.tw/en/blog/ogsm-2-book-review) ⭐ |

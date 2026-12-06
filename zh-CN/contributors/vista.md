@@ -255,8 +255,8 @@
 - [《不靠人类过一年》｜读书心得](https://www.vista.tw/blog/i-am-not-a-robot-book-review)：记者把能交给 AI 的事全交出去一年，看见人还剩下什么（2026）
 - [《工作大重组》｜读书心得](https://www.vista.tw/blog/work-reorganized-book-review)：AI 接手任务后，看清自己还剩下哪些不可取代的价值（2026）
 - [《AI 未来已来》｜读书心得](https://www.vista.tw/blog/kai-fu-lee-ai-future-enterprise-transformation)：解析企业砸钱导入AI却只有四成赚回来的原因，给CEO的转型指南（2026）
-- [《超级代理效应》｜读书心得](https://www.vista.tw/blog/superagency-direction-over-answers)：AI 让答案变便宜之后，稀缺的是你想去哪里的方向感（2026）
-- [《智慧通膨下的新商机》｜读书心得](https://www.vista.tw/blog/intelligence-inflation-book-review)：当AI让智慧变便宜，思考个人与产业的新护城河在哪里（2026）
+- [《超级代理效应》｜读书心得](https://www.vista.tw/blog/superagency-direction-over-answers)：AI 让答案随手可得之后，稀缺的是你想去哪里的方向感（2026）
+- [《智慧通膨下的新商机》｜读书心得](https://www.vista.tw/blog/intelligence-inflation-book-review)：当 AI 让智慧随手可得，思考个人与产业的新护城河在哪里（2026）
 - [《未来 1000天》｜读书心得](https://www.vista.tw/blog/future-1000-days-who-we-become)：AI 改变的不只是工作，也在改变我们的耐性与判断力（2026）
 - [《逆分工》｜读书心得](https://www.vista.tw/blog/reverse-division-of-labor)：一个人搭配一支 AI 军团，重新想像分工与个人能做到的事（2026）
 - [《原始智慧》｜读书心得](https://www.vista.tw/blog/primal-intelligence)：重新打开直觉、想像力、情绪与常识，把判断与品味留给自己（2026）

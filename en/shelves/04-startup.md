@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You want to leave a single employer and run your own business, starting with a clear business model.
 
-51 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand* (《暢玩一人公司》)](https://www.vista.tw/en/blog/i-read-playing-one-man-company-use): First get clear on the kind of business and life you want
+2. [*Starting a Business from Zero: Turning Experience and Knowledge into Gold* (《從０創業》)](https://www.vista.tw/en/blog/i-read-starting-a-business-from): Turn your experience into a business at low cost and low risk
+3. [*Running a One-Person Company in the AI Era: Skip the All-In Gamble and Start for the Price of a Coffee* (《AI時代的一人公司經營學》)](https://www.vista.tw/en/blog/ai-era-one-person-company-book-review): Use AI so one person can get a business off the ground
+
+51 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Systems Leadership*** (《系統領導》) · Robert E. Siegel ⭐<br>
   Breaks down the five cross-pressures leaders face, which apply to one-person companies too<br>

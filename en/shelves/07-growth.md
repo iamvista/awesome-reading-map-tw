@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You want to build good habits and manage your time and focus, so each day is a little better than the last.
 
-80 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*If You're Going to Be Busy, Be Busy with Meaning* (《要忙，就忙得有意義》)](https://www.vista.tw/en/blog/reading-experience-of-if-you-want): Track your time first and see where each day goes
+2. [*Deep Work* (《Deep Work 深度工作力》)](https://www.vista.tw/en/blog/recommended-sequence-of-deep-work-deep-work-self-improvement): Save your best hours for deep, focused work
+3. [*Mindset: The New Psychology of Success* (《心態致勝》)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in): Build a growth mindset so progress lasts
+
+80 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Outcome Thinking: Plan Backward from Goals and Raise Performance with Eight Work Systems*** (《成果思維》) · Ryu Rang-do ⭐<br>
   Ask what the other person wants first; three work habits that turn done into done well<br>
@@ -28,7 +34,7 @@
 - ***A Three-Minute Logic Lesson*** (《三分鐘邏輯課》) · Jiang Weiwei ⭐<br>
   Logic matters even more in the AI era; nine insights to help you express ideas clearly<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/three-minute-logic)
-- ***Mindset for Success: The New Psychology of Success*** (《心態致勝》) · Carol S. Dweck ⭐<br>
+- ***Mindset: The New Psychology of Success*** (《心態致勝》) · Carol S. Dweck ⭐<br>
   Tell a fixed mindset from a growth mindset and pursue excellence with a growth mindset<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in)
 - ***Think Straight*** (《關鍵思考力》) · Darius Foroux ⭐<br>

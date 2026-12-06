@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You feel stuck at work, communication isn't flowing and the next step is unclear; you want to find your own path.
 
-78 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Colleagues Who Communicate Well Have Secrets* (《會溝通的同事有祕密》)](https://www.vista.tw/en/blog/colleague-communication-secrets-book-review): Get everyday communication right and avoid needless misunderstandings
+2. [*Outcome Thinking: Plan Backward from Goals and Raise Performance with Eight Work Systems* (《成果思維》)](https://www.vista.tw/en/blog/outcome-thinking-ryu-rang-do-review): Go from getting things done to getting them done well
+3. [*Compounding Your 80,000 Career Hours* (《八萬小時職涯複利》)](https://www.vista.tw/en/blog/eighty-thousand-hours-career-book-review): Take the long view and plan your career as a lifelong investment
+
+78 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Outcome Thinking: Plan Backward from Goals and Raise Performance with Eight Work Systems*** (《成果思維》) · Ryu Rang-do ⭐<br>
   Ask what the other person wants first; three work habits that turn done into done well<br>
@@ -31,7 +37,7 @@
 - ***The Yield Rate of Thinking: Efficient Work Lessons from TSMC*** (《思維的良率》) · Peng Chien-wen ⭐<br>
   A former TSMC manager shares efficient work methods for sharper thinking and solving problems like an owner<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-the-yield-of-thinking)
-- ***Mindset for Success: The New Psychology of Success*** (《心態致勝》) · Carol S. Dweck ⭐<br>
+- ***Mindset: The New Psychology of Success*** (《心態致勝》) · Carol S. Dweck ⭐<br>
   Tell a fixed mindset from a growth mindset and pursue excellence with a growth mindset<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-mindset-to-win-in)
 - ***Think Straight*** (《關鍵思考力》) · Darius Foroux ⭐<br>

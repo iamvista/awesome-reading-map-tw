@@ -3,7 +3,13 @@
 
 **這一架回答什麼**：想看懂企業怎麼賺錢、產業怎麼變，培養商業判斷力。
 
-共 57 本，⭐ 是建議先讀的書，其餘依最近一篇心得的日期排列。
+**建議閱讀順序**（維護者建議，可依自己的需要跳著讀）：
+
+1. [《跟賈伯斯學創新思考》](https://www.vista.tw/blog/i-watched-learning-to-think-innovatively)：從賈伯斯的七大心法認識創新思考
+2. [《亞馬遜數位成長思維》](https://www.vista.tw/blog/think-like-amazon-digital-growth)：看大企業如何保持 Day 1 心態持續成長
+3. [《頂尖投資人眼中的未來好公司》](https://www.vista.tw/blog/transformation-principles-book-review)：學頂尖投資人判斷一家公司未來的邏輯
+
+共 57 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**跟賈伯斯學創新思考**》｜卡曼・蓋洛　⭐<br>
   從願景、顧客到故事七大心法，學習把創新變成生活方式<br>
@@ -24,7 +30,7 @@
   寫給想轉型卻不知從何下手的中小企業主，從行動缺口談起<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/enterprise-creation-new-track)
 - 《**智慧通膨下的新商機**》｜程世嘉<br>
-  當AI讓智慧變便宜，思考個人與產業的新護城河在哪裡<br>
+  當 AI 讓智慧隨手可得，思考個人與產業的新護城河在哪裡<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/intelligence-inflation-book-review)
 - 《**請為這道蛋包飯創造附加價值**》｜柿內尚文<br>
   AI 抹平作業之後，學會為商品與自己創造附加價值<br>

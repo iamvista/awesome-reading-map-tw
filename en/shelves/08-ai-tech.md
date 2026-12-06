@@ -5,7 +5,13 @@
 
 **What this shelf answers**: Technology moves too fast; you want to understand how AI and digital transformation affect work and industries.
 
-35 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Open to Work* (《工作大重組》)](https://www.vista.tw/en/blog/work-reorganized-book-review): First see how AI will change the work you do
+2. [*Reverse Division of Labor: The Productivity Revolution of the AI Era* (《逆分工》)](https://www.vista.tw/en/blog/reverse-division-of-labor): Learn to divide work with AI and rethink what one person can do
+3. [*Primal Intelligence* (《原始智慧》)](https://www.vista.tw/en/blog/primal-intelligence): Keep intuition, judgment and taste, the human abilities, for yourself
+
+35 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Why Greatness Cannot Be Planned*** (《為什麼偉大不能被計畫》) · Kenneth O. Stanley, Joel Lehman ⭐<br>
   The more precisely you set goals, the further you drift from greatness; exploration matters more<br>

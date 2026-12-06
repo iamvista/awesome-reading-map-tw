@@ -2,51 +2,101 @@
   "reading": {
     "title": "Reading, Note-Taking and Learning",
     "solves": "You forget books soon after reading them and your notes keep getting messier; you want to make what you read your own.",
-    "task": "forget books as soon as you finish them and don't know how to take notes"
+    "task": "forget books as soon as you finish them and don't know how to take notes",
+    "pathWhy": [
+      "Fix forgetting first: turn what you read into views of your own",
+      "Learn to choose books and find what matters, so reading takes less time",
+      "Move from input to output and turn knowledge into results"
+    ]
   },
   "writing": {
     "title": "Writing, Copywriting and Content Creation",
     "solves": "You want to write clearly and be read, going from a single article to steady output.",
-    "task": "want to start writing but often get stuck"
+    "task": "want to start writing but often get stuck",
+    "pathWhy": [
+      "Start by telling your own story and find material you want to keep writing about",
+      "Practice saying it shorter so your writing is clear and strong",
+      "Go further: use the narrative arc to write long pieces that move readers"
+    ]
   },
   "marketing": {
     "title": "Marketing, Branding and Community",
     "solves": "You want the right people to notice your product or you, from audience insight to community building.",
-    "task": "have a good product that nobody knows about"
+    "task": "have a good product that nobody knows about",
+    "pathWhy": [
+      "Learn the principles that do not age before chasing tools",
+      "Understand how customers decide at key moments",
+      "See how customers look for answers in the AI era"
+    ]
   },
   "startup": {
     "title": "Startups, One-Person Companies and Side Hustles",
     "solves": "You want to leave a single employer and run your own business, starting with a clear business model.",
-    "task": "want to start a business or run a one-person company but don't know where to begin"
+    "task": "want to start a business or run a one-person company but don't know where to begin",
+    "pathWhy": [
+      "First get clear on the kind of business and life you want",
+      "Turn your experience into a business at low cost and low risk",
+      "Use AI so one person can get a business off the ground"
+    ]
   },
   "career": {
     "title": "Work, Communication and Career",
     "solves": "You feel stuck at work, communication isn't flowing and the next step is unclear; you want to find your own path.",
-    "task": "feel stuck at work and want to switch tracks or move up"
+    "task": "feel stuck at work and want to switch tracks or move up",
+    "pathWhy": [
+      "Get everyday communication right and avoid needless misunderstandings",
+      "Go from getting things done to getting them done well",
+      "Take the long view and plan your career as a lifelong investment"
+    ]
   },
   "leadership": {
     "title": "Management, Leadership and Teams",
     "solves": "You are leading people for the first time or your team isn't gelling; you want to learn to hire well and delegate.",
-    "task": "just became a manager and find leading people more tiring than doing the work"
+    "task": "just became a manager and find leading people more tiring than doing the work",
+    "pathWhy": [
+      "New managers: see the emotional cost of leading people and learn to recover",
+      "Align the team on goals with a single sheet",
+      "Practice systems leadership when pressure comes from every side"
+    ]
   },
   "growth": {
     "title": "Personal Growth, Habits and Mindset",
     "solves": "You want to build good habits and manage your time and focus, so each day is a little better than the last.",
-    "task": "are busy every day but make no progress, and want to stop procrastinating"
+    "task": "are busy every day but make no progress, and want to stop procrastinating",
+    "pathWhy": [
+      "Track your time first and see where each day goes",
+      "Save your best hours for deep, focused work",
+      "Build a growth mindset so progress lasts"
+    ]
   },
   "ai-tech": {
     "title": "AI, Technology and Digital Trends",
     "solves": "Technology moves too fast; you want to understand how AI and digital transformation affect work and industries.",
-    "task": "worry about being replaced by AI and want to understand the trends"
+    "task": "worry about being replaced by AI and want to understand the trends",
+    "pathWhy": [
+      "First see how AI will change the work you do",
+      "Learn to divide work with AI and rethink what one person can do",
+      "Keep intuition, judgment and taste, the human abilities, for yourself"
+    ]
   },
   "business": {
     "title": "Business, Economics and Industry",
     "solves": "You want to understand how companies make money and how industries change, and to build business judgment.",
-    "task": "want to understand the strategies and business models of big companies"
+    "task": "want to understand the strategies and business models of big companies",
+    "pathWhy": [
+      "Learn innovative thinking through Jobs's seven principles",
+      "See how a giant keeps a Day 1 mindset and keeps growing",
+      "Learn how top investors judge a company's future"
+    ]
   },
   "humanities": {
     "title": "Humanities, History, Biography and Life",
     "solves": "Beyond work, history, people and life stories that open up a wider view of the world.",
-    "task": "want something to read outside work that helps you slow down"
+    "task": "want something to read outside work that helps you slow down",
+    "pathWhy": [
+      "Use history to understand how things came to be",
+      "Read the life of an engineer turned premier and see how one person shapes an era",
+      "Reflect quietly on life through a conversation between two elders"
+    ]
   }
 }

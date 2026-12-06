@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You want to understand how companies make money and how industries change, and to build business judgment.
 
-57 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*The Innovation Secrets of Steve Jobs* (《跟賈伯斯學創新思考》)](https://www.vista.tw/en/blog/i-watched-learning-to-think-innovatively): Learn innovative thinking through Jobs's seven principles
+2. [*Think Like Amazon: 50 1/2 Ideas to Become a Digital Leader* (《亞馬遜數位成長思維》)](https://www.vista.tw/en/blog/think-like-amazon-digital-growth): See how a giant keeps a Day 1 mindset and keeps growing
+3. [*Good Companies of the Future Through Top Investors' Eyes* (《頂尖投資人眼中的未來好公司》)](https://www.vista.tw/en/blog/transformation-principles-book-review): Learn how top investors judge a company's future
+
+57 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***The Innovation Secrets of Steve Jobs*** (《跟賈伯斯學創新思考》) · Carmine Gallo ⭐<br>
   Seven principles from vision and customers to story for making innovation a way of life<br>

@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You are leading people for the first time or your team isn't gelling; you want to learn to hire well and delegate.
 
-19 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Emotionally Charged: How to Lead in the New World of Work* (《情緒過勞》)](https://www.vista.tw/en/blog/emotionally-charged-book-review): New managers: see the emotional cost of leading people and learn to recover
+2. [*OGSM 2.0 for Highly Collaborative Teams: One Sheet to Align Strategy and Action* (《OGSM 2.0 帶出高協作團隊》)](https://www.vista.tw/en/blog/ogsm-2-book-review): Align the team on goals with a single sheet
+3. [*Systems Leadership* (《系統領導》)](https://www.vista.tw/en/blog/the-systems-leader-review): Practice systems leadership when pressure comes from every side
+
+19 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***OGSM 2.0 for Highly Collaborative Teams: One Sheet to Align Strategy and Action*** (《OGSM 2.0 帶出高協作團隊》) · Chang Min-min ⭐<br>
   One sheet that links company strategy to everyone's daily work and aligns the team around goals<br>

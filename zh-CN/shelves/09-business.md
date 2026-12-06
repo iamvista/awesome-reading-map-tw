@@ -3,7 +3,13 @@
 
 **这一架回答什么**：想看懂企业怎么赚钱、产业怎么变，培养商业判断力。
 
-共 57 本，⭐ 是建议先读的书，其余依最近一篇心得的日期排列。
+**建议阅读顺序**（维护者建议，可依自己的需要跳着读）：
+
+1. [《跟贾伯斯学创新思考》](https://www.vista.tw/blog/i-watched-learning-to-think-innovatively)：从贾伯斯的七大心法认识创新思考
+2. [《亚马逊数位成长思维》](https://www.vista.tw/blog/think-like-amazon-digital-growth)：看大企业如何保持 Day 1 心态持续成长
+3. [《顶尖投资人眼中的未来好公司》](https://www.vista.tw/blog/transformation-principles-book-review)：学顶尖投资人判断一家公司未来的逻辑
+
+共 57 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**跟贾伯斯学创新思考**》｜卡曼・盖洛　⭐<br>
   从愿景、顾客到故事七大心法，学习把创新变成生活方式<br>
@@ -24,7 +30,7 @@
   写给想转型却不知从何下手的中小企业主，从行动缺口谈起<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/enterprise-creation-new-track)
 - 《**智慧通膨下的新商机**》｜程世嘉<br>
-  当AI让智慧变便宜，思考个人与产业的新护城河在哪里<br>
+  当 AI 让智慧随手可得，思考个人与产业的新护城河在哪里<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/intelligence-inflation-book-review)
 - 《**请为这道蛋包饭创造附加价值**》｜柿内尚文<br>
   AI 抹平作业之后，学会为商品与自己创造附加价值<br>

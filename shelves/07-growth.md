@@ -3,7 +3,13 @@
 
 **這一架回答什麼**：想建立好習慣、管好時間與專注力，讓每天比昨天好一點。
 
-共 80 本，⭐ 是建議先讀的書，其餘依最近一篇心得的日期排列。
+**建議閱讀順序**（維護者建議，可依自己的需要跳著讀）：
+
+1. [《要忙，就忙得有意義》](https://www.vista.tw/blog/reading-experience-of-if-you-want)：先記錄時間，看清每天的時間去了哪裡
+2. [《Deep Work 深度工作力》](https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement)：把最好的時段留給需要專注的深度工作
+3. [《心態致勝》](https://www.vista.tw/blog/i-read-mindset-to-win-in)：培養成長心態，讓進步能長期持續
+
+共 80 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**成果思維**》：逆向規劃目標，用8大工作系統提升績效，練就帶得走的工作力｜柳朗道　⭐<br>
   先問清楚對方要什麼，把做完變成做好的三個工作習慣<br>

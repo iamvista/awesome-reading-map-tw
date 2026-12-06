@@ -3,7 +3,13 @@
 
 **这一架回答什么**：想建立好习惯、管好时间与专注力，让每天比昨天好一点。
 
-共 80 本，⭐ 是建议先读的书，其余依最近一篇心得的日期排列。
+**建议阅读顺序**（维护者建议，可依自己的需要跳着读）：
+
+1. [《要忙，就忙得有意义》](https://www.vista.tw/blog/reading-experience-of-if-you-want)：先记录时间，看清每天的时间去了哪里
+2. [《Deep Work 深度工作力》](https://www.vista.tw/blog/recommended-sequence-of-deep-work-deep-work-self-improvement)：把最好的时段留给需要专注的深度工作
+3. [《心态致胜》](https://www.vista.tw/blog/i-read-mindset-to-win-in)：培养成长心态，让进步能长期持续
+
+共 80 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**成果思维**》：逆向规划目标，用8大工作系统提升绩效，练就带得走的工作力｜柳朗道　⭐<br>
   先问清楚对方要什么，把做完变成做好的三个工作习惯<br>

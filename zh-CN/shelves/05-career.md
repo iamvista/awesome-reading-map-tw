@@ -3,7 +3,13 @@
 
 **这一架回答什么**：工作卡关、沟通不顺、不确定下一步，想找到自己的路。
 
-共 78 本，⭐ 是建议先读的书，其余依最近一篇心得的日期排列。
+**建议阅读顺序**（维护者建议，可依自己的需要跳着读）：
+
+1. [《会沟通的同事有秘密》](https://www.vista.tw/blog/colleague-communication-secrets-book-review)：先把日常沟通做好，减少不必要的误会
+2. [《成果思维》](https://www.vista.tw/blog/outcome-thinking-ryu-rang-do-review)：从把事做完，进步到把事做好
+3. [《八万小时职涯复利》](https://www.vista.tw/blog/eighty-thousand-hours-career-book-review)：拉长时间轴，规划一辈子的职涯投资
+
+共 78 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**成果思维**》：逆向规划目标，用8大工作系统提升绩效，练就带得走的工作力｜柳朗道　⭐<br>
   先问清楚对方要什么，把做完变成做好的三个工作习惯<br>

@@ -25,6 +25,16 @@ The map started with the book reviews Vista Cheng has written over the years on 
 
 ---
 
+## How to read this map
+
+- **Suggested reading order**: each shelf opens with three books, from first steps to deeper reading, with a note on why each comes where it does. It is the maintainer's suggestion; skip around as you need.
+- **⭐ Maintainer's picks**: books worth reading first, chosen for solid content and broad usefulness, not by votes or sales.
+- **One-line takeaway**: the line under each book says what it can help you with.
+- **Review types**: reviews, forewords, book club notes and talks are labeled separately; forewords were written at a publisher's invitation.
+- **Ordering**: ⭐ books come first; the rest are ordered by their latest review, newest first.
+
+---
+
 ## Get started
 
 **Start from where you are stuck:**

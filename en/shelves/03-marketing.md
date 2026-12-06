@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You want the right people to notice your product or you, from audience insight to community building.
 
-74 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Click Here* (《點擊成長》)](https://www.vista.tw/en/blog/click-here-meta-marketing-principles): Learn the principles that do not age before chasing tools
+2. [*Peak Experience: Spotting Hidden Needs and Shaping Customer Decisions at Key Moments* (《峰值體驗》)](https://www.vista.tw/en/blog/luoyang-zhigui): Understand how customers decide at key moments
+3. [*How AI Changes Your Customers: The Marketing Guide to Humanity's Next Chapter* (《AI 改變了你的客戶》)](https://www.vista.tw/en/blog/ai-changes-your-customers-radio): See how customers look for answers in the AI era
+
+74 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***How AI Changes Your Customers: The Marketing Guide to Humanity's Next Chapter*** (《AI 改變了你的客戶》) · Mark W. Schaefer ⭐<br>
   A radio walkthrough of how AI changes the way customers find answers and what marketers should adjust<br>

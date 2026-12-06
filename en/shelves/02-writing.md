@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You want to write clearly and be read, going from a single article to steady output.
 
-34 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Please Start Telling Your Story* (《請開始說你的故事》)](https://www.vista.tw/en/blog/the-story-of-life-is-the): Start by telling your own story and find material you want to keep writing about
+2. [*Cut It to Twenty Words: High-Concept Communication for Copywriting and Speaking* (《刪到只剩二十字》)](https://www.vista.tw/en/blog/i-watched-deleted-to-only-twenty): Practice saying it shorter so your writing is clear and strong
+3. [*The Narrative Arc: A Pulitzer Judge on Writing Compelling Reported Stories* (《敘事弧》)](https://www.vista.tw/en/blog/i-read-narrative-arc-pulitzer-prize): Go further: use the narrative arc to write long pieces that move readers
+
+34 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Social Science Research and Academic Writing*** (《社會科學研究與論文寫作》) · Tsai Chin-chung ⭐<br>
   Treats academic writing as a systematic process, from correcting misconceptions to getting published<br>

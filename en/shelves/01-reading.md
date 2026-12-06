@@ -5,7 +5,13 @@
 
 **What this shelf answers**: You forget books soon after reading them and your notes keep getting messier; you want to make what you read your own.
 
-25 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Hao Reads Well: Turning Classic Wisdom into Perspectives You Can Use* (《郝會讀書》)](https://www.vista.tw/en/blog/hao-reading-book-review): Fix forgetting first: turn what you read into views of your own
+2. [*Where Do Top Performers Underline When They Read?* (《一流的人讀書，都在哪裡畫線？》)](https://www.vista.tw/en/blog/i-read-where-do-first-class-people): Learn to choose books and find what matters, so reading takes less time
+3. [*The Ultimate Way to Put Learning into Practice* (《最高學以致用法》)](https://www.vista.tw/en/blog/i-read-the-highest-learning-to): Move from input to output and turn knowledge into results
+
+25 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Hao Reads Well: Turning Classic Wisdom into Perspectives You Can Use*** (《郝會讀書》) · Hao Hsu-lieh ⭐<br>
   Turn the books you read into perspectives you can use; ideal if you forget books soon after reading<br>

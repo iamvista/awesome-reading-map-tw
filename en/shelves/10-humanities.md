@@ -5,7 +5,13 @@
 
 **What this shelf answers**: Beyond work, history, people and life stories that open up a wider view of the world.
 
-25 books. ⭐ marks where to start; the rest are ordered by their latest review.
+**Suggested reading order** (the maintainer's suggestion; skip around as you need):
+
+1. [*Becoming a Person with History* (《成為有歷史的人》)](https://www.vista.tw/en/blog/becoming-a-person-with-history): Use history to understand how things came to be
+2. [*A Biography of Sun Yun-suan* (《孫運璿傳》)](https://www.vista.tw/en/blog/sun-yun-suan-biography): Read the life of an engineer turned premier and see how one person shapes an era
+3. [*At Our Last Meeting, We Spoke Only of Joy* (《最後一次相遇，我們只談喜悅》)](https://www.vista.tw/en/blog/i-read-the-last-time-we): Reflect quietly on life through a conversation between two elders
+
+25 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***The Magic of an Untidy Life*** (《不整理的人生魔法》) · Tim Harford ⭐<br>
   Not everyone needs to tidy up; you can thrive amid mess and find a rhythm that suits you<br>

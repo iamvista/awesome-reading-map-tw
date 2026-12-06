@@ -37,7 +37,8 @@ const UI = {
     titleOnly: (b) => `《${b.title}》`,
     shelfH1: (s) => `書架 ${s.no}｜${s.title}`,
     solves: "**這一架回答什麼**：",
-    shelfIntro: (n) => `共 ${n} 本，⭐ 是建議先讀的書，其餘依最近一篇心得的日期排列。`,
+    shelfIntro: (n) => `共 ${n} 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。`,
+    pathHead: "**建議閱讀順序**（維護者建議，可依自己的需要跳著讀）：",
     shelfEmpty: "這一架的書還在整理中，歡迎[推薦好書](../CONTRIBUTING.md)。",
     home: "回到總覽",
     seeContributor: "見分享者頁面",
@@ -87,7 +88,8 @@ const UI = {
     titleOnly: (b) => (b.tTitle ? `*${b.tTitle}* (《${b.title}》)` : `《${b.title}》`),
     shelfH1: (s) => `Shelf ${s.no} · ${s.title}`,
     solves: "**What this shelf answers**: ",
-    shelfIntro: (n) => `${n} books. ⭐ marks where to start; the rest are ordered by their latest review.`,
+    shelfIntro: (n) => `${n} books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.`,
+    pathHead: "**Suggested reading order** (the maintainer's suggestion; skip around as you need):",
     shelfEmpty: "Books for this shelf are still being collected. [Recommend one](../CONTRIBUTING.md).",
     home: "Back to overview",
     seeContributor: "see contributor page",
@@ -138,7 +140,8 @@ const UI = {
     titleOnly: (b) => (b.tTitle ? `『${b.tTitle}』（《${b.title}》）` : `《${b.title}》`),
     shelfH1: (s) => `本棚 ${s.no}｜${s.title}`,
     solves: "**この本棚で答えること**：",
-    shelfIntro: (n) => `全 ${n} 冊。⭐ はまず読んでほしい本で、ほかは最新の感想の日付順です。`,
+    shelfIntro: (n) => `全 ${n} 冊。⭐ は管理者がまず読んでほしいと選んだ本で、内容の確かさと役立つ範囲の広さで選んでおり、投票や売上の順位ではありません。ほかは最新の感想の日付順です。`,
+    pathHead: "**おすすめの読む順番**（管理者の提案です。必要に応じて飛ばして読んでもかまいません）：",
     shelfEmpty: "この本棚の本は準備中です。[おすすめの本を推薦する](../CONTRIBUTING.md)",
     home: "トップに戻る",
     seeContributor: "投稿者ページを参照",
@@ -208,6 +211,7 @@ for (const r of REVIEWS) {
   if (!r.summary) errors.push(`心得缺一句話介紹：${r.book}`);
 }
 for (const b of BOOKS) if (!REVIEWS.some((r) => r.book === b.id)) errors.push(`書沒有任何心得或推薦：${b.id}`);
+for (const sh of SHELVES) for (const x of sh.path || []) if (!bookById[x.book]) errors.push(`書架 ${sh.id} 的閱讀順序指向不存在的書：${x.book}`);
 for (const e of ESSAYS) if (!conBySlug[e.contributor]) errors.push(`閱讀文章的分享者不存在：${e.contributor}`);
 for (const n of NEWS) {
   for (const k of ["title", "publisher", "date", "url", "summary"]) if (!n[k]) errors.push(`書訊缺 ${k}：${n.title || "(無書名)"}`);
@@ -278,7 +282,14 @@ function render(lang) {
     const prev = shelves[i - 1], next = shelves[i + 1];
     const nav = [prev ? `← [${prev.no}${T.bar}${prev.title}](${shelfFile(prev)})` : "", `[${T.home}](../README.md)`, next ? `[${next.no}${T.bar}${next.title}](${shelfFile(next)}) →` : ""]
       .filter(Boolean).join(T.bar);
-    out[`shelves/${shelfFile(s)}`] = [T.gen, `# ${T.shelfH1(s)}`, "", T.note || "", `${T.solves}${s.solves}`, "", T.shelfIntro(list.length), "",
+    const path = (s.path || []).map((x, k) => {
+      const bk = bBy[x.book];
+      const r = reviewsOf(bk.id)[0];
+      const why = (s.pathWhy || [])[k] || x.why;
+      return `${k + 1}. [${T.titleOnly(bk)}](${r.url || `../contributors/${r.contributor}.md`})${T.sep}${why}`;
+    });
+    out[`shelves/${shelfFile(s)}`] = [T.gen, `# ${T.shelfH1(s)}`, "", T.note || "", `${T.solves}${s.solves}`, "",
+      ...(path.length ? [T.pathHead, "", ...path, ""] : []), T.shelfIntro(list.length), "",
       list.length ? list.map((b) => bookBlock(b, "../")).join("\n") : T.shelfEmpty, "", "---", "", nav, ""].join("\n").replace(/\n{3,}/g, "\n\n");
   });
 

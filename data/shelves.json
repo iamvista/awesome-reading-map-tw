@@ -1,12 +1,212 @@
 [
-  { "id": "reading", "no": "01", "title": "閱讀、筆記與學習方法", "solves": "書讀了就忘、筆記越記越亂，想把讀過的東西變成自己的。", "task": "書讀完就忘，筆記也不知道怎麼做" },
-  { "id": "writing", "no": "02", "title": "寫作、文案與內容創作", "solves": "想寫得清楚、寫得有人看，從一篇文章寫到穩定產出。", "task": "想開始寫作，卻常常寫不出來" },
-  { "id": "marketing", "no": "03", "title": "行銷、品牌與社群", "solves": "想讓對的人看見產品或自己，從受眾洞察到社群經營。", "task": "產品不錯，但就是沒人知道" },
-  { "id": "startup", "no": "04", "title": "創業、一人公司與斜槓", "solves": "想離開單一雇主、經營自己的事業，先把商業模式想清楚。", "task": "想創業或經營一人公司，不知道從哪裡開始" },
-  { "id": "career", "no": "05", "title": "職場、溝通與職涯", "solves": "工作卡關、溝通不順、不確定下一步，想找到自己的路。", "task": "工作卡關，想換跑道或往上走" },
-  { "id": "leadership", "no": "06", "title": "管理、領導與團隊", "solves": "第一次帶人、團隊磨合不順，想學會用人與授權。", "task": "剛升主管，帶人比做事還累" },
-  { "id": "growth", "no": "07", "title": "自我成長、習慣與心態", "solves": "想建立好習慣、管好時間與專注力，讓每天比昨天好一點。", "task": "每天很忙卻沒進度，想改掉拖延" },
-  { "id": "ai-tech", "no": "08", "title": "AI、科技與數位趨勢", "solves": "科技變化太快，想看懂 AI 與數位轉型對工作和產業的影響。", "task": "擔心被 AI 取代，想看懂趨勢" },
-  { "id": "business", "no": "09", "title": "商業、經濟與產業", "solves": "想看懂企業怎麼賺錢、產業怎麼變，培養商業判斷力。", "task": "想看懂大公司的策略與商業模式" },
-  { "id": "humanities", "no": "10", "title": "人文、歷史、傳記與生活", "solves": "工作之外，透過歷史、人物與生活故事，看見更寬的世界。", "task": "想讀點工作以外、能沉澱心情的書" }
+  {
+    "id": "reading",
+    "no": "01",
+    "title": "閱讀、筆記與學習方法",
+    "solves": "書讀了就忘、筆記越記越亂，想把讀過的東西變成自己的。",
+    "task": "書讀完就忘，筆記也不知道怎麼做",
+    "path": [
+      {
+        "book": "hao-reading-book-review",
+        "why": "先解決讀完就忘的問題，把讀過的書變成自己的觀點"
+      },
+      {
+        "book": "i-read-where-do-first-class-people",
+        "why": "學會選書和抓重點，讀得更有效率"
+      },
+      {
+        "book": "i-read-the-highest-learning-to",
+        "why": "從輸入走到輸出，讓讀到的知識變成成果"
+      }
+    ]
+  },
+  {
+    "id": "writing",
+    "no": "02",
+    "title": "寫作、文案與內容創作",
+    "solves": "想寫得清楚、寫得有人看，從一篇文章寫到穩定產出。",
+    "task": "想開始寫作，卻常常寫不出來",
+    "path": [
+      {
+        "book": "the-story-of-life-is-the",
+        "why": "從說自己的故事開始，找到願意寫下去的題材"
+      },
+      {
+        "book": "i-watched-deleted-to-only-twenty",
+        "why": "練習把話說短，讓文字清楚有力"
+      },
+      {
+        "book": "i-read-narrative-arc-pulitzer-prize",
+        "why": "進一步用敘事弧寫長文，把故事說得動人"
+      }
+    ]
+  },
+  {
+    "id": "marketing",
+    "no": "03",
+    "title": "行銷、品牌與社群",
+    "solves": "想讓對的人看見產品或自己，從受眾洞察到社群經營。",
+    "task": "產品不錯，但就是沒人知道",
+    "path": [
+      {
+        "book": "click-here-meta-marketing-principles",
+        "why": "先抓住不會過時的行銷原則，再看工具"
+      },
+      {
+        "book": "luoyang-zhigui",
+        "why": "理解顧客在關鍵時刻怎麼做決定"
+      },
+      {
+        "book": "ai-changes-your-customers-radio",
+        "why": "看懂 AI 時代客戶找答案的新方式"
+      }
+    ]
+  },
+  {
+    "id": "startup",
+    "no": "04",
+    "title": "創業、一人公司與斜槓",
+    "solves": "想離開單一雇主、經營自己的事業，先把商業模式想清楚。",
+    "task": "想創業或經營一人公司，不知道從哪裡開始",
+    "path": [
+      {
+        "book": "i-read-playing-one-man-company-use",
+        "why": "先想清楚自己要什麼樣的事業與生活"
+      },
+      {
+        "book": "i-read-starting-a-business-from",
+        "why": "用低成本、低風險的方式，把經驗變成生意"
+      },
+      {
+        "book": "ai-era-one-person-company-book-review",
+        "why": "借力 AI，讓一個人也能把事業做起來"
+      }
+    ]
+  },
+  {
+    "id": "career",
+    "no": "05",
+    "title": "職場、溝通與職涯",
+    "solves": "工作卡關、溝通不順、不確定下一步，想找到自己的路。",
+    "task": "工作卡關，想換跑道或往上走",
+    "path": [
+      {
+        "book": "colleague-communication-secrets-book-review",
+        "why": "先把日常溝通做好，減少不必要的誤會"
+      },
+      {
+        "book": "outcome-thinking-ryu-rang-do-review",
+        "why": "從把事做完，進步到把事做好"
+      },
+      {
+        "book": "eighty-thousand-hours-career-book-review",
+        "why": "拉長時間軸，規劃一輩子的職涯投資"
+      }
+    ]
+  },
+  {
+    "id": "leadership",
+    "no": "06",
+    "title": "管理、領導與團隊",
+    "solves": "第一次帶人、團隊磨合不順，想學會用人與授權。",
+    "task": "剛升主管，帶人比做事還累",
+    "path": [
+      {
+        "book": "emotionally-charged-book-review",
+        "why": "新手主管先看見帶人的情緒成本，學會修復"
+      },
+      {
+        "book": "ogsm-2-book-review",
+        "why": "用一張表讓團隊對齊目標"
+      },
+      {
+        "book": "the-systems-leader-review",
+        "why": "面對多方壓力時，練習系統性的領導"
+      }
+    ]
+  },
+  {
+    "id": "growth",
+    "no": "07",
+    "title": "自我成長、習慣與心態",
+    "solves": "想建立好習慣、管好時間與專注力，讓每天比昨天好一點。",
+    "task": "每天很忙卻沒進度，想改掉拖延",
+    "path": [
+      {
+        "book": "reading-experience-of-if-you-want",
+        "why": "先記錄時間，看清每天的時間去了哪裡"
+      },
+      {
+        "book": "recommended-sequence-of-deep-work-deep-work-self-improvement",
+        "why": "把最好的時段留給需要專注的深度工作"
+      },
+      {
+        "book": "i-read-mindset-to-win-in",
+        "why": "培養成長心態，讓進步能長期持續"
+      }
+    ]
+  },
+  {
+    "id": "ai-tech",
+    "no": "08",
+    "title": "AI、科技與數位趨勢",
+    "solves": "科技變化太快，想看懂 AI 與數位轉型對工作和產業的影響。",
+    "task": "擔心被 AI 取代，想看懂趨勢",
+    "path": [
+      {
+        "book": "work-reorganized-book-review",
+        "why": "先看清 AI 會怎麼改變你手上的工作"
+      },
+      {
+        "book": "reverse-division-of-labor",
+        "why": "學習和 AI 分工，重新想像一個人能做到的事"
+      },
+      {
+        "book": "primal-intelligence",
+        "why": "把直覺、判斷與品味這些人的能力留給自己"
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "no": "09",
+    "title": "商業、經濟與產業",
+    "solves": "想看懂企業怎麼賺錢、產業怎麼變，培養商業判斷力。",
+    "task": "想看懂大公司的策略與商業模式",
+    "path": [
+      {
+        "book": "i-watched-learning-to-think-innovatively",
+        "why": "從賈伯斯的七大心法認識創新思考"
+      },
+      {
+        "book": "think-like-amazon-digital-growth",
+        "why": "看大企業如何保持 Day 1 心態持續成長"
+      },
+      {
+        "book": "transformation-principles-book-review",
+        "why": "學頂尖投資人判斷一家公司未來的邏輯"
+      }
+    ]
+  },
+  {
+    "id": "humanities",
+    "no": "10",
+    "title": "人文、歷史、傳記與生活",
+    "solves": "工作之外，透過歷史、人物與生活故事，看見更寬的世界。",
+    "task": "想讀點工作以外、能沉澱心情的書",
+    "path": [
+      {
+        "book": "becoming-a-person-with-history",
+        "why": "從歷史看懂事情為什麼會走到現在"
+      },
+      {
+        "book": "sun-yun-suan-biography",
+        "why": "讀一位工程師出身的行政院長，看人物如何影響時代"
+      },
+      {
+        "book": "i-read-the-last-time-we",
+        "why": "在兩位長者的對話裡，安靜地想想人生"
+      }
+    ]
+  }
 ]

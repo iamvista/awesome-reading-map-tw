@@ -3,7 +3,13 @@
 
 **這一架回答什麼**：科技變化太快，想看懂 AI 與數位轉型對工作和產業的影響。
 
-共 35 本，⭐ 是建議先讀的書，其餘依最近一篇心得的日期排列。
+**建議閱讀順序**（維護者建議，可依自己的需要跳著讀）：
+
+1. [《工作大重組》](https://www.vista.tw/blog/work-reorganized-book-review)：先看清 AI 會怎麼改變你手上的工作
+2. [《逆分工》](https://www.vista.tw/blog/reverse-division-of-labor)：學習和 AI 分工，重新想像一個人能做到的事
+3. [《原始智慧》](https://www.vista.tw/blog/primal-intelligence)：把直覺、判斷與品味這些人的能力留給自己
+
+共 35 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**為什麼偉大不能被計畫**》｜肯尼斯．史丹利、喬爾．雷曼　⭐<br>
   目標訂得愈準反而離偉大愈遠，探索比目標更重要<br>
@@ -42,10 +48,10 @@
   解析企業砸錢導入AI卻只有四成賺回來的原因，給CEO的轉型指南<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/kai-fu-lee-ai-future-enterprise-transformation)
 - 《**超級代理效應**》｜雷德．霍夫曼、葛雷格．比托<br>
-  AI 讓答案變便宜之後，稀缺的是你想去哪裡的方向感<br>
+  AI 讓答案隨手可得之後，稀缺的是你想去哪裡的方向感<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/superagency-direction-over-answers)
 - 《**智慧通膨下的新商機**》｜程世嘉<br>
-  當AI讓智慧變便宜，思考個人與產業的新護城河在哪裡<br>
+  當 AI 讓智慧隨手可得，思考個人與產業的新護城河在哪裡<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/intelligence-inflation-book-review)
 - 《**未來 1000天**》：你現在的努力，有多少會在 AI 時代失效？｜羅振宇<br>
   AI 改變的不只是工作，也在改變我們的耐性與判斷力<br>
