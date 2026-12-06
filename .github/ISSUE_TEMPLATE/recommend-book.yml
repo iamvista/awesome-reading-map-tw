@@ -22,6 +22,11 @@ body:
       description: 譯本請寫原作者中文譯名
     validations:
       required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: 出版社（選填）
+      description: 繁體中文版的出版社，例如「商周出版」
   - type: textarea
     id: reason
     attributes:

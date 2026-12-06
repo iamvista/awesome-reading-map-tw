@@ -11,7 +11,7 @@
 - 《**點擊成長**》｜亞歷克斯・舒茲　⭐<br>
   工具會變，原則不變，學會用判斷力看待數位行銷的各種新招<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/click-here-meta-marketing-principles)
-- 《**暢玩一人公司**》：用個人品牌創造理想的工作方式及事業地圖｜保羅．賈維斯　⭐<br>
+- 《**暢玩一人公司**》：用個人品牌創造理想的工作方式及事業地圖｜于為暢　⭐<br>
   用興趣驅動，經營不追求擴張的一人公司與理想的工作方式<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-playing-one-man-company-use)
 - 《**被操控的美味密碼**》：味覺、感官、情緒與消費心理，揭開食物讓人著迷的祕密｜克里斯．盧克赫斯特<br>
@@ -26,7 +26,7 @@
 - 《**頂尖銷售的底層思維**》｜范永銀<br>
   AI 時代客戶為何跟你買，靠的是讓人覺得非你不可的信任<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/selling-trust-not-products)
-- 《**行銷人不可不懂的網紅行銷實戰學**》<br>
+- 《**行銷人不可不懂的網紅行銷實戰學**》｜戈登．格萊尼斯特<br>
   找對的人比找紅的人重要，行銷人必懂的網紅行銷實戰指南<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/influencer-marketing-practical-guide-review)
 - 《**小電商賺大錢**》｜李子建<br>
@@ -35,10 +35,10 @@
 - 《**逼人買到剁手指的77個文案促購技巧**》｜川上徹也<br>
   文案寫作是一段精神旅程，用實用技巧寫出讓人想買的文字<br>
   [Vista Cheng・推薦序（2025）](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips)
-- 《**知識複利**》：將內容變現，打造專家型個人品牌的策略<br>
+- 《**知識複利**》：將內容變現，打造專家型個人品牌的策略｜何則文、高永祺<br>
   從有效輸出出發，系統化累積內容與知識打造專家型個人品牌<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies)
-- 《**The Model**》<br>
+- 《**The Model**》｜福田康隆<br>
   拆解日本 B2B 銷售分工與成長流程，讓業績不再靠運氣<br>
   [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck)
 - 《**流量池**》｜楊飛<br>
@@ -59,13 +59,13 @@
 - 《**新媒體行業寫作與推廣108招**》：打造專業內容，成就企業品牌｜陳志紅<br>
   用寫作經營新媒體與個人品牌，從理解產業開始累積專業<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing)
-- 《**流量變現筆記**》：超級個人IP時代 IG 抖音 增粉的52個練習<br>
+- 《**流量變現筆記**》：超級個人IP時代 IG 抖音 增粉的52個練習｜冒牌生<br>
   透過五十二個練習定位品牌、創作內容並與粉絲互動<br>
   [Vista Cheng・讀書會紀錄（2024）](https://www.vista.tw/blog/vista-reading-club-introduction-to-traffic)
 - 《**廣告變現**》｜惠特曼<br>
   數位行銷人案頭必備，從心理學角度理解廣告為何有效<br>
   [Vista Cheng・推薦序（2024）](https://www.vista.tw/blog/advertising-monetization-recommended-preface-an-engaging)
-- 《**平均數的誤解**》：正確的計算，卻帶來錯誤決策！商業人士如何解讀數據<br>
+- 《**平均數的誤解**》：正確的計算，卻帶來錯誤決策！商業人士如何解讀數據｜伊恩．雪帕德<br>
   懂得洞察數據，做行銷才能避開平均數的陷阱<br>
   [Vista Cheng・推薦序（2024）](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of)
 - 《**鈔級文字**》：文字力教練Elton教你的關鍵20堂熱銷文案課｜林郁棠<br>
@@ -74,7 +74,7 @@
 - 《**鈔級文字力**》｜林郁棠<br>
   打造文字力，把眼球與流量轉換為實際訂單<br>
   [Vista Cheng・推薦序（2022）](https://www.vista.tw/blog/recommended-preface-to-cash-level-literary-power)
-- 《**峰值體驗**》：洞察隱而未知的需求，掌握關鍵時刻影響顧客決策<br>
+- 《**峰值體驗**》：洞察隱而未知的需求，掌握關鍵時刻影響顧客決策｜汪志謙、朱海蓓<br>
   洞察顧客隱而未知的需求，掌握關鍵時刻影響顧客決策<br>
   [Vista Cheng・讀書心得（2022）](https://www.vista.tw/blog/luoyang-zhigui)
 - 《**小群效應**》：席捲海量用戶的隱形力量｜徐志斌<br>
@@ -101,7 +101,7 @@
 - 《**場景行銷模式**》：在無限媒體時代，突破雜訊，超越演算法，打造自動獲利的顧客旅程｜馬修．史威茲<br>
   用場景打造完美顧客體驗，在媒體雜訊中說服消費者<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-scenario-marketing-model)
-- 《**情緒經濟時代**》：如何打造人見人愛的商業模式<br>
+- 《**情緒經濟時代**》：如何打造人見人愛的商業模式｜凱爾．MK<br>
   掌握樂、悲、怒、懼、厭五大情緒，設計打動人心的商業模式<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/i-read-the-emotional-economy-era)
 - 《**Super Output！黃金輸出術**》：將輸入的資訊轉為「金錢」的輸出術！｜成毛真<br>
@@ -116,7 +116,7 @@
 - 《**IG玩家成功術**》｜亨利．凱洛<br>
   用攝影技巧與經營理念，把 Instagram 帳號經營得有品味又有人追蹤<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-sequence-of-ig-player-success-1)
-- 《**直播行銷革命**》<br>
+- 《**直播行銷革命**》｜李科成<br>
   從媒體到電商，系統整理直播的發展脈絡與七大法則<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-live-broadcast-marketing)
 - 《**不改變就無法生存**》｜西野亮廣<br>
@@ -149,7 +149,7 @@
 - 《**找出理想客戶**》：行銷自己來、案子接不完的16個穩贏祕訣<br>
   獨立工作者用16個祕訣勾勒事業藍圖，找到理想客戶<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal)
-- 《**為什麼客戶會買單**》：好的專業不用賣！讓顧客自己捧錢上門的7個秘密<br>
+- 《**為什麼客戶會買單**》：好的專業不用賣！讓顧客自己捧錢上門的7個秘密｜湯姆．麥瑪欽、道格．弗萊徹<br>
   專業人士從顧客體驗旅程切入，促進訂單轉化<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/why-customers-will-pay-good-professionalism)
 - 《**引誘科學**》：在分心時代，如何抓住眾人注意力，讓世界聽你的、看你的，甚至願意掏錢買單？｜班・帕爾<br>
@@ -194,7 +194,7 @@
 - 《**內容行銷的王道**》：感動人心，奪人眼球的網路行銷手法大公開<br>
   善用內容的力量，系統學習內容產製的觀念與流程<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
-- 《**內容的力量**》<br>
+- 《**內容的力量**》｜宗像淳<br>
   從目標受眾到人物誌，整理內容產製前必做的消費者洞察<br>
   [Vista Cheng・讀書會紀錄（2018）](https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights)
 - 《**跟華爾街之狼學銷售**》｜喬登．貝爾福<br>
@@ -215,7 +215,7 @@
 - 《**反脆弱**》｜納西姆．尼可拉斯．塔雷伯<br>
   從反脆弱的角度看行銷，讓企業與個人在變動中愈挫愈強<br>
   [Vista Cheng・讀書心得（2013）](https://www.vista.tw/blog/marketing-is-an-organic-creature-looking)
-- 《**體驗經濟時代**》<br>
+- 《**體驗經濟時代**》｜約瑟夫．派恩、詹姆斯．吉爾摩<br>
   跳離價格競爭，從商品走向服務與體驗的經濟價值<br>
   [Vista Cheng・讀書會紀錄（2013）](https://www.vista.tw/blog/wenjies-introduction-to-the-era-of)
 - 《**誰在操縱你的選擇**》｜希娜．愛恩嘉<br>

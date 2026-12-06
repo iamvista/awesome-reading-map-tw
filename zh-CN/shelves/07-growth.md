@@ -77,7 +77,7 @@
 - 《**透视职场冰山**》｜李崇义<br>
   看懂职场内耗的四种求生姿态，把脑中重播的未完成事放下<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/workplace-iceberg-stop-inner-drain)
-- 《**未来 1000天**》：你现在的努力，有多少会在 AI 时代失效？<br>
+- 《**未来 1000天**》：你现在的努力，有多少会在 AI 时代失效？｜罗振宇<br>
   AI 改变的不只是工作，也在改变我们的耐性与判断力<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/future-1000-days-who-we-become)
 - 《**马斯克宝典**》｜Eric Jorgenson<br>
@@ -89,22 +89,22 @@
 - 《**自律到自由的本事**》｜刘奕酉<br>
   自律不是苦行，而是把自我管理与价值创造相乘换来自由<br>
   [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/discipline-to-freedom-liu-yiyou)
-- 《**图解致富**》<br>
+- 《**图解致富**》｜邱奕霖<br>
   用一张图设计会自己赚钱的系统，也画出愿意重来一次的人生<br>
   [Vista Cheng・推荐序（2026）](https://www.vista.tw/blog/illustrated-wealth-draw-your-first-map)
 - 《**花钱有道**》｜郝旭烈<br>
   把花钱当成价值的选择题，学会花得懂、花得值<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/money-is-a-choice-not-a-math-problem)
-- 《**先知**》：全解读本｜咖啡因<br>
+- 《**先知**》：全解读本｜纪伯伦<br>
   百年前的诗意智慧如何照进今日生活，以及这本书该怎么读<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/the-prophet-gibran-reading-guide)
-- 《**破局思维**》<br>
+- 《**破局思维**》｜赖声焜<br>
   用见局、布局、破局三阶段，看清自己身处的局势并主动突围<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/breaking-through-mindset-review)
 - 《**刻意直觉**》｜黄乐仁<br>
   直觉不是玄学，而是可以刻意练习并用来辅助决策的能力<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/deliberate-intuition-review)
-- 《**谁也偷不走你的专注力**》<br>
+- 《**谁也偷不走你的专注力**》｜马克．提赫拉尔、奥斯卡．德．博斯<br>
   专注力不是被偷走，而是自己交出去，学会守住它<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/focus-book-review)
 - 《**你只是看起来很努力**》｜李尚龙<br>
@@ -119,16 +119,16 @@
 - 《**找到你的甜蜜点**》｜山姆・理查德<br>
   在人生击球区找到自己的节奏，不必用别人的速度衡量成长<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/find-your-sweet-spot)
-- 《**考具**》：有效掌握企划、发想的21个思考工具<br>
+- 《**考具**》：有效掌握企划、发想的21个思考工具｜加藤昌治<br>
   用备忘录、九宫格、心智图等思考道具，持续激发企划与创意<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively)
-- 《**聚焦20%高密度工作力**》：学会「挑工作做」，用最少时间得到最大成效<br>
+- 《**聚焦20%高密度工作力**》：学会「挑工作做」，用最少时间得到最大成效｜古川武士<br>
   放下完美主义，挑对工作并限定时间，成为高密度工作者<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/focus-20-high-density-work)
 - 《**工作妈妈学会的事**》｜丘美珍<br>
   母职、教养与自我实现交织，工作妈妈写给自己的人生手札<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/not-sacrifice-but-fulfillment-to-every)
-- 《**最后一次相遇，我们只谈喜悦**》<br>
+- 《**最后一次相遇，我们只谈喜悦**》｜达赖喇嘛、戴斯蒙．屠图<br>
   两位长者的温柔对话，谈苦痛与信仰也谈死亡，最后留下喜悦<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-the-last-time-we)
 - 《**每天写一张神可贴，九成愿望都能实现！**》｜坂下仁<br>
@@ -143,16 +143,16 @@
 - 《**创意的20个抽屉**》｜内田和成<br>
   用20个抽屉整理灵感来源，把资讯转化为创新的思维<br>
   [Vista Cheng・读书会纪录（2024）](https://www.vista.tw/blog/inspiration-unlocked-use-20-drawers-of)
-- 《**复利思维**》：让小改变成为大转变，用复利提高人生获利的长期效应<br>
+- 《**复利思维**》：让小改变成为大转变，用复利提高人生获利的长期效应｜王智远<br>
   用六种复利思维累积小改变，每天比昨天更聪明一点<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/compound-interest-thinking-make-small-changes)
-- 《**西蒙学习法**》：如何在短时间内快速学会新知识<br>
+- 《**西蒙学习法**》：如何在短时间内快速学会新知识｜友荣方略<br>
   用组块拆解知识，在半年内掌握一门新学问<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-simon-learning-method)
 - 《**苍蝇效应**》｜伊娃・凡登布鲁克、提姆・登海尔<br>
   戴上行为科学的眼镜，看懂影响日常决策的小事<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-fly-effect)
-- 《**涂鸦吧！用视觉模板翻转人生**》：6种框架x4个步骤，学习、工作、时间管理全搞定<br>
+- 《**涂鸦吧！用视觉模板翻转人生**》：6种框架x4个步骤，学习、工作、时间管理全搞定｜邱奕霖<br>
   用视觉笔记与图文沟通，把学习和工作整理得更清楚<br>
   [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/doodle-recommended-preface-of-use-visual)
 - 《**花掉的钱都会自己流回来**》：启动「金钱螺旋」，用钱越多反而更有钱｜Daigo<br>
@@ -173,7 +173,7 @@
 - 《**维斯塔茧居日记**》<br>
   把时间分成五种类型，帮你在选择时看清事情的优先顺序<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)
-- 《**思考整理学**》：最多东大生、京大生读过的一本书！<br>
+- 《**思考整理学**》：最多东大生、京大生读过的一本书！｜外山滋比古<br>
   从滑翔翼人与飞机人谈起，重新整理自己的思考方式<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing)
 - 《**骇客思维**》：抓出生活中的不合理，优化你的人生｜小约瑟夫．雷格尔<br>
@@ -215,7 +215,7 @@
 - 《**比赛，从心开始**》｜提摩西・高威<br>
   从网球内在游戏的观点，学会靠实战演练真正学会<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-competition-starts-from-1)
-- 《**打造理想人生的习惯大全**》<br>
+- 《**打造理想人生的习惯大全**》｜古川武士<br>
   从建立好习惯开始，用幸福公式打造理想人生<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-a-complete-collection)
 - 《**成功最关键的事**》：管控「不如预期」｜DaiGo<br>
@@ -239,7 +239,7 @@
 - 《**什么时候是好时候**》｜丹尼尔・品克<br>
   建立快慢有致的生活节奏，掌握做事的好时机<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-when-is-a)
-- 《**金钱的灵魂**》<br>
+- 《**金钱的灵魂**》｜琳恩．崔斯特<br>
   用三千元做读后实验，体会金钱流动带来的连结与影响<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/the-soul-of-money-post-reading-experiment)
 - 《**你要如何衡量你的人生？**》：哈佛商学院最重要的一堂课｜克雷顿．克里斯汀生、詹姆斯．欧沃斯、凯伦．狄伦<br>

@@ -40,16 +40,16 @@
 - 『**毎日1枚の付箋で願いの9割がかなう**』（繁体字版：《每天寫一張神可貼，九成願望都能實現！》）｜坂下仁<br>
   毎日一枚の付箋に書き、貼り、並べ替えることで、自分が本当に望むものを明確にする<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-write-a-magical-note)
-- 『**サイモン学習法**』（繁体字版：《西蒙學習法》）<br>
+- 『**サイモン学習法**』（繁体字版：《西蒙學習法》）｜友榮方略<br>
   知識をかたまりに分解し、半年で新しい分野をひととおり身につける<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/recommended-preface-to-simon-learning-method)
-- 『**セカンドブレイン**』（繁体字版：《第二大腦》）<br>
+- 『**セカンドブレイン**』（繁体字版：《第二大腦》）｜涂子沛<br>
   知識管理の仕組みをつくり、セカンドブレインでAI時代の生涯学習に備える<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/recommended-preface-to-the-second-brain)
-- 『**落書きしよう！ビジュアルテンプレートで人生を変える**』（繁体字版：《塗鴉吧！用視覺模板翻轉人生》）<br>
+- 『**落書きしよう！ビジュアルテンプレートで人生を変える**』（繁体字版：《塗鴉吧！用視覺模板翻轉人生》）｜邱奕霖<br>
   ビジュアルノートと図解のコミュニケーションで、学びと仕事をすっきり整理する<br>
   [Vista Cheng・推薦文（2022）](https://www.vista.tw/ja/blog/doodle-recommended-preface-of-use-visual)
-- 『**思考の整理学**』（繁体字版：《思考整理學》）<br>
+- 『**思考の整理学**』（繁体字版：《思考整理學》）｜外山滋比古<br>
   グライダー人間と飛行機人間の話から、自分の考え方を整理し直す<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-thinking-and-organizing)
 - 『**試験の達人に学ぶノート術**』（繁体字版：《跟著考霸記筆記》）｜碓井孝介<br>
@@ -67,10 +67,10 @@
 - 『**できたこと日記**』（繁体字版：《辦到了日記》）｜永谷研一<br>
   毎日5分でできたことを記録し、小さな達成で成長と自信を積み重ねる<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-watched-diary-of-making-it)
-- 『**問題を分解する技術**』（繁体字版：《拆解問題的技術》）<br>
+- 『**問題を分解する技術**』（繁体字版：《拆解問題的技術》）｜趙胤丞<br>
   30枚の思考チャートで問題を分解し、職場での分析力と問題解決力を高める<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-read-techniques-for-dismantling-problems)
-- 『**一流のビジネスパーソンが使う手帳・メモ・ノート活用術**』（繁体字版：《一流商業人士都在用的行事曆．備忘錄．筆記活用術》）<br>
+- 『**一流のビジネスパーソンが使う手帳・メモ・ノート活用術**』（繁体字版：《一流商業人士都在用的行事曆．備忘錄．筆記活用術》）｜鈴木真理子<br>
   66の手帳とノートの技を整理し、記録を仕事の「第二の脳」にする<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/a-calendar-used-by-top-business)
 - 『**「電腦玩物」管理人のノート思考術**』（繁体字版：《電腦玩物站長的筆記思考術》）｜Esor<br>

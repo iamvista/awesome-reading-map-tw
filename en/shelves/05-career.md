@@ -82,13 +82,13 @@
 - ***The Art of Presentation*** (《簡報的技術》) · Wang Yung-fu<br>
   The essence of presentation from a communication studies view, and why the speaker is still you in the AI era<br>
   [Vista Cheng・Talk / interview (2026)](https://www.vista.tw/en/blog/presentation-technique-book-review)
-- ***Breakthrough Thinking*** (《破局思維》)<br>
+- ***Breakthrough Thinking*** (《破局思維》) · Lai Sheng-kun<br>
   Read the situation, set up your moves and break out, in three stages<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/breaking-through-mindset-review)
 - ***Deliberate Intuition*** (《刻意直覺》) · Huang Le-jen<br>
   Intuition is not mysticism but a skill you can deliberately practice and use to support decisions<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/deliberate-intuition-review)
-- ***No One Can Steal Your Focus*** (《誰也偷不走你的專注力》)<br>
+- ***No One Can Steal Your Focus*** (《誰也偷不走你的專注力》) · Mark Tigchelaar, Oscar de Bos<br>
   Your focus isn't stolen, you hand it over; learn how to guard it<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/focus-book-review)
 - ***You Only Look Like You're Working Hard*** (《你只是看起來很努力》) · Li Shanglong<br>
@@ -100,7 +100,7 @@
 - ***One Click to Profit: 300 Ways to Earn in the Sharing Economy*** (《一鍵獲利》) · Nick Loper<br>
   Three hundred profit ideas for the sharing economy that help you take stock of resources and build a multifaceted life<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-watched-one-click-to-profit)
-- ***Focus on the 20%: Doing High-Density Work*** (《聚焦20%高密度工作力》)<br>
+- ***Focus on the 20%: Doing High-Density Work*** (《聚焦20%高密度工作力》) · Takeshi Furukawa<br>
   Drop perfectionism, pick the right work and set time limits to become a high-density worker<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/focus-20-high-density-work)
 - ***Winning in the AI Era: The Secret of Marketing Yourself*** (《在 AI 時代勝出》) · Takahisa Nagai<br>
@@ -136,7 +136,7 @@
 - ***Notes from a Top Salesperson: Eight Talks on Selling*** (《超業筆記》) · Cheng Li-te<br>
   Treat selling power as your immune system; you sell value, service and dreams rather than products<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vista-cocoon-diary-notes-from-the)
-- ***Self-Made Thinking: Life Is a Permanent Beta*** (《自創思維》) · Reid Hoffman<br>
+- ***Self-Made Thinking: Life Is a Permanent Beta*** (《自創思維》) · Reid Hoffman, Ben Casnocha<br>
   Run your career like a startup: keep iterating, gather allies and gain from every transition<br>
   [Vista Cheng・Foreword (2021)](https://www.vista.tw/en/blog/self-created-thinking-life-is-an-eternal)
 - ***The Not-To-Do List: The Least Inspirational Philosophy Book Ever*** (《不辦清單》) · pha<br>
@@ -178,7 +178,7 @@
 - ***Understand at a Glance! Presentation and Data Skills for the Workplace*** (《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》) · Nobuko Amano<br>
   Begin with the end in mind: clarify a presentation's purpose and conclusion before you build it<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/youll-understand-at-a-glance-from)
-- ***Explaining So People Get It the First Time*** (《一聽就懂的重點表達術》)<br>
+- ***Explaining So People Get It the First Time*** (《一聽就懂的重點表達術》) · Taichi Kogure<br>
   Easy formulas for practicing explanation so listeners understand at once and act<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/key-expression-techniques-that-are-easy)
 - ***Illustrated Presentations for the Busy: Turning Complex Knowledge into Visual Explainers*** (《懶人圖解簡報術》) · Lin Chang-yang<br>
@@ -187,7 +187,7 @@
 - ***Wangxing-Style Presentation Thinking: Find Your Logic of Persuasion*** (《忘形流簡報思考術》) · Chang Wang-hsing<br>
   Break free of traditional slide formats by finding the logic of persuasion first, then letting ideas fly<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-read-zangxingliu-briefing-thinking-technique)
-- ***Why Customers Buy: Good Expertise Doesn't Need Selling*** (《為什麼客戶會買單》)<br>
+- ***Why Customers Buy: Good Expertise Doesn't Need Selling*** (《為什麼客戶會買單》) · Tom McMakin, Doug Fletcher<br>
   Professionals can drive more conversions by working from the customer's experience journey rather than selling<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/why-customers-will-pay-good-professionalism)
 - ***Inspired*** (《矽谷最夯・產品專案管理全書》) · Marty Cagan<br>
@@ -211,13 +211,13 @@
 - ***Why Do Top Proposal Makers Take Notes in Triangles?*** (《為什麼提案高手都用三角形筆記？》) · Shimpei Takahashi<br>
   Build your own inspiration database so proposal ideas are always at hand<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/why-do-proposal-masters-use-triangles)
-- ***Breaking Down Problems: 30 Thinking Charts for Work, Study and Life*** (《拆解問題的技術》)<br>
+- ***Breaking Down Problems: 30 Thinking Charts for Work, Study and Life*** (《拆解問題的技術》) · Chao Yin-cheng<br>
   Thirty thinking charts for breaking down problems and sharpening analysis and problem-solving at work<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-read-techniques-for-dismantling-problems)
 - ***CAN DO at Work: Say Yes to Challenges and Turn Bad Days into Good Stories*** (《CAN DO工作學》) · Shannon Pu<br>
   Meet challenges with a can-do attitude and turn today's bad experiences into tomorrow's good stories<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-read-can-do-work-study-say)
-- ***How Top Business People Use Calendars, Memos and Notes*** (《一流商業人士都在用的行事曆．備忘錄．筆記活用術》)<br>
+- ***How Top Business People Use Calendars, Memos and Notes*** (《一流商業人士都在用的行事曆．備忘錄．筆記活用術》) · Mariko Suzuki<br>
   Sixty-six calendar and note-taking techniques that turn your records into a second brain at work<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/a-calendar-used-by-top-business)
 - ***Doing Many Things Is Your Earning Power*** (《多動力就是你的富能力》) · Takafumi Horie<br>
@@ -226,7 +226,7 @@
 - ***Project X: Turning Points Toward Your Life's Golden Cross*** (《X計畫》) · Liu Kung-fu<br>
   From job hunting to handling work situations, think two steps ahead before acting<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/project-x-from-job-hunting-to)
-- ***The Gig Economy Is Here*** (《零工經濟來了》)<br>
+- ***The Gig Economy Is Here*** (《零工經濟來了》) · Diane Mulcahy<br>
   Welcome the gig economy with three essentials for multiple roles: discipline, dedication and communication<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/self-discipline-dedication-and-good-communication-skills)
 - ***Learning to Sell from the Wolf of Wall Street*** (《跟華爾街之狼學銷售》) · Jordan Belfort<br>

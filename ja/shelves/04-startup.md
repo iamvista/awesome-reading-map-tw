@@ -16,7 +16,7 @@
 - 『**AI時代の一人会社経営学**』（繁体字版：《AI時代的一人公司經營學》）｜洪儒明　⭐<br>
   低リスク・低コストのやり方で、AIの力を借りて一人会社の起業を始める<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/ai-era-one-person-company-book-review)
-- 『**ひとり会社を楽しむ**』（繁体字版：《暢玩一人公司》）｜ポール・ジャーヴィス　⭐<br>
+- 『**ひとり会社を楽しむ**』（繁体字版：《暢玩一人公司》）｜于為暢　⭐<br>
   興味を原動力に、拡大を追わない一人会社と理想の働き方を実現する<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-playing-one-man-company-use)
 - 『**トップ投資家が見る未来の優良企業**』（繁体字版：《頂尖投資人眼中的未來好公司》）｜ヘマント・タネジャ、ケビン・メイニー<br>
@@ -37,7 +37,7 @@
 - 『**ワンクリックで稼ぐ**』（繁体字版：《一鍵獲利》）｜ニック・ローパー<br>
   シェアリングエコノミー時代の300の稼ぐアイデア。資源を棚卸しして多角的な人生を開く<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-watched-one-click-to-profit)
-- 『**知識の複利**』（繁体字版：《知識複利》）<br>
+- 『**知識の複利**』（繁体字版：《知識複利》）｜何則文、高永祺<br>
   効果的なアウトプットを起点に、知識を体系的に蓄積して専門家型の個人ブランドを築く<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-knowledge-compound-interest-strategies)
 - 『**複業の時代が来た**』（繁体字版：《複業時代來了》）<br>
@@ -58,19 +58,19 @@
 - 『**自分のために働く9つのステップ**』（繁体字版：《為自己工作的九個步驟》）｜ケーリー・オバーブルナー<br>
   九つのステップで退職と起業の計画を立て、自分のために働く道を開く<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vesta-cocoon-diary-nine-steps-to)
-- 『**自分をつくる思考：人生は永遠のベータ版**』（繁体字版：《自創思維》）｜リード・ホフマン<br>
+- 『**自分をつくる思考：人生は永遠のベータ版**』（繁体字版：《自創思維》）｜リード・ホフマン、ベン・カスノーカ<br>
   キャリアをスタートアップのように経営し、改善を重ね仲間を増やして転機ごとに強くなる<br>
   [Vista Cheng・推薦文（2021）](https://www.vista.tw/ja/blog/self-created-thinking-life-is-an-eternal)
 - 『**大人の週末起業**』（繁体字版：《大人的周末創業》）｜藤井孝一<br>
   会社員が週末を使い、低リスクのやり方で副業を立ち上げる<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-adults-weekend-entrepreneurship)
-- 『**一人会社を始めるための思考と課題**』（繁体字版：《一人公司起步的思維與挑戰》）<br>
+- 『**一人会社を始めるための思考と課題**』（繁体字版：《一人公司起步的思維與挑戰》）｜ポール・ジャーヴィス<br>
   一人会社を始める心得と原則をつかみ、一冊目を読み返すとさらに得るものがある<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/thoughts-and-challenges-of-starting-a)
-- 『**メイカー起業メンター程天縱の経営学**』（繁体字版：《創客創業導師程天縱的經營學》）<br>
+- 『**メイカー起業メンター程天縱の経営学**』（繁体字版：《創客創業導師程天縱的經營學》）｜程天縱<br>
   読書会の記録。メイカー精神から、自分の人生の起業家になる方法を考える<br>
   [Vista Cheng・読書会レポート（2020）](https://www.vista.tw/ja/blog/business-studies-from-maker-entrepreneurship-mentor)
-- 『**自宅起業バイブル**』（繁体字版：《自宅創業聖經》）<br>
+- 『**自宅起業バイブル**』（繁体字版：《自宅創業聖經》）｜佐藤伝<br>
   九マスで資源を棚卸しし、複数の収入源を開いて自宅で一人起業する<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/self-home-entrepreneurship-bible-teaches-you-to)
 - 『**変わらなければ生き残れない**』（繁体字版：《不改變就無法生存》）｜西野亮廣<br>
@@ -106,7 +106,7 @@
 - 『**夢で食べていく**』（繁体字版：《夢想可以當飯吃》）｜ピート・ウィリアムズ<br>
   物語の形でマーケティングの原理を語り、小さな事業でも利益を倍にする道を見つける<br>
   [Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-read-dreams-can-be-earned)
-- 『**起業は1から始める**』（繁体字版：《創業。從１開始》）<br>
+- 『**起業は1から始める**』（繁体字版：《創業。從１開始》）｜林克威<br>
   先人の肩に乗って起業すれば、すべてをゼロから手探りする必要はない<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/entrepreneurship-start-from-1-from-0)
 - 『**リーン起業：小さな実験で大きな事業を**』（繁体字版：《精實創業》）｜エリック・リース<br>
@@ -133,7 +133,7 @@
 - 『**MIT黄金の起業講座**』（繁体字版：《麻省理工MIT黃金創業課》）｜ビル・オーレット<br>
   起業は一歩ずつ。体系化された起業プロセスを順を追って最後まで進める<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-of-mit-golden-entrepreneurship)
-- 『**ひとりの収益モデル**』（繁体字版：《一個人的獲利模式》）<br>
+- 『**ひとりの収益モデル**』（繁体字版：《一個人的獲利模式》）｜ティム・クラーク<br>
   一枚の図で、自分だけの収益モデルと独自の価値提案を探り、設計する<br>
   [Vista Cheng・読書会レポート（2018）](https://www.vista.tw/ja/blog/i-read-one-persons-profit-model)
 - 『**EC Zero to One：0から1へ**』（繁体字版：《電商 Zero to One》）｜劉家昇<br>
@@ -148,7 +148,7 @@
 - 『**象を飛ばせ**』（繁体字版：《讓大象飛》）｜スティーブン・ホフマン<br>
   シリコンバレーの起業のゴッドファーザーが起業家に贈る、何度も読み返したい手引き<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-let-the-elephant)
-- 『**ギグエコノミーがやってきた**』（繁体字版：《零工經濟來了》）<br>
+- 『**ギグエコノミーがやってきた**』（繁体字版：《零工經濟來了》）｜ダイアン・マルケイ<br>
   ギグエコノミーを迎えるにあたり、複数の肩書きに欠かせない自律、献身、伝える力<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/self-discipline-dedication-and-good-communication-skills)
 - 『**ゼロから始める収益モデル**』（繁体字版：《從0開始的獲利模式》）｜于為暢<br>

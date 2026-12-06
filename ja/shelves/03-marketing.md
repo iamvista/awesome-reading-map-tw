@@ -13,7 +13,7 @@
 - 『**クリックで成長する**』（繁体字版：《點擊成長》）｜アレックス・シュルツ　⭐<br>
   ツールは変わっても原則は変わらない。判断力でデジタルマーケティングの新手法を見極める<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/click-here-meta-marketing-principles)
-- 『**ひとり会社を楽しむ**』（繁体字版：《暢玩一人公司》）｜ポール・ジャーヴィス　⭐<br>
+- 『**ひとり会社を楽しむ**』（繁体字版：《暢玩一人公司》）｜于為暢　⭐<br>
   興味を原動力に、拡大を追わない一人会社と理想の働き方を実現する<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-playing-one-man-company-use)
 - 『**操られたおいしさの暗号**』（繁体字版：《被操控的美味密碼》）｜クリス・ルークハースト<br>
@@ -28,7 +28,7 @@
 - 『**トップ営業の根底にある思考**』（繁体字版：《頂尖銷售的底層思維》）｜范永銀<br>
   AI時代に顧客があなたから買う理由は、あなたでなければという信頼にある<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/selling-trust-not-products)
-- 『**マーケターのためのインフルエンサーマーケティング実践**』（繁体字版：《行銷人不可不懂的網紅行銷實戰學》）<br>
+- 『**マーケターのためのインフルエンサーマーケティング実践**』（繁体字版：《行銷人不可不懂的網紅行銷實戰學》）｜ゴードン・グレニスター<br>
   人気者より適任者を探すことが大切。マーケターに欠かせないインフルエンサー施策の実践書<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/influencer-marketing-practical-guide-review)
 - 『**小さなECで大きく稼ぐ**』（繁体字版：《小電商賺大錢》）｜李子建<br>
@@ -37,10 +37,10 @@
 - 『**思わず買いすぎてしまう77のコピー術**』（繁体字版：《逼人買到剁手指的77個文案促購技巧》）｜川上徹也<br>
   コピーライティングは精神の旅。実用的な技で思わず買いたくなる文章を書く<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/recommended-preface-to-77-copywriting-tips)
-- 『**知識の複利**』（繁体字版：《知識複利》）<br>
+- 『**知識の複利**』（繁体字版：《知識複利》）｜何則文、高永祺<br>
   効果的なアウトプットを起点に、知識を体系的に蓄積して専門家型の個人ブランドを築く<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-knowledge-compound-interest-strategies)
-- 『**The Model**』（繁体字版：《The Model》）<br>
+- 『**The Model**』（繁体字版：《The Model》）｜福田康隆<br>
   日本のB2B営業の分業と成長プロセスを分解し、業績を運任せにしない<br>
   [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck)
 - 『**トラフィックプール**』（繁体字版：《流量池》）｜楊飛<br>
@@ -61,13 +61,13 @@
 - 『**新メディア業界のライティングと拡散108の技**』（繁体字版：《新媒體行業寫作與推廣108招》）｜陳志紅<br>
   ライティングで新メディアと個人ブランドを育て、業界の理解から専門性を積み上げる<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-108-tips-for-writing)
-- 『**トラフィック収益化ノート**』（繁体字版：《流量變現筆記》）<br>
+- 『**トラフィック収益化ノート**』（繁体字版：《流量變現筆記》）｜冒牌生<br>
   52の練習でブランドの立ち位置を決め、コンテンツをつくり、ファンと交流する<br>
   [Vista Cheng・読書会レポート（2024）](https://www.vista.tw/ja/blog/vista-reading-club-introduction-to-traffic)
 - 『**広告で稼ぐ**』（繁体字版：《廣告變現》）｜ドルー・エリック・ホイットマン<br>
   デジタルマーケターの必携書。心理学の視点から広告が効く理由を理解できる<br>
   [Vista Cheng・推薦文（2024）](https://www.vista.tw/ja/blog/advertising-monetization-recommended-preface-an-engaging)
-- 『**平均値の誤解**』（繁体字版：《平均數的誤解》）<br>
+- 『**平均値の誤解**』（繁体字版：《平均數的誤解》）｜イアン・シェパード<br>
   データを読み解く力があってこそ、マーケティングで平均値の落とし穴を避けられる<br>
   [Vista Cheng・推薦文（2024）](https://www.vista.tw/ja/blog/recommended-sequence-for-the-misunderstanding-of)
 - 『**お札級の文章：20の売れるコピー講座**』（繁体字版：《鈔級文字》）｜林郁棠<br>
@@ -76,7 +76,7 @@
 - 『**お札級の文章力**』（繁体字版：《鈔級文字力》）｜林郁棠<br>
   文章力を鍛えて、人の注目とトラフィックを実際の注文に変える<br>
   [Vista Cheng・推薦文（2022）](https://www.vista.tw/ja/blog/recommended-preface-to-cash-level-literary-power)
-- 『**ピーク体験**』（繁体字版：《峰值體驗》）<br>
+- 『**ピーク体験**』（繁体字版：《峰值體驗》）｜汪志謙、朱海蓓<br>
   顧客自身も気づいていないニーズを見抜き、決定的な瞬間に購買判断へ影響を与える<br>
   [Vista Cheng・読書感想（2022）](https://www.vista.tw/ja/blog/luoyang-zhigui)
 - 『**小グループ効果**』（繁体字版：《小群效應》）｜徐志斌<br>
@@ -103,7 +103,7 @@
 - 『**シーン・マーケティング・モデル**』（繁体字版：《場景行銷模式》）｜マシュー・スウィージー<br>
   シーンで完璧な顧客体験をつくり、メディアの雑音の中で消費者を説得する<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-scenario-marketing-model)
-- 『**感情経済の時代**』（繁体字版：《情緒經濟時代》）<br>
+- 『**感情経済の時代**』（繁体字版：《情緒經濟時代》）｜カイル・MK<br>
   喜び、悲しみ、怒り、恐れ、嫌悪の五つの感情から、人の心を動かすビジネスモデルを設計する<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/i-read-the-emotional-economy-era)
 - 『**スーパーアウトプット！黄金の出力術**』（繁体字版：《Super Output！黃金輸出術》）｜成毛眞<br>
@@ -118,7 +118,7 @@
 - 『**インスタグラマーの成功術**』（繁体字版：《IG玩家成功術》）｜ヘンリー・キャロル<br>
   撮影技術と運営の考え方で、センスがありフォローされるInstagramアカウントを育てる<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-sequence-of-ig-player-success-1)
-- 『**ライブ配信マーケティング革命**』（繁体字版：《直播行銷革命》）<br>
+- 『**ライブ配信マーケティング革命**』（繁体字版：《直播行銷革命》）｜李科成<br>
   メディアからECまで、ライブ配信の発展の流れと七つの法則を体系的に整理する<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-live-broadcast-marketing)
 - 『**変わらなければ生き残れない**』（繁体字版：《不改變就無法生存》）｜西野亮廣<br>
@@ -151,7 +151,7 @@
 - 『**理想の顧客を見つける**』（繁体字版：《找出理想客戶》）<br>
   フリーランスが16の秘訣で事業の青写真を描き、理想の顧客を見つける<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal)
-- 『**顧客はなぜお金を払うのか**』（繁体字版：《為什麼客戶會買單》）<br>
+- 『**顧客はなぜお金を払うのか**』（繁体字版：《為什麼客戶會買單》）｜トム・マクメイキン、ダグ・フレッチャー<br>
   専門家が顧客体験の流れから切り込み、受注への転換を後押しする<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/why-customers-will-pay-good-professionalism)
 - 『**注目を集める科学**』（繁体字版：《引誘科學》）｜ベン・パー<br>
@@ -196,7 +196,7 @@
 - 『**コンテンツマーケティングの王道**』（繁体字版：《內容行銷的王道》）<br>
   コンテンツの力を活かし、コンテンツ制作の考え方とプロセスを体系的に学ぶ<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of)
-- 『**コンテンツの力**』（繁体字版：《內容的力量》）<br>
+- 『**コンテンツの力**』（繁体字版：《內容的力量》）｜宗像淳<br>
   ターゲット設定からペルソナまで、コンテンツ制作の前に欠かせない消費者インサイトを整理<br>
   [Vista Cheng・読書会レポート（2018）](https://www.vista.tw/ja/blog/a-brief-discussion-on-consumer-insights)
 - 『**ウォール街のウルフに学ぶセールス**』（繁体字版：《跟華爾街之狼學銷售》）｜ジョーダン・ベルフォート<br>
@@ -217,7 +217,7 @@
 - 『**反脆弱性**』（繁体字版：《反脆弱》）｜ナシーム・ニコラス・タレブ<br>
   反脆弱の視点でマーケティングを見つめ、変化の中で企業も個人も打たれ強くなる<br>
   [Vista Cheng・読書感想（2013）](https://www.vista.tw/ja/blog/marketing-is-an-organic-creature-looking)
-- 『**経験経済の時代**』（繁体字版：《體驗經濟時代》）<br>
+- 『**経験経済の時代**』（繁体字版：《體驗經濟時代》）｜ジョセフ・パイン、ジェームズ・ギルモア<br>
   価格競争から抜け出し、商品からサービスと体験へと経済価値を高めていく<br>
   [Vista Cheng・読書会レポート（2013）](https://www.vista.tw/ja/blog/wenjies-introduction-to-the-era-of)
 - 『**あなたの選択を操るのは誰か**』（繁体字版：《誰在操縱你的選擇》）｜シーナ・アイエンガー<br>

@@ -22,6 +22,11 @@ body:
     validations:
       required: true
   - type: input
+    id: publisher
+    attributes:
+      label: 出版社（選填）
+      description: 繁體中文版的出版社，例如「商周出版」
+  - type: input
     id: url
     attributes:
       label: 心得網址

@@ -31,7 +31,7 @@
 - ***Create Added Value for This Omurice*** (《請為這道蛋包飯創造附加價值》) · Naofumi Kakiuchi<br>
   Once AI flattens routine work, learn to create added value for your products and yourself<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/omurice-added-value)
-- ***Getting Rich, Illustrated*** (《圖解致富》)<br>
+- ***Getting Rich, Illustrated*** (《圖解致富》) · Chiu Yi-lin<br>
   Design a system that makes money on its own, and a life you would gladly live again, with one diagram<br>
   [Vista Cheng・Foreword (2026)](https://www.vista.tw/en/blog/illustrated-wealth-draw-your-first-map)
 - ***Spending Wisely*** (《花錢有道》) · Hao Hsu-lieh<br>
@@ -49,7 +49,7 @@
 - ***Think Like Amazon: 50 1/2 Ideas to Become a Digital Leader*** (《亞馬遜數位成長思維》) · John Rossman<br>
   Not about getting big, but about Amazon's Day 1 mindset and its approach to digital growth<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/think-like-amazon-digital-growth)
-- ***The Model*** (《The Model》)<br>
+- ***The Model*** (《The Model》) · Yasutaka Fukuda<br>
   Breaks down Japan's B2B sales division of labor and growth process so results don't depend on luck<br>
   [Vista Cheng・Book club notes (2025)](https://www.vista.tw/en/blog/sales-no-longer-rely-on-luck)
 - ***Decoding Tsutaya: TSUTAYA's Lab for Future Lifestyles*** (《解謎蔦屋》)<br>
@@ -58,13 +58,13 @@
 - ***DEALS: Eight Practical Lessons from Contract Design to M&A Negotiation*** (《DEALS 交易力》) · Michael Klausner, Guhan Subramanian<br>
   Use economic thinking to understand deal structures and design contracts and negotiations that create value<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-watched-deals-trading-power-understand-the)
-- ***The Misunderstanding of Averages: Right Calculations, Wrong Decisions*** (《平均數的誤解》)<br>
+- ***The Misunderstanding of Averages: Right Calculations, Wrong Decisions*** (《平均數的誤解》) · Ian Shepherd<br>
   Read data with insight so your marketing avoids the trap of averages<br>
   [Vista Cheng・Foreword (2024)](https://www.vista.tw/en/blog/recommended-sequence-for-the-misunderstanding-of)
 - ***The Smart ETF Investing Method*** (《聰明的ETF投資法》) · Hugo<br>
   No need to read financial statements; a simple ETF approach that avoids common pitfalls in retirement saving<br>
   [Vista Cheng・Foreword (2022)](https://www.vista.tw/en/blog/smart-etf-investment-method-it-doesnt)
-- ***Peak Experience: Spotting Hidden Needs and Shaping Customer Decisions at Key Moments*** (《峰值體驗》)<br>
+- ***Peak Experience: Spotting Hidden Needs and Shaping Customer Decisions at Key Moments*** (《峰值體驗》) · Wang Zhiqian, Zhu Haibei<br>
   Uncover the hidden needs customers can't articulate and influence their decisions at the moments that matter<br>
   [Vista Cheng・Review (2022)](https://www.vista.tw/en/blog/luoyang-zhigui)
 - ***The Money You Spend Comes Back to You: Starting the Money Spiral*** (《花掉的錢都會自己流回來》) · DaiGo<br>
@@ -76,7 +76,7 @@
 - ***Digital Transformation for Leaders*** (《領導者的數位轉型》) · Marco Iansiti, Karim R. Lakhani<br>
   After the pandemic, digital transformation is unavoidable and leaders must rebuild their business models<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/i-read-digital-transformation-for-leaders)
-- ***The Emotional Economy: Building Business Models Everyone Loves*** (《情緒經濟時代》)<br>
+- ***The Emotional Economy: Building Business Models Everyone Loves*** (《情緒經濟時代》) · Kyle MK<br>
   Design business models that move people by mastering five core emotions: joy, sorrow, anger, fear and disgust<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/i-read-the-emotional-economy-era)
 - ***Iron Rules for Selling on Your Own Website: 68 Techniques*** (《自家網站大賣的鐵則》) · Kenrei Takeuchi<br>
@@ -88,7 +88,7 @@
 - ***The Age of Participation Marketing: Fan Loyalty That Keeps a Brand Spinning*** (《參與感行銷時代》) · Li Wanqiang<br>
   A Xiaomi co-founder shares marketing that involves users and lets word of mouth spread naturally<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-the-era-of-participatory)
-- ***Apple vs. Google: The Fight of the Century*** (《Apple vs. Google 世紀大格鬥》)<br>
+- ***Apple vs. Google: The Fight of the Century*** (《Apple vs. Google 世紀大格鬥》) · Fred Vogelstein<br>
   How two tech giants compete and quietly reshape our daily lives and future<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/apple-vs-google-fight-of-the-century-recommended-preface)
 - ***How to Plan Design: Building the Execution Power Behind Design Innovation*** (《設計要怎麼企劃》) · Ken Nah<br>
@@ -127,7 +127,7 @@
 - ***The Membership Economy*** (《引爆會員經濟》) · Robbie Kellman Baxter<br>
   Seven keys from organization and funnels to member retention that explain the profit logic of memberships<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-watched-detonating-the-membership-economy)
-- ***Dami Economics*** (《達蜜經濟學》)<br>
+- ***Dami Economics*** (《達蜜經濟學》) · Tyler Cowen<br>
   Learn from people with autism how to resist information anxiety and stay objective<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-dami-economics-information)
 - ***Key Thinking on Big Data (Expanded Edition)*** (《大數據的關鍵思考》) · Che Pinjue<br>
@@ -139,7 +139,7 @@
 - ***The Shopping Revolution*** (《購物革命》) · Barbara Kahn<br>
   Show a product's unique value starting from the customer's pleasure, advantage and benefit<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-shopping-revolution-to)
-- ***WeChat Legend Zhang Xiaolong*** (《微信傳奇張小龍》)<br>
+- ***WeChat Legend Zhang Xiaolong*** (《微信傳奇張小龍》) · Liu Zhize<br>
   Lessons in minimalism and refining user experience from the journey of WeChat's creator<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-wechat-legend-zhang)
 - ***Cadence: A Tale of Fast Business Growth*** (《夢想可以當飯吃》) · Pete Williams<br>
@@ -151,7 +151,7 @@
 - ***Inspired*** (《矽谷最夯・產品專案管理全書》) · Marty Cagan<br>
   A practical process for building products from zero to one if you want to become a product manager<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/silicon-valleys-most-powerful-product-project)
-- ***Steve Jobs's Inbox*** (《賈伯斯的信件匣》)<br>
+- ***Steve Jobs's Inbox*** (《賈伯斯的信件匣》) · Mark Milian<br>
   Rediscover the thinking and style of this entrepreneur through Steve Jobs's emails<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-jobs-letter-box)
 - ***Igniting Trends*** (《引爆趨勢》) · Malcolm Gladwell<br>
@@ -160,7 +160,7 @@
 - ***How to Make Products That Sell Well and Keep Selling*** (《如何讓商品暢銷又長銷？》) · Masahiro Ota<br>
   A former Pocky brand manager shows how to build hit products starting from consumer benefits<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-read-how-to-make-products)
-- ***A Profit Model for One*** (《一個人的獲利模式》)<br>
+- ***A Profit Model for One*** (《一個人的獲利模式》) · Tim Clark<br>
   Use a single diagram to explore and design your personal profit model and unique value proposition<br>
   [Vista Cheng・Book club notes (2018)](https://www.vista.tw/en/blog/i-read-one-persons-profit-model)
 - ***Numeracy Is Earning Power*** (《數字力就是賺錢力》) · Satoshi Furuya<br>
@@ -175,7 +175,7 @@
 - ***Antifragile*** (《反脆弱》) · Nassim Nicholas Taleb<br>
   Marketing seen through antifragility, so companies and individuals grow stronger through change<br>
   [Vista Cheng・Review (2013)](https://www.vista.tw/en/blog/marketing-is-an-organic-creature-looking)
-- ***The Experience Economy Era*** (《體驗經濟時代》)<br>
+- ***The Experience Economy Era*** (《體驗經濟時代》) · B. Joseph Pine II, James H. Gilmore<br>
   Escape price competition by moving from goods toward the economic value of services and experiences<br>
   [Vista Cheng・Book club notes (2013)](https://www.vista.tw/en/blog/wenjies-introduction-to-the-era-of)
 

@@ -38,16 +38,16 @@
 - 《**每天写一张神可贴，九成愿望都能实现！**》｜坂下仁<br>
   每天一张便利贴，用写下、贴上与重新排列厘清自己想要什么<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-write-a-magical-note)
-- 《**西蒙学习法**》：如何在短时间内快速学会新知识<br>
+- 《**西蒙学习法**》：如何在短时间内快速学会新知识｜友荣方略<br>
   用组块拆解知识，在半年内掌握一门新学问<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-simon-learning-method)
-- 《**第二大脑**》：创建专属数据资料库，提升个人发展，传承数位遗产<br>
+- 《**第二大脑**》：创建专属数据资料库，提升个人发展，传承数位遗产｜涂子沛<br>
   建立知识管理体系，用第二大脑迎接 AI 时代的终身学习<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-second-brain)
-- 《**涂鸦吧！用视觉模板翻转人生**》：6种框架x4个步骤，学习、工作、时间管理全搞定<br>
+- 《**涂鸦吧！用视觉模板翻转人生**》：6种框架x4个步骤，学习、工作、时间管理全搞定｜邱奕霖<br>
   用视觉笔记与图文沟通，把学习和工作整理得更清楚<br>
   [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/doodle-recommended-preface-of-use-visual)
-- 《**思考整理学**》：最多东大生、京大生读过的一本书！<br>
+- 《**思考整理学**》：最多东大生、京大生读过的一本书！｜外山滋比古<br>
   从滑翔翼人与飞机人谈起，重新整理自己的思考方式<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing)
 - 《**跟着考霸记笔记**》：教你在考试中通关的笔记学习法｜碓井孝介<br>
@@ -65,10 +65,10 @@
 - 《**办到了日记**》：1天5分钟，列「办到了清单」，聚焦累积「小成就」为成功扎根｜永谷研一<br>
   每天五分钟记录办到的小事，用小成就累积成长与自信<br>
   [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-diary-of-making-it)
-- 《**拆解问题的技术**》：让工作、学习、人生难事变简单的30张思考图表<br>
+- 《**拆解问题的技术**》：让工作、学习、人生难事变简单的30张思考图表｜赵胤丞<br>
   用30张思考图表拆解问题，提升职场的分析与解题力<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems)
-- 《**一流商业人士都在用的行事历．备忘录．笔记活用术**》<br>
+- 《**一流商业人士都在用的行事历．备忘录．笔记活用术**》｜铃木真理子<br>
   整理六十六项行事历与笔记技巧，让记录成为职场的第二大脑<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/a-calendar-used-by-top-business)
 - 《**电脑玩物站长的笔记思考术**》｜Esor<br>

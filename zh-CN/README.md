@@ -86,6 +86,9 @@
 ## 全部清单
 
 - [书名索引](BOOKS.md)：依书名笔画排列的全部书目
+- [作者索引](AUTHORS.md)：依作者找书，看同一位作者还写过哪些书
+- [出版社索引](PUBLISHERS.md)：依出版社找书，看同一家出版社出过哪些好书
+- [新书书讯](NEW-BOOKS.md)：出版社提供的新书与活动讯息，和读者推荐分开
 - [谈阅读的文章](ON-READING.md)：怎么读、怎么做笔记、怎么带读书会
 - [分享者](CONTRIBUTORS.md)：每位分享者的心得列表
 
@@ -96,6 +99,7 @@
 - **推荐一本好书**：不必写长篇心得，说出书名和一两句推荐理由就好，[用表单推荐](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)。
 - **分享你的读书心得**：已经发表在部落格、方格子、Medium 或电子报的心得，[用表单提交网址](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)。
 - **作者介绍自己的书**：欢迎作者分享读其他好书的心得；自己的著作会列在你的分享者页面并注明是个人著作。
+- **出版社分享书讯**：新书与作者活动，欢迎刊在[新书书讯](NEW-BOOKS.md)看板，规则见[给出版社](FOR-PUBLISHERS.md)。
 
 不会用 GitHub 也没关系，可以透过 [vista.tw 联络表单](https://www.vista.tw/contact) 寄来。收录标准与格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 

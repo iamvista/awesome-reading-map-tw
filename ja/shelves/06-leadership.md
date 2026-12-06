@@ -10,7 +10,7 @@
 - 『**OGSM 2.0で協働に強いチームをつくる**』（繁体字版：《OGSM 2.0 帶出高協作團隊》）｜張敏敏　⭐<br>
   一枚の表で会社の戦略を一人ひとりの仕事につなぎ、チームの目標をそろえる<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/ogsm-2-book-review)
-- 『**SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）**』（繁体字版：《SCRUM》）　⭐<br>
+- 『**SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）**』（繁体字版：《SCRUM》）｜ジェフ・サザーランド、J・J・サザーランド　⭐<br>
   アジャイル管理とAIとの協働を組み合わせ、一人会社でもSCRUMで成果を高める<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/scrum-ai-multiplier-book-review)
 - 『**システム・リーダーシップ**』（繁体字版：《系統領導》）｜ロバート・シーゲル　⭐<br>

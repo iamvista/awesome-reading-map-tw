@@ -79,7 +79,7 @@
 - 『**職場の氷山を見通す**』（繁体字版：《透視職場冰山》）｜李崇義<br>
   職場の消耗を生む四つの生存姿勢を知り、頭の中で繰り返す未完了の事柄を手放す<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/workplace-iceberg-stop-inner-drain)
-- 『**これからの1000日**』（繁体字版：《未來 1000天》）<br>
+- 『**これからの1000日**』（繁体字版：《未來 1000天》）｜羅振宇<br>
   AIが変えるのは仕事だけではない。私たちの忍耐力と判断力も変えつつある<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/future-1000-days-who-we-become)
 - 『**イーロン・マスクの書**』（繁体字版：《馬斯克寶典》）｜エリック・ジョーゲンソン<br>
@@ -91,22 +91,22 @@
 - 『**自律から自由へ**』（繁体字版：《自律到自由的本事》）｜劉奕酉<br>
   自律は苦行ではなく、自己管理と価値創造を掛け合わせて自由を手に入れる方法<br>
   [Vista Cheng・講演・インタビュー（2026）](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou)
-- 『**図解でお金持ちになる**』（繁体字版：《圖解致富》）<br>
+- 『**図解でお金持ちになる**』（繁体字版：《圖解致富》）｜邱奕霖<br>
   一枚の図で自動的に稼ぐ仕組みを設計し、もう一度生き直したいと思える人生を描く<br>
   [Vista Cheng・推薦文（2026）](https://www.vista.tw/ja/blog/illustrated-wealth-draw-your-first-map)
 - 『**お金の使い方には道がある**』（繁体字版：《花錢有道》）｜郝旭烈<br>
   お金の使い方を価値の選択問題と捉え、納得して価値あるものに使えるようになる<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/money-is-a-choice-not-a-math-problem)
-- 『**預言者：完全解読版**』（繁体字版：《先知》）｜咖啡因<br>
+- 『**預言者：完全解読版**』（繁体字版：《先知》）｜カリール・ジブラン<br>
   百年前の詩的な知恵が今の暮らしをどう照らすか、そしてこの本をどう読むか<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/the-prophet-gibran-reading-guide)
-- 『**局面を打ち破る思考**』（繁体字版：《破局思維》）<br>
+- 『**局面を打ち破る思考**』（繁体字版：《破局思維》）｜賴聲焜<br>
   局面を見る、整える、破るの三段階で、自分の置かれた状況を見極めて突破する<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/breaking-through-mindset-review)
 - 『**意図的な直感**』（繁体字版：《刻意直覺》）｜黃樂仁<br>
   直感は神秘ではなく、意識して鍛え、意思決定に役立てることのできる能力<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/deliberate-intuition-review)
-- 『**誰にも集中力は奪えない**』（繁体字版：《誰也偷不走你的專注力》）<br>
+- 『**誰にも集中力は奪えない**』（繁体字版：《誰也偷不走你的專注力》）｜マーク・ティヘラール、オスカー・デ・ボス<br>
   集中力は盗まれるのではなく自分から差し出している。それを守る方法を学ぶ<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/focus-book-review)
 - 『**がんばっているように見えるだけ**』（繁体字版：《你只是看起來很努力》）｜李尚龍<br>
@@ -121,16 +121,16 @@
 - 『**自分のスイートスポットを見つける**』（繁体字版：《找到你的甜蜜點》）｜サム・リチャーズ<br>
   人生のバッティングゾーンで自分のリズムを見つけ、他人の速さで成長を測らない<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/find-your-sweet-spot)
-- 『**考具：企画と発想のための21の思考ツール**』（繁体字版：《考具》）<br>
+- 『**考具：企画と発想のための21の思考ツール**』（繁体字版：《考具》）｜加藤昌治<br>
   メモ、九マス、マインドマップなどの思考道具で、企画とアイデアを生み続ける<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/test-tools-21-thinking-tools-to-effectively)
-- 『**20%に集中する高密度仕事術**』（繁体字版：《聚焦20%高密度工作力》）<br>
+- 『**20%に集中する高密度仕事術**』（繁体字版：《聚焦20%高密度工作力》）｜古川武士<br>
   完璧主義を手放し、仕事を選んで時間を区切り、高密度で働く人になる<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/focus-20-high-density-work)
 - 『**働く母が学んだこと**』（繁体字版：《工作媽媽學會的事》）｜丘美珍<br>
   母親業、子育て、自己実現が交差する、働く母が自分に宛てた人生の手記<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/not-sacrifice-but-fulfillment-to-every)
-- 『**最後の出会いで、私たちは喜びだけを語った**』（繁体字版：《最後一次相遇，我們只談喜悅》）<br>
+- 『**最後の出会いで、私たちは喜びだけを語った**』（繁体字版：《最後一次相遇，我們只談喜悅》）｜ダライ・ラマ、デズモンド・ツツ<br>
   二人の長老の穏やかな対話。苦しみや信仰、死を語り、最後に喜びが残る<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-the-last-time-we)
 - 『**毎日1枚の付箋で願いの9割がかなう**』（繁体字版：《每天寫一張神可貼，九成願望都能實現！》）｜坂下仁<br>
@@ -145,16 +145,16 @@
 - 『**アイデアを生む20の引き出し**』（繁体字版：《創意的20個抽屜》）｜内田和成<br>
   20の引き出しでアイデアの源を整理し、情報をイノベーションの発想に変える<br>
   [Vista Cheng・読書会レポート（2024）](https://www.vista.tw/ja/blog/inspiration-unlocked-use-20-drawers-of)
-- 『**複利思考**』（繁体字版：《複利思維》）<br>
+- 『**複利思考**』（繁体字版：《複利思維》）｜王智遠<br>
   六つの複利思考で小さな変化を積み重ね、毎日昨日より少し賢くなる<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/compound-interest-thinking-make-small-changes)
-- 『**サイモン学習法**』（繁体字版：《西蒙學習法》）<br>
+- 『**サイモン学習法**』（繁体字版：《西蒙學習法》）｜友榮方略<br>
   知識をかたまりに分解し、半年で新しい分野をひととおり身につける<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/recommended-preface-to-simon-learning-method)
 - 『**ハエ効果**』（繁体字版：《蒼蠅效應》）｜エヴァ・ファン・デン・ブルック、ティム・デン・ハイヤー<br>
   行動科学のめがねをかけて、日々の意思決定を左右する小さなことを見抜く<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/recommended-preface-to-the-fly-effect)
-- 『**落書きしよう！ビジュアルテンプレートで人生を変える**』（繁体字版：《塗鴉吧！用視覺模板翻轉人生》）<br>
+- 『**落書きしよう！ビジュアルテンプレートで人生を変える**』（繁体字版：《塗鴉吧！用視覺模板翻轉人生》）｜邱奕霖<br>
   ビジュアルノートと図解のコミュニケーションで、学びと仕事をすっきり整理する<br>
   [Vista Cheng・推薦文（2022）](https://www.vista.tw/ja/blog/doodle-recommended-preface-of-use-visual)
 - 『**使ったお金はひとりでに戻ってくる**』（繁体字版：《花掉的錢都會自己流回來》）｜DaiGo<br>
@@ -175,7 +175,7 @@
 - 『**ヴィスタの巣ごもり日記**』（繁体字版：《維斯塔繭居日記》）<br>
   時間を五つの種類に分け、選ぶときに物事の優先順位をはっきりさせる<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)
-- 『**思考の整理学**』（繁体字版：《思考整理學》）<br>
+- 『**思考の整理学**』（繁体字版：《思考整理學》）｜外山滋比古<br>
   グライダー人間と飛行機人間の話から、自分の考え方を整理し直す<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-thinking-and-organizing)
 - 『**ハッカー思考**』（繁体字版：《駭客思維》）｜ジョセフ・リーグル・ジュニア<br>
@@ -217,7 +217,7 @@
 - 『**勝負は心から始まる**』（繁体字版：《比賽，從心開始》）｜ティモシー・ガルウェイ<br>
   テニスのインナーゲームの視点から、実戦練習でこそ本当に身につくことを学ぶ<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-competition-starts-from-1)
-- 『**理想の人生をつくる習慣大全**』（繁体字版：《打造理想人生的習慣大全》）<br>
+- 『**理想の人生をつくる習慣大全**』（繁体字版：《打造理想人生的習慣大全》）｜古川武士<br>
   よい習慣づくりから始めて、幸せの公式で理想の人生をつくる<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-a-complete-collection)
 - 『**成功にいちばん大切なこと：「想定外」をコントロールする**』（繁体字版：《成功最關鍵的事》）｜DaiGo<br>
@@ -241,7 +241,7 @@
 - 『**いつがよいタイミングか**』（繁体字版：《什麼時候是好時候》）｜ダニエル・ピンク<br>
   緩急のある生活リズムをつくり、物事に取り組むよいタイミングをつかむ<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-when-is-a)
-- 『**お金の魂**』（繁体字版：《金錢的靈魂》）<br>
+- 『**お金の魂**』（繁体字版：《金錢的靈魂》）｜リン・トゥイスト<br>
   3000元で読後の実験を行い、お金の流れが生むつながりと影響を体感する<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/the-soul-of-money-post-reading-experiment)
 - 『**あなたの人生をどう測るか**』（繁体字版：《你要如何衡量你的人生？》）｜クレイトン・クリステンセン、ジェームズ・アルワース、カレン・ディロン<br>

@@ -40,16 +40,16 @@
 - ***Write One Magic Sticky Note a Day and Most of Your Wishes Will Come True*** (《每天寫一張神可貼，九成願望都能實現！》) · Jin Sakashita<br>
   One sticky note a day: write, post and rearrange to figure out what you really want<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-write-a-magical-note)
-- ***The Simon Learning Method: How to Learn New Knowledge Fast*** (《西蒙學習法》)<br>
+- ***The Simon Learning Method: How to Learn New Knowledge Fast*** (《西蒙學習法》) · Yourong Fanglue<br>
   Break knowledge into chunks and master a new subject within six months<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/recommended-preface-to-simon-learning-method)
-- ***The Second Brain: Building a Personal Database for Growth and a Digital Legacy*** (《第二大腦》)<br>
+- ***The Second Brain: Building a Personal Database for Growth and a Digital Legacy*** (《第二大腦》) · Tu Zipei<br>
   Build a knowledge management system and use a second brain for lifelong learning in the AI era<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/recommended-preface-to-the-second-brain)
-- ***Doodle! Change Your Life with Visual Templates*** (《塗鴉吧！用視覺模板翻轉人生》)<br>
+- ***Doodle! Change Your Life with Visual Templates*** (《塗鴉吧！用視覺模板翻轉人生》) · Chiu Yi-lin<br>
   Visual notes and image-plus-text communication that bring clarity to learning and work<br>
   [Vista Cheng・Foreword (2022)](https://www.vista.tw/en/blog/doodle-recommended-preface-of-use-visual)
-- ***The Art of Organizing Your Thinking*** (《思考整理學》)<br>
+- ***The Art of Organizing Your Thinking*** (《思考整理學》) · Shigehiko Toyama<br>
   Rethink how you think, starting from the contrast between glider people and airplane people<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vista-cocoon-diary-thinking-and-organizing)
 - ***Take Notes Like a Top Exam-Taker*** (《跟著考霸記筆記》) · Kosuke Usui<br>
@@ -67,10 +67,10 @@
 - ***The I-Did-It Diary: Five Minutes a Day to Build on Small Wins*** (《辦到了日記》) · Kenichi Nagatani<br>
   Spend five minutes a day logging small wins to build growth and confidence<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-watched-diary-of-making-it)
-- ***Breaking Down Problems: 30 Thinking Charts for Work, Study and Life*** (《拆解問題的技術》)<br>
+- ***Breaking Down Problems: 30 Thinking Charts for Work, Study and Life*** (《拆解問題的技術》) · Chao Yin-cheng<br>
   Thirty thinking charts for breaking down problems and sharpening analysis and problem-solving at work<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-read-techniques-for-dismantling-problems)
-- ***How Top Business People Use Calendars, Memos and Notes*** (《一流商業人士都在用的行事曆．備忘錄．筆記活用術》)<br>
+- ***How Top Business People Use Calendars, Memos and Notes*** (《一流商業人士都在用的行事曆．備忘錄．筆記活用術》) · Mariko Suzuki<br>
   Sixty-six calendar and note-taking techniques that turn your records into a second brain at work<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/a-calendar-used-by-top-business)
 - ***Note-Taking and Thinking Techniques from the Computer Toys Blogger*** (《電腦玩物站長的筆記思考術》) · Esor<br>

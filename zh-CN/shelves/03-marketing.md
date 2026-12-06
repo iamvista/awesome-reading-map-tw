@@ -11,7 +11,7 @@
 - 《**点击成长**》｜亚历克斯・舒兹　⭐<br>
   工具会变，原则不变，学会用判断力看待数位行销的各种新招<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/click-here-meta-marketing-principles)
-- 《**畅玩一人公司**》：用个人品牌创造理想的工作方式及事业地图｜保罗．贾维斯　⭐<br>
+- 《**畅玩一人公司**》：用个人品牌创造理想的工作方式及事业地图｜于为畅　⭐<br>
   用兴趣驱动，经营不追求扩张的一人公司与理想的工作方式<br>
   [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-playing-one-man-company-use)
 - 《**被操控的美味密码**》：味觉、感官、情绪与消费心理，揭开食物让人着迷的秘密｜克里斯．卢克赫斯特<br>
@@ -26,7 +26,7 @@
 - 《**顶尖销售的底层思维**》｜范永银<br>
   AI 时代客户为何跟你买，靠的是让人觉得非你不可的信任<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/selling-trust-not-products)
-- 《**行销人不可不懂的网红行销实战学**》<br>
+- 《**行销人不可不懂的网红行销实战学**》｜戈登．格莱尼斯特<br>
   找对的人比找红的人重要，行销人必懂的网红行销实战指南<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/influencer-marketing-practical-guide-review)
 - 《**小电商赚大钱**》｜李子建<br>
@@ -35,10 +35,10 @@
 - 《**逼人买到剁手指的77个文案促购技巧**》｜川上彻也<br>
   文案写作是一段精神旅程，用实用技巧写出让人想买的文字<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips)
-- 《**知识复利**》：将内容变现，打造专家型个人品牌的策略<br>
+- 《**知识复利**》：将内容变现，打造专家型个人品牌的策略｜何则文、高永祺<br>
   从有效输出出发，系统化累积内容与知识打造专家型个人品牌<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies)
-- 《**The Model**》<br>
+- 《**The Model**》｜福田康隆<br>
   拆解日本 B2B 销售分工与成长流程，让业绩不再靠运气<br>
   [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck)
 - 《**流量池**》｜杨飞<br>
@@ -59,13 +59,13 @@
 - 《**新媒体行业写作与推广108招**》：打造专业内容，成就企业品牌｜陈志红<br>
   用写作经营新媒体与个人品牌，从理解产业开始累积专业<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-108-tips-for-writing)
-- 《**流量变现笔记**》：超级个人IP时代 IG 抖音 增粉的52个练习<br>
+- 《**流量变现笔记**》：超级个人IP时代 IG 抖音 增粉的52个练习｜冒牌生<br>
   透过五十二个练习定位品牌、创作内容并与粉丝互动<br>
   [Vista Cheng・读书会纪录（2024）](https://www.vista.tw/blog/vista-reading-club-introduction-to-traffic)
 - 《**广告变现**》｜惠特曼<br>
   数位行销人案头必备，从心理学角度理解广告为何有效<br>
   [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/advertising-monetization-recommended-preface-an-engaging)
-- 《**平均数的误解**》：正确的计算，却带来错误决策！商业人士如何解读数据<br>
+- 《**平均数的误解**》：正确的计算，却带来错误决策！商业人士如何解读数据｜伊恩．雪帕德<br>
   懂得洞察数据，做行销才能避开平均数的陷阱<br>
   [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of)
 - 《**钞级文字**》：文字力教练Elton教你的关键20堂热销文案课｜林郁棠<br>
@@ -74,7 +74,7 @@
 - 《**钞级文字力**》｜林郁棠<br>
   打造文字力，把眼球与流量转换为实际订单<br>
   [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/recommended-preface-to-cash-level-literary-power)
-- 《**峰值体验**》：洞察隐而未知的需求，掌握关键时刻影响顾客决策<br>
+- 《**峰值体验**》：洞察隐而未知的需求，掌握关键时刻影响顾客决策｜汪志谦、朱海蓓<br>
   洞察顾客隐而未知的需求，掌握关键时刻影响顾客决策<br>
   [Vista Cheng・读书心得（2022）](https://www.vista.tw/blog/luoyang-zhigui)
 - 《**小群效应**》：席卷海量用户的隐形力量｜徐志斌<br>
@@ -101,7 +101,7 @@
 - 《**场景行销模式**》：在无限媒体时代，突破杂讯，超越演算法，打造自动获利的顾客旅程｜马修．史威兹<br>
   用场景打造完美顾客体验，在媒体杂讯中说服消费者<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-scenario-marketing-model)
-- 《**情绪经济时代**》：如何打造人见人爱的商业模式<br>
+- 《**情绪经济时代**》：如何打造人见人爱的商业模式｜凯尔．MK<br>
   掌握乐、悲、怒、惧、厌五大情绪，设计打动人心的商业模式<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-the-emotional-economy-era)
 - 《**Super Output！黄金输出术**》：将输入的资讯转为「金钱」的输出术！｜成毛真<br>
@@ -116,7 +116,7 @@
 - 《**IG玩家成功术**》｜亨利．凯洛<br>
   用摄影技巧与经营理念，把 Instagram 帐号经营得有品味又有人追踪<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-sequence-of-ig-player-success-1)
-- 《**直播行销革命**》<br>
+- 《**直播行销革命**》｜李科成<br>
   从媒体到电商，系统整理直播的发展脉络与七大法则<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-live-broadcast-marketing)
 - 《**不改变就无法生存**》｜西野亮广<br>
@@ -149,7 +149,7 @@
 - 《**找出理想客户**》：行销自己来、案子接不完的16个稳赢秘诀<br>
   独立工作者用16个秘诀勾勒事业蓝图，找到理想客户<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal)
-- 《**为什么客户会买单**》：好的专业不用卖！让顾客自己捧钱上门的7个秘密<br>
+- 《**为什么客户会买单**》：好的专业不用卖！让顾客自己捧钱上门的7个秘密｜汤姆．麦玛钦、道格．弗莱彻<br>
   专业人士从顾客体验旅程切入，促进订单转化<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/why-customers-will-pay-good-professionalism)
 - 《**引诱科学**》：在分心时代，如何抓住众人注意力，让世界听你的、看你的，甚至愿意掏钱买单？｜班・帕尔<br>
@@ -194,7 +194,7 @@
 - 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开<br>
   善用内容的力量，系统学习内容产制的观念与流程<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
-- 《**内容的力量**》<br>
+- 《**内容的力量**》｜宗像淳<br>
   从目标受众到人物志，整理内容产制前必做的消费者洞察<br>
   [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights)
 - 《**跟华尔街之狼学销售**》｜乔登．贝尔福<br>
@@ -215,7 +215,7 @@
 - 《**反脆弱**》｜纳西姆．尼可拉斯．塔雷伯<br>
   从反脆弱的角度看行销，让企业与个人在变动中愈挫愈强<br>
   [Vista Cheng・读书心得（2013）](https://www.vista.tw/blog/marketing-is-an-organic-creature-looking)
-- 《**体验经济时代**》<br>
+- 《**体验经济时代**》｜约瑟夫．派恩、詹姆斯．吉尔摩<br>
   跳离价格竞争，从商品走向服务与体验的经济价值<br>
   [Vista Cheng・读书会纪录（2013）](https://www.vista.tw/blog/wenjies-introduction-to-the-era-of)
 - 《**谁在操纵你的选择**》｜希娜．爱恩嘉<br>

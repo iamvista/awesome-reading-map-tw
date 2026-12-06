@@ -1,0 +1,73 @@
+name: 分享新書書訊（For publishers: share a new book）
+description: 出版社分享已上市或三個月內上市的繁體中文新書與活動
+title: "[新書書訊] 《》"
+labels: ["book-news"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝分享！送出前請先看過[給出版社](https://github.com/iamvista/awesome-reading-map-tw/blob/main/FOR-PUBLISHERS.md)的收錄規則。
+        書訊會刊在新書書訊看板並標示「出版社提供」，不會直接放上主題書架；不刊折扣碼、團購與抽獎。
+  - type: input
+    id: title
+    attributes:
+      label: 書名
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者
+      description: 譯本請寫原作者中文譯名
+    validations:
+      required: true
+  - type: input
+    id: publisher
+    attributes:
+      label: 出版社
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 上市日期
+      placeholder: 2027-01-15
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 一句話介紹（60 字內）
+      description: 這本書能幫讀者解決什麼問題，或適合什麼樣的讀者。請避免「必讀」「神作」這類用語
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 書訊網址
+      description: 書籍介紹頁或出版社官網，完整網址
+    validations:
+      required: true
+  - type: input
+    id: preview
+    attributes:
+      label: 試讀網址（選填）
+  - type: input
+    id: event
+    attributes:
+      label: 活動網址（選填）
+      description: 新書分享會、講座等公開活動
+  - type: input
+    id: contact
+    attributes:
+      label: 聯絡人與職稱（選填）
+      description: 會公開在這個 issue 裡，請不要填電話或個人信箱
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 確認事項
+      options:
+        - label: 我代表出版社分享，或經出版社授權
+          required: true
+        - label: 我同意以上書訊以 CC BY 4.0 公開在這份地圖中，日後可隨時要求修改或撤下
+          required: true

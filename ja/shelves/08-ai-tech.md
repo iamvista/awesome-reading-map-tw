@@ -13,7 +13,7 @@
 - 『**仕事の大再編**』（繁体字版：《工作大重組》）｜ライアン・ロスランスキー、アニーシュ・ラマン　⭐<br>
   AIが仕事を引き受けたあと、自分にどんな代わりのきかない価値が残るかを見極める<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/work-reorganized-book-review)
-- 『**SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）**』（繁体字版：《SCRUM》）　⭐<br>
+- 『**SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）**』（繁体字版：《SCRUM》）｜ジェフ・サザーランド、J・J・サザーランド　⭐<br>
   アジャイル管理とAIとの協働を組み合わせ、一人会社でもSCRUMで成果を高める<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/scrum-ai-multiplier-book-review)
 - 『**AIが顧客を変える**』（繁体字版：《AI 改變了你的客戶》）｜マーク・シェーファー　⭐<br>
@@ -49,7 +49,7 @@
 - 『**知能インフレ時代の新たなビジネスチャンス**』（繁体字版：《智慧通膨下的新商機》）｜程世嘉<br>
   AIで知能が安くなったとき、個人と産業の新しい堀はどこにあるのかを考える<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/intelligence-inflation-book-review)
-- 『**これからの1000日**』（繁体字版：《未來 1000天》）<br>
+- 『**これからの1000日**』（繁体字版：《未來 1000天》）｜羅振宇<br>
   AIが変えるのは仕事だけではない。私たちの忍耐力と判断力も変えつつある<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/future-1000-days-who-we-become)
 - 『**AI全域検索実践：SEO・AEO・GEO**』（繁体字版：《AI 全域搜尋實戰》）｜Harris<br>
@@ -79,16 +79,16 @@
 - 『**専門性を稼ぐ力に変える修練**』（繁体字版：《專業變現的修練》）｜国分峰樹<br>
   AI時代に専門的な洞察を深め、技術と結びついた代わりのきかない競争力を見つける<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-the-practice-of-professional)
-- 『**セカンドブレイン**』（繁体字版：《第二大腦》）<br>
+- 『**セカンドブレイン**』（繁体字版：《第二大腦》）｜涂子沛<br>
   知識管理の仕組みをつくり、セカンドブレインでAI時代の生涯学習に備える<br>
   [Vista Cheng・推薦文（2023）](https://www.vista.tw/ja/blog/recommended-preface-to-the-second-brain)
 - 『**マシン、プラットフォーム、クラウド**』（繁体字版：《機器、平台、群眾》）｜アンドリュー・マカフィー、エリック・ブリニョルフソン<br>
   マシン、プラットフォーム、クラウドの三つのキーワードで、デジタル革命の方向を読む<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-machines-platforms-crowds-how)
-- 『**Apple vs. Google 世紀の大決戦**』（繁体字版：《Apple vs. Google 世紀大格鬥》）<br>
+- 『**Apple vs. Google 世紀の大決戦**』（繁体字版：《Apple vs. Google 世紀大格鬥》）｜フレッド・ヴォーゲルスタイン<br>
   二大テック企業がどう競い合い、私たちの生活と未来を静かに変えてきたかを見る<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/apple-vs-google-fight-of-the-century-recommended-preface)
-- 『**デジタル合併症：Googleは私たちを愚かにしたのか**』（繁体字版：《數位併發症》）<br>
+- 『**デジタル合併症：Googleは私たちを愚かにしたのか**』（繁体字版：《數位併發症》）｜マーク・バウアーライン<br>
   スマホばかり見る現象からデジタル生活を省み、テクノロジーが習慣に与える影響を考える<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/digital-complications-is-google-making-us)
 - 『**アマゾン2022：ベゾスの世界戦略の青写真**』（繁体字版：《亞馬遜2022》）｜田中道昭<br>
@@ -97,7 +97,7 @@
 - 『**ビッグデータの本質思考（増補版）**』（繁体字版：《大數據的關鍵思考》）｜車品覺<br>
   人を中心にビッグデータを捉え、データで仕事と生活の実際の問題を解く<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-key-thoughts-on)、[Vista Cheng・読書感想（2015）](https://www.vista.tw/ja/blog/key-thoughts-on-big-data-action)
-- 『**WeChatの伝説 張小龍**』（繁体字版：《微信傳奇張小龍》）<br>
+- 『**WeChatの伝説 張小龍**』（繁体字版：《微信傳奇張小龍》）｜劉志則<br>
   WeChat創業者の歩みから、ミニマリズムとユーザー体験の磨き方を学ぶ<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-wechat-legend-zhang)
 - 『**IT知識こそ競争力**』（繁体字版：《IT知識，就是你的競爭力》）｜グロービス経営大学院<br>

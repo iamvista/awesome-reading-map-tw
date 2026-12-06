@@ -31,7 +31,7 @@
 - 『**このオムライスに付加価値をつけてください**』（繁体字版：《請為這道蛋包飯創造附加價值》）｜柿内尚文<br>
   AIが作業の差をならしたあと、商品と自分自身に付加価値をつくる方法を学ぶ<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/omurice-added-value)
-- 『**図解でお金持ちになる**』（繁体字版：《圖解致富》）<br>
+- 『**図解でお金持ちになる**』（繁体字版：《圖解致富》）｜邱奕霖<br>
   一枚の図で自動的に稼ぐ仕組みを設計し、もう一度生き直したいと思える人生を描く<br>
   [Vista Cheng・推薦文（2026）](https://www.vista.tw/ja/blog/illustrated-wealth-draw-your-first-map)
 - 『**お金の使い方には道がある**』（繁体字版：《花錢有道》）｜郝旭烈<br>
@@ -49,7 +49,7 @@
 - 『**アマゾンのデジタル成長思考**』（繁体字版：《亞馬遜數位成長思維》）｜ジョン・ロスマン<br>
   大きくなることではなく、アマゾンのDay 1の心構えとデジタル成長の手法を学ぶ<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/think-like-amazon-digital-growth)
-- 『**The Model**』（繁体字版：《The Model》）<br>
+- 『**The Model**』（繁体字版：《The Model》）｜福田康隆<br>
   日本のB2B営業の分業と成長プロセスを分解し、業績を運任せにしない<br>
   [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck)
 - 『**蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ**』（繁体字版：《解謎蔦屋》）<br>
@@ -58,13 +58,13 @@
 - 『**DEALS 取引の力**』（繁体字版：《DEALS 交易力》）｜マイケル・クラウスナー、グハン・スブラマニアン<br>
   経済学の考え方で取引の構造を読み解き、価値を生む契約と交渉を設計する<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-watched-deals-trading-power-understand-the)
-- 『**平均値の誤解**』（繁体字版：《平均數的誤解》）<br>
+- 『**平均値の誤解**』（繁体字版：《平均數的誤解》）｜イアン・シェパード<br>
   データを読み解く力があってこそ、マーケティングで平均値の落とし穴を避けられる<br>
   [Vista Cheng・推薦文（2024）](https://www.vista.tw/ja/blog/recommended-sequence-for-the-misunderstanding-of)
 - 『**賢いETF投資法**』（繁体字版：《聰明的ETF投資法》）｜雨果<br>
   決算書を読めなくても、シンプルなETF投資で老後資金づくりの落とし穴を避けられる<br>
   [Vista Cheng・推薦文（2022）](https://www.vista.tw/ja/blog/smart-etf-investment-method-it-doesnt)
-- 『**ピーク体験**』（繁体字版：《峰值體驗》）<br>
+- 『**ピーク体験**』（繁体字版：《峰值體驗》）｜汪志謙、朱海蓓<br>
   顧客自身も気づいていないニーズを見抜き、決定的な瞬間に購買判断へ影響を与える<br>
   [Vista Cheng・読書感想（2022）](https://www.vista.tw/ja/blog/luoyang-zhigui)
 - 『**使ったお金はひとりでに戻ってくる**』（繁体字版：《花掉的錢都會自己流回來》）｜DaiGo<br>
@@ -76,7 +76,7 @@
 - 『**リーダーのためのデジタルトランスフォーメーション**』（繁体字版：《領導者的數位轉型》）｜マルコ・イアンシティ、カリム・ラカーニ<br>
   コロナ後にデジタル変革は避けられず、リーダーはビジネスモデルをつくり直す必要がある<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/i-read-digital-transformation-for-leaders)
-- 『**感情経済の時代**』（繁体字版：《情緒經濟時代》）<br>
+- 『**感情経済の時代**』（繁体字版：《情緒經濟時代》）｜カイル・MK<br>
   喜び、悲しみ、怒り、恐れ、嫌悪の五つの感情から、人の心を動かすビジネスモデルを設計する<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/i-read-the-emotional-economy-era)
 - 『**自社サイトで売れる鉄則**』（繁体字版：《自家網站大賣的鐵則》）｜竹内謙礼<br>
@@ -88,7 +88,7 @@
 - 『**参加感マーケティングの時代**』（繁体字版：《參與感行銷時代》）｜黎萬強<br>
   シャオミの共同創業者が語る、ユーザーを巻き込み口コミを自然に広げるマーケティング<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-the-era-of-participatory)
-- 『**Apple vs. Google 世紀の大決戦**』（繁体字版：《Apple vs. Google 世紀大格鬥》）<br>
+- 『**Apple vs. Google 世紀の大決戦**』（繁体字版：《Apple vs. Google 世紀大格鬥》）｜フレッド・ヴォーゲルスタイン<br>
   二大テック企業がどう競い合い、私たちの生活と未来を静かに変えてきたかを見る<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/apple-vs-google-fight-of-the-century-recommended-preface)
 - 『**デザインをどう企画するか**』（繁体字版：《設計要怎麼企劃》）｜ケン・ナー<br>
@@ -127,7 +127,7 @@
 - 『**メンバーシップ経済を起爆する**』（繁体字版：《引爆會員經濟》）｜ロビー・ケルマン・バクスター<br>
   組織、ファネル、会員維持の七つの鍵から、メンバーシップ経済の収益の論理を読む<br>
   [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-watched-detonating-the-membership-economy)
-- 『**達蜜経済学**』（繁体字版：《達蜜經濟學》）<br>
+- 『**達蜜経済学**』（繁体字版：《達蜜經濟學》）｜タイラー・コーエン<br>
   自閉症の人に学び、情報への不安に振り回されず客観性を保つ方法を知る<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-dami-economics-information)
 - 『**ビッグデータの本質思考（増補版）**』（繁体字版：《大數據的關鍵思考》）｜車品覺<br>
@@ -139,7 +139,7 @@
 - 『**ショッピング革命**』（繁体字版：《購物革命》）｜バーバラ・カーン<br>
   顧客の楽しさ、優位性、利益から出発し、商品の独自の価値を示す<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-shopping-revolution-to)
-- 『**WeChatの伝説 張小龍**』（繁体字版：《微信傳奇張小龍》）<br>
+- 『**WeChatの伝説 張小龍**』（繁体字版：《微信傳奇張小龍》）｜劉志則<br>
   WeChat創業者の歩みから、ミニマリズムとユーザー体験の磨き方を学ぶ<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-wechat-legend-zhang)
 - 『**夢で食べていく**』（繁体字版：《夢想可以當飯吃》）｜ピート・ウィリアムズ<br>
@@ -151,7 +151,7 @@
 - 『**シリコンバレー流プロダクトマネジメント大全**』（繁体字版：《矽谷最夯・產品專案管理全書》）｜マーティ・ケーガン<br>
   プロダクトマネージャーを目指す人へ、ゼロからイチの製品づくりの実践プロセス<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/silicon-valleys-most-powerful-product-project)
-- 『**ジョブズのメールボックス**』（繁体字版：《賈伯斯的信件匣》）<br>
+- 『**ジョブズのメールボックス**』（繁体字版：《賈伯斯的信件匣》）｜マーク・ミリアン<br>
   ジョブズの手紙から、この起業家の考え方とスタイルをあらためて知る<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-jobs-letter-box)
 - 『**トレンドに火をつける**』（繁体字版：《引爆趨勢》）｜マルコム・グラッドウェル<br>
@@ -160,7 +160,7 @@
 - 『**売れ続ける商品のつくり方**』（繁体字版：《如何讓商品暢銷又長銷？》）｜太田昌宏<br>
   元ポッキーのブランドマネージャーが、消費者の利益から考えるヒット商品づくりを語る<br>
   [Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-read-how-to-make-products)
-- 『**ひとりの収益モデル**』（繁体字版：《一個人的獲利模式》）<br>
+- 『**ひとりの収益モデル**』（繁体字版：《一個人的獲利模式》）｜ティム・クラーク<br>
   一枚の図で、自分だけの収益モデルと独自の価値提案を探り、設計する<br>
   [Vista Cheng・読書会レポート（2018）](https://www.vista.tw/ja/blog/i-read-one-persons-profit-model)
 - 『**数字力こそ稼ぐ力**』（繁体字版：《數字力就是賺錢力》）｜古屋悟司<br>
@@ -175,7 +175,7 @@
 - 『**反脆弱性**』（繁体字版：《反脆弱》）｜ナシーム・ニコラス・タレブ<br>
   反脆弱の視点でマーケティングを見つめ、変化の中で企業も個人も打たれ強くなる<br>
   [Vista Cheng・読書感想（2013）](https://www.vista.tw/ja/blog/marketing-is-an-organic-creature-looking)
-- 『**経験経済の時代**』（繁体字版：《體驗經濟時代》）<br>
+- 『**経験経済の時代**』（繁体字版：《體驗經濟時代》）｜ジョセフ・パイン、ジェームズ・ギルモア<br>
   価格競争から抜け出し、商品からサービスと体験へと経済価値を高めていく<br>
   [Vista Cheng・読書会レポート（2013）](https://www.vista.tw/ja/blog/wenjies-introduction-to-the-era-of)
 

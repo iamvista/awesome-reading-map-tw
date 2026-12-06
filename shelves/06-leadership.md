@@ -8,7 +8,7 @@
 - 《**OGSM 2.0 帶出高協作團隊**》：一張表串聯策略與部門，對齊目標，精準行動，創造獲利！｜張敏敏　⭐<br>
   用一張表把公司策略接到每個人手上的工作，讓團隊對齊目標<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/ogsm-2-book-review)
-- 《**SCRUM**》：用一半的時間做超過兩倍的事（AI應用增訂版）　⭐<br>
+- 《**SCRUM**》：用一半的時間做超過兩倍的事（AI應用增訂版）｜傑夫．薩瑟蘭、J.J.薩瑟蘭　⭐<br>
   把敏捷管理與 AI 協作結合，一人公司也能用 SCRUM 提升產出<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/scrum-ai-multiplier-book-review)
 - 《**系統領導**》｜羅伯．西格爾　⭐<br>

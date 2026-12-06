@@ -14,7 +14,7 @@
 - 《**AI時代的一人公司經營學**》：拒絕 All-in 豪賭，用一杯咖啡的代價，開啟你的創業路｜洪儒明　⭐<br>
   用低風險、小成本的方式，借力 AI 開啟一人公司的創業路<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/ai-era-one-person-company-book-review)
-- 《**暢玩一人公司**》：用個人品牌創造理想的工作方式及事業地圖｜保羅．賈維斯　⭐<br>
+- 《**暢玩一人公司**》：用個人品牌創造理想的工作方式及事業地圖｜于為暢　⭐<br>
   用興趣驅動，經營不追求擴張的一人公司與理想的工作方式<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-playing-one-man-company-use)
 - 《**頂尖投資人眼中的未來好公司**》｜賀曼特．塔涅賈、凱文．曼尼<br>
@@ -35,7 +35,7 @@
 - 《**一鍵獲利**》：發掘共享經濟時代新商機，讓知識、技能、物品變黃金的300個絕技｜尼克．洛普<br>
   300個共享經濟時代的獲利點子，教你盤點資源開拓多角人生<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-watched-one-click-to-profit)
-- 《**知識複利**》：將內容變現，打造專家型個人品牌的策略<br>
+- 《**知識複利**》：將內容變現，打造專家型個人品牌的策略｜何則文、高永祺<br>
   從有效輸出出發，系統化累積內容與知識打造專家型個人品牌<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies)
 - 《**複業時代來了**》：多重職業創造多份收入，過一個財富自由的人生<br>
@@ -56,19 +56,19 @@
 - 《**為自己工作的九個步驟**》：未來職場出路計畫｜凱利．歐柏布納<br>
   按九個步驟擬定離職創業計畫，為自己工作<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diary-nine-steps-to)
-- 《**自創思維**》：人生是永遠的測試版，瞬息萬變世界的新工作｜雷德．霍夫曼<br>
+- 《**自創思維**》：人生是永遠的測試版，瞬息萬變世界的新工作｜雷德．霍夫曼、班．卡斯諾查<br>
   把職涯當新創經營，持續迭代、累積盟友，每次轉換都加分<br>
   [Vista Cheng・推薦序（2021）](https://www.vista.tw/blog/self-created-thinking-life-is-an-eternal)
 - 《**大人的周末創業**》｜藤井孝一<br>
   上班族利用周末，用低風險方式開創斜槓事業<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-adults-weekend-entrepreneurship)
-- 《**一人公司起步的思維與挑戰**》<br>
+- 《**一人公司起步的思維與挑戰**》｜保羅．賈維斯<br>
   掌握一人公司的起步心法與原則，再回頭讀第一本更有收穫<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/thoughts-and-challenges-of-starting-a)
-- 《**創客創業導師程天縱的經營學**》<br>
+- 《**創客創業導師程天縱的經營學**》｜程天縱<br>
   讀書會紀實，從創客精神談如何做自己人生的創業者<br>
   [Vista Cheng・讀書會紀錄（2020）](https://www.vista.tw/blog/business-studies-from-maker-entrepreneurship-mentor)
-- 《**自宅創業聖經**》<br>
+- 《**自宅創業聖經**》｜佐藤傳<br>
   用九宮格盤點資源，開拓多元收入來源，在家也能一人創業<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/self-home-entrepreneurship-bible-teaches-you-to)
 - 《**不改變就無法生存**》｜西野亮廣<br>
@@ -104,7 +104,7 @@
 - 《**夢想可以當飯吃**》：小經營也能賺大錢的獲利翻倍關鍵｜皮特・威廉斯<br>
   用說故事的方式講行銷原理，小事業也能找到獲利翻倍的節奏<br>
   [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-read-dreams-can-be-earned)
-- 《**創業。從１開始**》：從０到１，不靠富爸爸，不用白手起家<br>
+- 《**創業。從１開始**》：從０到１，不靠富爸爸，不用白手起家｜林克威<br>
   站在前人肩膀上創業，不必每件事都從零開始摸索<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/entrepreneurship-start-from-1-from-0)
 - 《**精實創業**》：用小實驗玩出大事業｜艾瑞克・萊斯<br>
@@ -131,7 +131,7 @@
 - 《**麻省理工MIT黃金創業課**》｜比爾・奧萊特<br>
   創業就是要一步一腳印，按部就班走完系統化的創業流程<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-of-mit-golden-entrepreneurship)
-- 《**一個人的獲利模式**》<br>
+- 《**一個人的獲利模式**》｜提姆．克拉克<br>
   用一張圖探索並設計個人的獲利模式與獨特價值主張<br>
   [Vista Cheng・讀書會紀錄（2018）](https://www.vista.tw/blog/i-read-one-persons-profit-model)
 - 《**電商 Zero to One**》：從0到1｜劉家昇<br>
@@ -146,7 +146,7 @@
 - 《**讓大象飛**》｜史蒂文・霍夫曼<br>
   矽谷創業教父寫給創業者的指南，值得時常翻閱<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-let-the-elephant)
-- 《**零工經濟來了**》：搶破頭的MBA創新課，教你勇敢挑戰多重所得、多職身分的多角化人生<br>
+- 《**零工經濟來了**》：搶破頭的MBA創新課，教你勇敢挑戰多重所得、多職身分的多角化人生｜黛安．穆卡伊<br>
   迎接零工經濟，自律、敬業與溝通是多重身分必備的三件事<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/self-discipline-dedication-and-good-communication-skills)
 - 《**從0開始的獲利模式**》：零成本、零經驗也沒煩惱，行動時代的網路創業指南｜于為暢<br>

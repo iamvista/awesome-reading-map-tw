@@ -2,6 +2,9 @@
   {
     "id": "a-brief-discussion-on-consumer-insights",
     "title": "內容的力量",
+    "author": "宗像淳",
+    "publisher": "財經傳訊",
+    "publisherSource": "https://www.books.com.tw/products/0010854505",
     "shelves": [
       "marketing",
       "writing"
@@ -10,6 +13,9 @@
   {
     "id": "a-calendar-used-by-top-business",
     "title": "一流商業人士都在用的行事曆．備忘錄．筆記活用術",
+    "author": "鈴木真理子",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "reading",
       "career"
@@ -19,6 +25,8 @@
     "id": "advertising-monetization-recommended-preface-an-engaging",
     "title": "廣告變現",
     "author": "惠特曼",
+    "publisher": "好優文化",
+    "publisherSource": "https://www.books.com.tw/products/0010980715",
     "shelves": [
       "marketing"
     ]
@@ -27,6 +35,8 @@
     "id": "ai-changes-your-customers-radio",
     "title": "AI 改變了你的客戶",
     "author": "馬克・薛佛",
+    "publisher": "真文化",
+    "publisherSource": "post",
     "shelves": [
       "marketing",
       "ai-tech"
@@ -37,6 +47,8 @@
     "id": "ai-era-high-value-networking",
     "title": "AI 時代的高價值人脈學",
     "author": "孫路弘",
+    "publisher": "今周刊",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "growth"
@@ -47,6 +59,8 @@
     "title": "AI時代的一人公司經營學",
     "subtitle": "拒絕 All-in 豪賭，用一杯咖啡的代價，開啟你的創業路",
     "author": "洪儒明",
+    "publisher": "易富文化",
+    "publisherSource": "https://www.books.com.tw/products/0011047058",
     "shelves": [
       "startup",
       "ai-tech"
@@ -58,6 +72,8 @@
     "title": "超有料！職場第一實用的 AI 簡報術",
     "subtitle": "用對工具讓生產力全面進化！",
     "author": "廖韋評",
+    "publisher": "旗標",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "career"
@@ -68,6 +84,8 @@
     "title": "利他存摺",
     "subtitle": "天天累積，給出去的終究會回來",
     "author": "梅塔",
+    "publisher": "方智",
+    "publisherSource": "https://www.books.com.tw/products/0010855821",
     "shelves": [
       "growth"
     ]
@@ -77,6 +95,8 @@
     "title": "亞馬遜2022",
     "subtitle": "貝佐斯征服全球的策略藍圖",
     "author": "田中道昭",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "ai-tech"
@@ -85,6 +105,9 @@
   {
     "id": "apple-vs-google-fight-of-the-century-recommended-preface",
     "title": "Apple vs. Google 世紀大格鬥",
+    "author": "弗雷德・沃格斯坦",
+    "publisher": "三采",
+    "publisherSource": "https://www.books.com.tw/products/0010616640",
     "shelves": [
       "ai-tech",
       "business"
@@ -94,6 +117,8 @@
     "id": "becoming-a-person-with-history",
     "title": "成為有歷史的人",
     "author": "吳宜蓉",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0011061879",
     "shelves": [
       "humanities",
       "reading"
@@ -104,6 +129,8 @@
     "title": "大數據@工作力",
     "subtitle": "如何運用巨量資料，打造個人與企業競爭優勢",
     "author": "湯瑪斯．戴文波特",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "career"
@@ -113,6 +140,8 @@
     "id": "book-of-elon-review",
     "title": "馬斯克寶典",
     "author": "Eric Jorgenson",
+    "publisher": "金尉",
+    "publisherSource": "https://www.books.com.tw/products/0011054455",
     "shelves": [
       "startup",
       "growth"
@@ -121,6 +150,9 @@
   {
     "id": "breaking-through-mindset-review",
     "title": "破局思維",
+    "author": "賴聲焜",
+    "publisher": "春天出版",
+    "publisherSource": "https://www.books.com.tw/products/0011042669",
     "shelves": [
       "growth",
       "career"
@@ -129,6 +161,9 @@
   {
     "id": "business-studies-from-maker-entrepreneurship-mentor",
     "title": "創客創業導師程天縱的經營學",
+    "author": "程天縱",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010740910",
     "shelves": [
       "startup"
     ]
@@ -137,6 +172,8 @@
     "id": "click-here-meta-marketing-principles",
     "title": "點擊成長",
     "author": "亞歷克斯・舒茲",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0011052050",
     "shelves": [
       "marketing"
     ],
@@ -146,6 +183,8 @@
     "id": "colleague-communication-secrets-book-review",
     "title": "會溝通的同事有祕密",
     "author": "艾琳．麥高夫",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0011063286",
     "shelves": [
       "career"
     ],
@@ -155,6 +194,9 @@
     "id": "compound-interest-thinking-make-small-changes",
     "title": "複利思維",
     "subtitle": "讓小改變成為大轉變，用複利提高人生獲利的長期效應",
+    "author": "王智遠",
+    "publisher": "境好出版",
+    "publisherSource": "https://www.books.com.tw/products/0010915830",
     "shelves": [
       "growth"
     ]
@@ -164,6 +206,8 @@
     "title": "算力時代",
     "subtitle": "人工智慧正在開啟第二次大分流",
     "author": "王伯達",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "business"
@@ -182,6 +226,8 @@
     "title": "創意的偏見",
     "subtitle": "為什麼領導者總是渴求創意，最後卻拒絕創意？",
     "author": "珍妮佛．穆勒",
+    "publisher": "寶鼎出版",
+    "publisherSource": "https://www.books.com.tw/products/0010770973",
     "shelves": [
       "leadership"
     ]
@@ -190,6 +236,8 @@
     "id": "deliberate-intuition-review",
     "title": "刻意直覺",
     "author": "黃樂仁",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.books.com.tw/products/0011045497",
     "shelves": [
       "growth",
       "career"
@@ -206,6 +254,9 @@
     "id": "digital-complications-is-google-making-us",
     "title": "數位併發症",
     "subtitle": "Google把我們變笨了嗎？",
+    "author": "馬克．包爾連",
+    "publisher": "時報出版",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "humanities"
@@ -216,6 +267,8 @@
     "title": "數位行銷教科書",
     "subtitle": "虛實全通路導入大數據的獲利管理學",
     "author": "牧田幸裕",
+    "publisher": "幸福文化",
+    "publisherSource": "post",
     "shelves": [
       "marketing"
     ]
@@ -224,6 +277,8 @@
     "id": "discipline-to-freedom-liu-yiyou",
     "title": "自律到自由的本事",
     "author": "劉奕酉",
+    "publisher": "悅知文化",
+    "publisherSource": "https://www.books.com.tw/products/0011051871",
     "shelves": [
       "growth"
     ]
@@ -232,6 +287,8 @@
     "id": "done-recommended-sequence-get-everything-done",
     "title": "搞定！",
     "author": "戴維．艾倫",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.books.com.tw/products/0010731198",
     "shelves": [
       "growth",
       "career"
@@ -241,6 +298,9 @@
     "id": "doodle-recommended-preface-of-use-visual",
     "title": "塗鴉吧！用視覺模板翻轉人生",
     "subtitle": "6種框架x4個步驟，學習、工作、時間管理全搞定",
+    "author": "邱奕霖",
+    "publisher": "圓神",
+    "publisherSource": "https://www.books.com.tw/products/0010917161",
     "shelves": [
       "reading",
       "growth"
@@ -260,6 +320,8 @@
     "title": "不上班賺更多",
     "subtitle": "複合式職涯創造自主人生，生活不將就、工時變自由",
     "author": "艾瑪・甘儂",
+    "publisher": "時報出版",
+    "publisherSource": "post",
     "shelves": [
       "startup",
       "career"
@@ -270,6 +332,8 @@
     "title": "輕鬆自律",
     "subtitle": "重新設計你的做事方法，讓困難的事變容易",
     "author": "蔣甲",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "growth"
     ]
@@ -279,6 +343,8 @@
     "title": "八萬小時職涯複利",
     "subtitle": "矽谷傳奇創投家拆解卓越人士的六大原則，帶你實現高長期回報的夢想工作",
     "author": "比爾．格利",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "growth"
@@ -289,6 +355,8 @@
     "id": "emotionally-charged-book-review",
     "title": "情緒過勞",
     "author": "迪娜．鄧翰．史密斯、艾莉西亞．格蘭迪",
+    "publisher": "天下文化",
+    "publisherSource": "https://meet.eslite.com/tw/tc/product/202609220002",
     "shelves": [
       "leadership",
       "career"
@@ -299,6 +367,8 @@
     "title": "能量複利",
     "subtitle": "在高壓中兼顧成就、自我與關係的選擇技術",
     "author": "鄭婉婷",
+    "publisher": "時報出版",
+    "publisherSource": "post",
     "shelves": [
       "growth",
       "career"
@@ -308,6 +378,8 @@
     "id": "enterprise-creation-new-track",
     "title": "企業創生3．台灣新賽道",
     "author": "黃日燦",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.books.com.tw/products/0011059632",
     "shelves": [
       "business",
       "leadership"
@@ -317,6 +389,8 @@
     "id": "entrepreneurship-of-style-flower-shop-re-understanding",
     "title": "數字力就是賺錢力",
     "author": "古屋悟司",
+    "publisher": "遠流",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014941519857/",
     "shelves": [
       "startup",
       "business"
@@ -326,6 +400,9 @@
     "id": "entrepreneurship-start-from-1-from",
     "title": "創業。從１開始",
     "subtitle": "從０到１，不靠富爸爸，不用白手起家",
+    "author": "林克威",
+    "publisher": "時報出版",
+    "publisherSource": "https://www.books.com.tw/products/E050051988",
     "shelves": [
       "startup"
     ]
@@ -334,6 +411,8 @@
     "id": "find-your-sweet-spot",
     "title": "找到你的甜蜜點",
     "author": "山姆・理查德",
+    "publisher": "究竟",
+    "publisherSource": "https://www.books.com.tw/products/0011043516",
     "shelves": [
       "growth"
     ]
@@ -342,6 +421,9 @@
     "id": "focus-20-high-density-work",
     "title": "聚焦20%高密度工作力",
     "subtitle": "學會「挑工作做」，用最少時間得到最大成效",
+    "author": "古川武士",
+    "publisher": "采實文化",
+    "publisherSource": "https://www.books.com.tw/products/0010776652",
     "shelves": [
       "career",
       "growth"
@@ -350,6 +432,9 @@
   {
     "id": "focus-book-review",
     "title": "誰也偷不走你的專注力",
+    "author": "馬克．提赫拉爾、奧斯卡．德．博斯",
+    "publisher": "究竟",
+    "publisherSource": "https://www.books.com.tw/products/0011045909",
     "shelves": [
       "growth",
       "career"
@@ -359,6 +444,9 @@
     "id": "future-1000-days-who-we-become",
     "title": "未來 1000天",
     "subtitle": "你現在的努力，有多少會在 AI 時代失效？",
+    "author": "羅振宇",
+    "publisher": "金尉",
+    "publisherSource": "https://www.books.com.tw/products/0011052556",
     "shelves": [
       "ai-tech",
       "growth"
@@ -369,6 +457,8 @@
     "title": "全球思維，在地發威",
     "subtitle": "從O2O到SOLOMO，成長駭客都在用，50個推動企業驚人成長的網路行銷創新思維",
     "author": "歐嘉．米茲赫希",
+    "publisher": "積木文化",
+    "publisherSource": "post",
     "shelves": [
       "marketing"
     ]
@@ -388,6 +478,8 @@
     "title": "訂閱經濟",
     "subtitle": "如何用最強商業模式，開啟全新服務商機",
     "author": "左軒霆",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.books.com.tw/products/0010819588",
     "shelves": [
       "business"
     ]
@@ -397,6 +489,8 @@
     "title": "郝會讀書",
     "subtitle": "教你將成長、財富、邏輯與教養的經典智慧，轉化成人生可用的觀點",
     "author": "郝旭烈",
+    "publisher": "三采",
+    "publisherSource": "https://www.eslite.com/product/10012014082683128621005",
     "shelves": [
       "reading",
       "growth"
@@ -408,6 +502,8 @@
     "title": "你今天寫了沒？",
     "subtitle": "寫出斜槓人生的深度練習法",
     "author": "金敏植",
+    "publisher": "大田出版",
+    "publisherSource": "post",
     "shelves": [
       "writing",
       "marketing"
@@ -418,6 +514,8 @@
     "title": "你要如何衡量你的人生？",
     "subtitle": "哈佛商學院最重要的一堂課",
     "author": "克雷頓．克里斯汀生、詹姆斯．歐沃斯、凱倫．狄倫",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "growth",
       "career"
@@ -427,6 +525,8 @@
     "id": "how-to-detonate-a-pop",
     "title": "誰在操縱你的選擇",
     "author": "希娜．愛恩嘉",
+    "publisher": "漫遊者文化",
+    "publisherSource": "https://www.books.com.tw/products/0010492667",
     "shelves": [
       "marketing"
     ]
@@ -436,6 +536,8 @@
     "title": "新竹清華一甲子",
     "subtitle": "陳力俊的教育人生與治校思考",
     "author": "陳力俊",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.eslite.com/product/10012030542683231403000",
     "shelves": [
       "humanities"
     ]
@@ -445,6 +547,8 @@
     "title": "人比AI凶",
     "subtitle": "AI再強，你的微決策才是關鍵！",
     "author": "萬維鋼",
+    "publisher": "先覺",
+    "publisherSource": "https://www.books.com.tw/products/0011045901",
     "shelves": [
       "ai-tech",
       "growth"
@@ -455,6 +559,8 @@
     "title": "我是GaryVee",
     "subtitle": "網路大神的極致社群操作聖經",
     "author": "Gary Vaynerchuk",
+    "publisher": "方智",
+    "publisherSource": "https://www.books.com.tw/products/0010799276",
     "shelves": [
       "marketing"
     ]
@@ -464,6 +570,8 @@
     "title": "不靠人類過一年",
     "subtitle": "華爾街記者365日全AI生活實錄",
     "author": "喬安娜．斯特恩",
+    "publisher": "遠流",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech"
     ]
@@ -473,6 +581,8 @@
     "title": "AI 全域搜尋實戰",
     "subtitle": "SEO・AEO・GEO",
     "author": "Harris",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.books.com.tw/products/0011053484",
     "shelves": [
       "ai-tech",
       "marketing"
@@ -492,6 +602,8 @@
     "id": "i-read-ai-marketing-the-road-to",
     "title": "AI行銷學",
     "author": "拉斯穆斯．賀林、科林．謝爾",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0010872191",
     "shelves": [
       "marketing",
       "ai-tech"
@@ -502,6 +614,8 @@
     "title": "CAN DO工作學",
     "subtitle": "遇到挑戰先說Yes，讓今天的壞遭遇變成明天的好故事",
     "author": "浦孟涵",
+    "publisher": "漫遊者文化",
+    "publisherSource": "https://www.books.com.tw/products/0010791130",
     "shelves": [
       "career",
       "startup"
@@ -512,6 +626,8 @@
     "title": "教學的技術",
     "subtitle": "翻轉課堂的職業講師祕訣",
     "author": "王永福",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010810862",
     "shelves": [
       "career",
       "reading"
@@ -521,6 +637,8 @@
     "id": "i-read-creating-learning-technologies-for",
     "title": "打造年過40仍是「公司不可或缺的人才」價值的學習的技術",
     "author": "石田淳",
+    "publisher": "春天出版",
+    "publisherSource": "https://www.books.com.tw/products/0010855130",
     "shelves": [
       "career",
       "growth"
@@ -530,6 +648,8 @@
     "id": "i-read-daily-practice-of-creative",
     "title": "創意思考的日常練習",
     "author": "內田和成",
+    "publisher": "經濟新潮社",
+    "publisherSource": "post",
     "shelves": [
       "writing",
       "growth"
@@ -548,6 +668,8 @@
     "id": "i-read-digital-transformation-for-leaders",
     "title": "領導者的數位轉型",
     "author": "馬可．顏西提、卡林．拉哈尼",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0010891472",
     "shelves": [
       "business",
       "leadership"
@@ -558,6 +680,8 @@
     "title": "不辦清單",
     "subtitle": "史上最不勵志的爛泥哲學書",
     "author": "pha",
+    "publisher": "時報出版",
+    "publisherSource": "https://www.books.com.tw/products/0010732566",
     "shelves": [
       "growth",
       "career"
@@ -568,6 +692,8 @@
     "title": "夢想可以當飯吃",
     "subtitle": "小經營也能賺大錢的獲利翻倍關鍵",
     "author": "皮特・威廉斯",
+    "publisher": "三采",
+    "publisherSource": "https://www.books.com.tw/web/sys_bbotm/books/020205/?v=1&bp=1&o=3",
     "shelves": [
       "startup",
       "business"
@@ -578,6 +704,8 @@
     "title": "全球800CEO必備的應變智商",
     "subtitle": "順應VUCA時代的挑戰，從掌握十大成長途徑開始",
     "author": "蒂芬妮．波瓦",
+    "publisher": "方言文化",
+    "publisherSource": "https://www.books.com.tw/products/0010852688",
     "shelves": [
       "business",
       "leadership"
@@ -588,6 +716,8 @@
     "title": "未來履歷書",
     "subtitle": "人生100年時代，設計你的未來商業藍圖",
     "author": "高橋恭介、田中道昭",
+    "publisher": "遠流",
+    "publisherSource": "https://www.books.com.tw/products/E050067404",
     "shelves": [
       "career",
       "growth"
@@ -598,6 +728,8 @@
     "title": "如何讓商品暢銷又長銷？",
     "subtitle": "日本國民零食POCKY品牌經理教你，商品由黑轉紅",
     "author": "太田昌宏",
+    "publisher": "核果文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014960358369/",
     "shelves": [
       "marketing",
       "business"
@@ -608,6 +740,8 @@
     "title": "設計要怎麼企劃",
     "subtitle": "培養設計創新的執行力！",
     "author": "Ken Nah",
+    "publisher": "博碩文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2019600030261/",
     "shelves": [
       "business",
       "career"
@@ -618,6 +752,8 @@
     "title": "IT知識，就是你的競爭力",
     "subtitle": "5小時特訓升級數位腦，讓你思考、決策、進化，都比別人快準好！",
     "author": "GLOBIS商學院",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.books.com.tw/products/0010813415",
     "shelves": [
       "ai-tech",
       "career"
@@ -627,6 +763,8 @@
     "id": "i-read-key-thinking-power-learn",
     "title": "關鍵思考力",
     "author": "達瑞斯‧佛魯",
+    "publisher": "春天出版",
+    "publisherSource": "https://www.books.com.tw/products/0011029295",
     "shelves": [
       "growth",
       "career"
@@ -637,6 +775,9 @@
     "id": "i-read-knowledge-compound-interest-strategies",
     "title": "知識複利",
     "subtitle": "將內容變現，打造專家型個人品牌的策略",
+    "author": "何則文、高永祺",
+    "publisher": "遠流",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100982961",
     "shelves": [
       "marketing",
       "startup"
@@ -646,6 +787,8 @@
     "id": "i-read-letter-to-young-journalists",
     "title": "給年輕記者的信",
     "author": "塞繆爾．弗里德曼",
+    "publisher": "五南",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2018950013320/",
     "shelves": [
       "writing",
       "humanities"
@@ -656,6 +799,8 @@
     "title": "機器、平台、群眾",
     "subtitle": "如何駕馭我們的數位未來",
     "author": "安德魯・麥克費、艾瑞克・布林優夫森",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210078973000101",
     "shelves": [
       "ai-tech",
       "business"
@@ -676,6 +821,8 @@
     "title": "心態致勝",
     "subtitle": "全新成功心理學",
     "author": "杜維克",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210069548000101",
     "shelves": [
       "growth",
       "career"
@@ -694,6 +841,9 @@
   {
     "id": "i-read-one-persons-profit-model",
     "title": "一個人的獲利模式",
+    "author": "提姆．克拉克",
+    "publisher": "早安財經",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014941494192/",
     "shelves": [
       "startup",
       "business"
@@ -704,6 +854,8 @@
     "title": "恆毅力",
     "subtitle": "人生成功的究極能力",
     "author": "安琪拉．達克沃斯",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210154605000101",
     "shelves": [
       "growth"
     ],
@@ -713,6 +865,8 @@
     "id": "i-read-pick-up-a-pen",
     "title": "拿起筆開始寫，你的人生就會改變",
     "author": "亞當．傑克森",
+    "publisher": "商周出版",
+    "publisherSource": "https://readmoo.com/book/210098657000101",
     "shelves": [
       "writing",
       "growth"
@@ -722,7 +876,9 @@
     "id": "i-read-playing-one-man-company-use",
     "title": "暢玩一人公司",
     "subtitle": "用個人品牌創造理想的工作方式及事業地圖",
-    "author": "保羅．賈維斯",
+    "author": "于為暢",
+    "publisher": "遠流",
+    "publisherSource": "https://readmoo.com/book/210143972000101",
     "shelves": [
       "startup",
       "marketing"
@@ -744,6 +900,8 @@
     "title": "原始碼",
     "subtitle": "成為比爾・蓋茲",
     "author": "比爾・蓋茲",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210369408000101",
     "shelves": [
       "humanities",
       "ai-tech"
@@ -781,6 +939,9 @@
     "id": "i-read-techniques-for-dismantling-problems",
     "title": "拆解問題的技術",
     "subtitle": "讓工作、學習、人生難事變簡單的30張思考圖表",
+    "author": "趙胤丞",
+    "publisher": "創意市集",
+    "publisherSource": "https://readmoo.com/book/210093571000101",
     "shelves": [
       "career",
       "reading"
@@ -790,6 +951,8 @@
     "id": "i-read-the-age-of-value",
     "title": "價值主張年代",
     "author": "亞歷山大‧奧斯瓦爾德",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210068619000101",
     "shelves": [
       "business",
       "startup"
@@ -799,6 +962,9 @@
     "id": "i-read-the-emotional-economy-era",
     "title": "情緒經濟時代",
     "subtitle": "如何打造人見人愛的商業模式",
+    "author": "凱爾．MK",
+    "publisher": "今周刊",
+    "publisherSource": "https://readmoo.com/book/210182594000101",
     "shelves": [
       "business",
       "marketing"
@@ -809,6 +975,8 @@
     "title": "參與感行銷時代",
     "subtitle": "專注小眾忠誠度，讓粉絲滾動出不停止的品牌旋風",
     "author": "黎萬強",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/230030106000101",
     "shelves": [
       "marketing",
       "business"
@@ -819,6 +987,8 @@
     "title": "最高學以致用法",
     "subtitle": "讓學習發揮最大成果的輸出大全",
     "author": "樺澤紫苑",
+    "publisher": "春天出版",
+    "publisherSource": "https://readmoo.com/book/210141353000101",
     "shelves": [
       "reading",
       "growth"
@@ -828,6 +998,9 @@
   {
     "id": "i-read-the-last-time-we",
     "title": "最後一次相遇，我們只談喜悅",
+    "author": "達賴喇嘛、戴斯蒙．屠圖",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210071716000101",
     "shelves": [
       "humanities",
       "growth"
@@ -838,6 +1011,8 @@
     "title": "懶人圖解簡報術",
     "subtitle": "把複雜知識變成一看就秒懂的圖解懶人包",
     "author": "林長揚",
+    "publisher": "創意市集",
+    "publisherSource": "https://readmoo.com/book/210105281000101",
     "shelves": [
       "career",
       "writing"
@@ -847,6 +1022,8 @@
     "id": "i-read-the-practice-of-professional",
     "title": "專業變現的修練",
     "author": "國分峰樹",
+    "publisher": "方言文化",
+    "publisherSource": "https://readmoo.com/book/210349021000101",
     "shelves": [
       "career",
       "ai-tech"
@@ -857,6 +1034,8 @@
     "title": "思維的良率",
     "subtitle": "台積電教我的高效工作法，像經營者一樣思考、解題",
     "author": "彭建文",
+    "publisher": "商業周刊",
+    "publisherSource": "https://readmoo.com/book/210189821000101",
     "shelves": [
       "career",
       "leadership"
@@ -868,6 +1047,8 @@
     "title": "這是你的店",
     "subtitle": "超級店長成功手冊",
     "author": "姜禮國",
+    "publisher": "中國生產力中心",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "startup"
@@ -877,6 +1058,8 @@
     "id": "i-read-warren-buffetts-investment-principles",
     "title": "巴菲特的投資原則",
     "author": "傑瑞米．米勒",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210152340000101",
     "shelves": [
       "business",
       "growth"
@@ -887,6 +1070,8 @@
     "title": "一流的人讀書，都在哪裡畫線？",
     "subtitle": "菁英閱讀的深思考技術",
     "author": "土井英司",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210185855000101",
     "shelves": [
       "reading"
     ],
@@ -897,6 +1082,8 @@
     "title": "在 AI 時代勝出",
     "subtitle": "行銷自己的祕密",
     "author": "永井孝尚",
+    "publisher": "先覺",
+    "publisherSource": "https://readmoo.com/book/210096373000101",
     "shelves": [
       "career",
       "marketing"
@@ -906,6 +1093,8 @@
     "id": "i-read-write-a-magical-note",
     "title": "每天寫一張神可貼，九成願望都能實現！",
     "author": "坂下仁",
+    "publisher": "如何出版",
+    "publisherSource": "https://readmoo.com/book/210396826000101",
     "shelves": [
       "growth",
       "reading"
@@ -916,6 +1105,8 @@
     "title": "忘形流簡報思考術",
     "subtitle": "找到說服邏輯，讓你的價值被看見！",
     "author": "張忘形",
+    "publisher": "時報出版",
+    "publisherSource": "https://readmoo.com/book/210109476000101",
     "shelves": [
       "career",
       "writing"
@@ -925,6 +1116,8 @@
     "id": "i-use-modular-presentations-to-solve",
     "title": "我用模組化簡報，解決99.9%的工作難題",
     "author": "劉奕酉",
+    "publisher": "新樂園",
+    "publisherSource": "https://readmoo.com/book/210137323000101",
     "shelves": [
       "career",
       "writing"
@@ -953,6 +1146,8 @@
     "id": "i-watch-technology-choice-think-carefully",
     "title": "科技選擇",
     "author": "費維克．華德瓦、亞歷克斯．沙基佛",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://readmoo.com/book/210098962000101",
     "shelves": [
       "ai-tech",
       "humanities"
@@ -979,6 +1174,8 @@
     "title": "鈔級文字",
     "subtitle": "文字力教練Elton教你的關鍵20堂熱銷文案課",
     "author": "林郁棠",
+    "publisher": "布克文化",
+    "publisherSource": "https://readmoo.com/book/210176898000101",
     "shelves": [
       "writing",
       "marketing"
@@ -989,6 +1186,8 @@
     "title": "教練自己",
     "subtitle": "從球場到職場，張嗣漢教你做自己的教練",
     "author": "張嗣漢",
+    "publisher": "時報出版",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "growth"
@@ -999,6 +1198,8 @@
     "title": "DEALS 交易力",
     "subtitle": "從商業合約設計到併購談判的8堂實戰課",
     "author": "麥克・克勞斯納、古漢・蘇布拉曼尼安",
+    "publisher": "畢方文化",
+    "publisherSource": "https://readmoo.com/book/210414027000101",
     "shelves": [
       "business",
       "career"
@@ -1009,6 +1210,8 @@
     "title": "刪到只剩二十字",
     "subtitle": "用一個強而有力的訊息打動對方，寫文案和說話都用得到的高概念溝通術",
     "author": "利普舒茲信元夏代",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://readmoo.com/book/210175033000101",
     "shelves": [
       "writing",
       "career"
@@ -1019,6 +1222,8 @@
     "title": "引爆會員經濟",
     "subtitle": "打造成長駭客的關鍵核心，Netflix、Amazon和Adobe最重要的獲利祕密",
     "author": "蘿比．凱爾曼．巴克斯特",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "marketing"
@@ -1029,6 +1234,8 @@
     "title": "辦到了日記",
     "subtitle": "1天5分鐘，列「辦到了清單」，聚焦累積「小成就」為成功扎根",
     "author": "永谷研一",
+    "publisher": "采實文化",
+    "publisherSource": "post",
     "shelves": [
       "growth",
       "reading"
@@ -1059,6 +1266,8 @@
     "title": "從0到1",
     "subtitle": "打開世界運作的未知祕密，在意想不到之處發現價值",
     "author": "彼得．提爾、布萊克．馬斯特",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210451649000101",
     "shelves": [
       "startup",
       "business"
@@ -1068,6 +1277,8 @@
     "id": "i-watched-homework-doing-co-ltd",
     "title": "代做功課股份有限公司",
     "author": "古田足日",
+    "publisher": "天培",
+    "publisherSource": "post",
     "shelves": [
       "humanities",
       "startup"
@@ -1095,6 +1306,8 @@
     "id": "i-watched-learning-to-think-innovatively",
     "title": "跟賈伯斯學創新思考",
     "author": "卡曼・蓋洛",
+    "publisher": "商業周刊",
+    "publisherSource": "https://readmoo.com/book/210410007000101",
     "shelves": [
       "business",
       "growth"
@@ -1105,6 +1318,8 @@
     "id": "i-watched-marketing-with-anyone-tell",
     "title": "跟誰行銷都成交",
     "author": "唐納．米勒",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210092485000101",
     "shelves": [
       "marketing",
       "writing"
@@ -1125,6 +1340,8 @@
     "title": "一鍵獲利",
     "subtitle": "發掘共享經濟時代新商機，讓知識、技能、物品變黃金的300個絕技",
     "author": "尼克．洛普",
+    "publisher": "聯經",
+    "publisherSource": "https://readmoo.com/book/210085700000101",
     "shelves": [
       "startup",
       "career"
@@ -1143,6 +1360,8 @@
     "id": "i-watched-the-giants-notes-a",
     "title": "巨人的筆記",
     "author": "金翼漢",
+    "publisher": "方智",
+    "publisherSource": "https://readmoo.com/book/210326687000101",
     "shelves": [
       "reading",
       "growth"
@@ -1153,6 +1372,8 @@
     "id": "i-watched-the-magic-of-unorganized",
     "title": "不整理的人生魔法",
     "author": "提姆．哈福特",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210069408000101",
     "shelves": [
       "growth",
       "humanities"
@@ -1162,6 +1383,9 @@
   {
     "id": "illustrated-wealth-draw-your-first-map",
     "title": "圖解致富",
+    "author": "邱奕霖",
+    "publisher": "平安文化",
+    "publisherSource": "https://readmoo.com/book/210474997000101",
     "shelves": [
       "business",
       "growth"
@@ -1170,6 +1394,9 @@
   {
     "id": "influencer-marketing-practical-guide-review",
     "title": "行銷人不可不懂的網紅行銷實戰學",
+    "author": "戈登．格萊尼斯特",
+    "publisher": "寶鼎出版",
+    "publisherSource": "https://readmoo.com/book/210457983000101",
     "shelves": [
       "marketing"
     ]
@@ -1178,6 +1405,8 @@
     "id": "inspiration-unlocked-use-20-drawers-of",
     "title": "創意的20個抽屜",
     "author": "內田和成",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://readmoo.com/book/210307465000101",
     "shelves": [
       "writing",
       "growth"
@@ -1187,6 +1416,8 @@
     "id": "intelligence-inflation-book-review",
     "title": "智慧通膨下的新商機",
     "author": "程世嘉",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210490774000101",
     "shelves": [
       "ai-tech",
       "business"
@@ -1197,6 +1428,8 @@
     "title": "網路讓我們變笨？",
     "subtitle": "數位科技正在改變我們的大腦、思考與閱讀行為",
     "author": "尼可拉斯．卡爾",
+    "publisher": "貓頭鷹",
+    "publisherSource": "https://readmoo.com/book/210118903000101",
     "shelves": [
       "ai-tech",
       "reading"
@@ -1207,6 +1440,8 @@
     "title": "AI 未來已來",
     "subtitle": "變革巨浪中的 CEO 生存指南",
     "author": "李開復",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210497780000101",
     "shelves": [
       "ai-tech",
       "business"
@@ -1216,6 +1451,9 @@
     "id": "key-expression-techniques-that-are-easy",
     "title": "一聽就懂的重點表達術",
     "subtitle": "不只秒懂，還能讓人自發行動的說明力",
+    "author": "木暮太一",
+    "publisher": "商周出版",
+    "publisherSource": "https://readmoo.com/book/210115249000101",
     "shelves": [
       "career",
       "writing"
@@ -1225,6 +1463,8 @@
     "id": "land-trap-wealth-distribution",
     "title": "土地制富",
     "author": "麥克・伯德",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210469263000101",
     "shelves": [
       "business",
       "humanities"
@@ -1243,6 +1483,8 @@
     "id": "light-classroom-book-review",
     "title": "有光教室",
     "author": "宋怡慧",
+    "publisher": "有鹿文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2011771647996/",
     "shelves": [
       "career",
       "growth"
@@ -1252,6 +1494,8 @@
     "id": "low-risk-startup-system",
     "title": "低風險創業",
     "author": "樊登",
+    "publisher": "台灣東販",
+    "publisherSource": "https://readmoo.com/book/210162254000101",
     "shelves": [
       "startup",
       "business"
@@ -1261,6 +1505,9 @@
     "id": "luoyang-zhigui",
     "title": "峰值體驗",
     "subtitle": "洞察隱而未知的需求，掌握關鍵時刻影響顧客決策",
+    "author": "汪志謙、朱海蓓",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210212912000101",
     "shelves": [
       "marketing",
       "business"
@@ -1270,6 +1517,8 @@
     "id": "manager-work-method-book-review",
     "title": "主管的最強工作術",
     "author": "彭建文",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210498519000101",
     "shelves": [
       "leadership",
       "career"
@@ -1279,6 +1528,8 @@
     "id": "marketing-is-an-organic-creature-looking",
     "title": "反脆弱",
     "author": "納西姆．尼可拉斯．塔雷伯",
+    "publisher": "大塊文化",
+    "publisherSource": "post",
     "shelves": [
       "marketing",
       "business"
@@ -1288,6 +1539,8 @@
     "id": "mckinsey-ceo-for-all-seasons-book-review",
     "title": "頂尖CEO的蛻變修煉",
     "author": "卡羅琳．杜瓦、斯科特．凱勒、維克拉姆．馬爾霍特拉、科特．史卓文克",
+    "publisher": "采實文化",
+    "publisherSource": "post",
     "shelves": [
       "leadership",
       "business"
@@ -1297,6 +1550,8 @@
     "id": "mental-rehearsal-uncertain-times",
     "title": "做對大腦練習，表現就升級",
     "author": "瑪雅・瑞丘秋",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.books.com.tw/products/0011058476",
     "shelves": [
       "growth",
       "career"
@@ -1307,6 +1562,8 @@
     "id": "money-is-a-choice-not-a-math-problem",
     "title": "花錢有道",
     "author": "郝旭烈",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.momoshop.com.tw/product/15276956",
     "shelves": [
       "growth",
       "business"
@@ -1316,6 +1573,8 @@
     "id": "more-motivation-is-your-ability-live",
     "title": "多動力就是你的富能力",
     "author": "堀江貴文",
+    "publisher": "方智",
+    "publisherSource": "https://www.businessweekly.com.tw/careers/blog/22856",
     "shelves": [
       "startup",
       "career"
@@ -1333,6 +1592,8 @@
     "id": "not-sacrifice-but-fulfillment-to-every",
     "title": "工作媽媽學會的事",
     "author": "丘美珍",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.eslite.com/product/10072302132682911338007",
     "shelves": [
       "career",
       "growth"
@@ -1343,6 +1604,8 @@
     "title": "OGSM 2.0 帶出高協作團隊",
     "subtitle": "一張表串聯策略與部門，對齊目標，精準行動，創造獲利！",
     "author": "張敏敏",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "leadership",
       "career"
@@ -1353,6 +1616,8 @@
     "id": "omurice-added-value",
     "title": "請為這道蛋包飯創造附加價值",
     "author": "柿內尚文",
+    "publisher": "皇冠文化",
+    "publisherSource": "https://www.eslite.com/product/10012020052683177279004",
     "shelves": [
       "business",
       "marketing"
@@ -1362,6 +1627,8 @@
     "id": "one-hit-will-hit-reading-experience",
     "title": "一擊必中！給職場人的簡報策略書",
     "author": "鄭君平",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "career"
     ]
@@ -1371,6 +1638,8 @@
     "title": "成果思維",
     "subtitle": "逆向規劃目標，用8大工作系統提升績效，練就帶得走的工作力",
     "author": "柳朗道",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "growth"
@@ -1381,6 +1650,8 @@
     "id": "platform-revolution-embrace-the-platform-and",
     "title": "平台革命",
     "author": "陳威如、余卓軒",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.taaze.tw/rwd_searchResult.html?keyType%5B%5D=0&keyword%5B%5D=%E5%B9%B3%E5%8F%B0%E9%9D%A9%E5%91%BD%EF%BC%9A%E5%B8%AD%E6%8D%B2%E5%85%A8%E7%90%83%E7%A4%BE%E4%BA%A4%E3%80%81%E8%B3%BC%E7%89%A9%E3%80%81%E9%81%8A%E6%88%B2%E3%80%81%E5%AA%92%E9%AB%94%E7%9A%84%E5%95%86%E6%A5%AD%E6%A8%A1%E5%BC%8F%E5%89%B5%E6%96%B0",
     "shelves": [
       "business",
       "startup"
@@ -1391,6 +1662,8 @@
     "title": "精準提問的關鍵技巧",
     "subtitle": "溝通、談判與 AI 時代最強溝通術",
     "author": "樋口裕一",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "ai-tech"
@@ -1401,6 +1674,8 @@
     "id": "presentation-17-wins-1-loss-book-review",
     "title": "17勝1敗！高勝率簡報強化術",
     "author": "新名史典",
+    "publisher": "今周刊",
+    "publisherSource": "post",
     "shelves": [
       "career"
     ]
@@ -1409,6 +1684,8 @@
     "id": "presentation-technique-book-review",
     "title": "簡報的技術",
     "author": "王永福",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.businessweekly.com.tw/careers/blog/3021373",
     "shelves": [
       "career"
     ]
@@ -1417,6 +1694,8 @@
     "id": "primal-intelligence",
     "title": "原始智慧",
     "author": "安格斯・弗萊契",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.books.com.tw/products/0011054753",
     "shelves": [
       "ai-tech",
       "growth"
@@ -1428,6 +1707,8 @@
     "title": "X計畫",
     "subtitle": "打造人生黃金交叉線的轉機與關鍵",
     "author": "劉恭甫",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010775968",
     "shelves": [
       "career"
     ]
@@ -1436,6 +1717,8 @@
     "id": "protagonist-mode-growth-mindset",
     "title": "主角模式",
     "author": "樊登",
+    "publisher": "金尉",
+    "publisherSource": "https://www.books.com.tw/products/0011038878",
     "shelves": [
       "growth"
     ]
@@ -1453,6 +1736,8 @@
     "id": "reading-and-listening-experience-of-lightning",
     "title": "閃電式開發",
     "author": "Xdite",
+    "publisher": "PCuSER電腦人文化",
+    "publisherSource": "https://www.books.com.tw/products/0010811807",
     "shelves": [
       "startup"
     ]
@@ -1462,6 +1747,8 @@
     "title": "打造360度行銷產品力",
     "subtitle": "產品經理帶你直搗商業競爭核心",
     "author": "伊芳",
+    "publisher": "法意資產管理",
+    "publisherSource": "https://www.books.com.tw/products/0010819300",
     "shelves": [
       "business",
       "marketing"
@@ -1471,6 +1758,8 @@
     "id": "reading-experience-of-creativity-from-scratch",
     "title": "創意，從無到有",
     "author": "楊傑美",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.books.com.tw/products/0010665586",
     "shelves": [
       "writing",
       "growth"
@@ -1481,6 +1770,8 @@
     "id": "reading-experience-of-if-you-want",
     "title": "要忙，就忙得有意義",
     "author": "蘿拉・范德康",
+    "publisher": "采實文化",
+    "publisherSource": "https://www.taaze.tw/goods/14100042285.html",
     "shelves": [
       "growth",
       "career"
@@ -1490,6 +1781,9 @@
   {
     "id": "reading-experience-of-screenwriting-class-at",
     "title": "週末熱炒店的編劇課",
+    "author": "東默農",
+    "publisher": "如何出版",
+    "publisherSource": "https://www.books.com.tw/products/0010805782",
     "shelves": [
       "writing",
       "humanities"
@@ -1500,6 +1794,8 @@
     "title": "小群效應",
     "subtitle": "席捲海量用戶的隱形力量",
     "author": "徐志斌",
+    "publisher": "野人文化",
+    "publisherSource": "https://www.taaze.tw/goods/11100863021.html",
     "shelves": [
       "marketing"
     ]
@@ -1508,6 +1804,8 @@
     "id": "reading-experience-of-storytelling-marketing-by",
     "title": "陳日新說故事行銷",
     "author": "陳日新",
+    "publisher": "說故事管理顧問",
+    "publisherSource": "https://www.books.com.tw/products/0010721491",
     "shelves": [
       "marketing",
       "writing"
@@ -1517,6 +1815,8 @@
     "id": "reading-experience-of-tadanori-yokoo-and",
     "title": "橫尾忠則X9位經典創作者的生命對話",
     "author": "橫尾忠則",
+    "publisher": "大田出版",
+    "publisherSource": "https://search.books.com.tw/search/query/cat/all/key/%E6%A9%AB%E5%B0%BE%E5%BF%A0%E5%89%87/adv_author/1",
     "shelves": [
       "humanities",
       "growth"
@@ -1527,6 +1827,8 @@
     "title": "花掉的錢都會自己流回來",
     "subtitle": "啟動「金錢螺旋」，用錢越多反而更有錢",
     "author": "Daigo",
+    "publisher": "方言文化",
+    "publisherSource": "https://www.books.com.tw/products/0010812538",
     "shelves": [
       "growth",
       "business"
@@ -1536,6 +1838,8 @@
     "id": "reading-experience-of-the-most-important",
     "title": "投資最重要的事",
     "author": "霍華・馬克斯",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.books.com.tw/products/0010744933",
     "shelves": [
       "business"
     ]
@@ -1545,6 +1849,8 @@
     "title": "全網行銷",
     "subtitle": "釐清雜亂行銷思路",
     "author": "許朝陽",
+    "publisher": "法意資產管理",
+    "publisherSource": "https://search.books.com.tw/search/query/key/許朝陽/cat/all/adv_author/1",
     "shelves": [
       "marketing"
     ]
@@ -1554,6 +1860,8 @@
     "title": "強大心理韌性的逆商思維",
     "subtitle": "比智商重要，比情商關鍵，AI時代引爆內在潛能的核心能力",
     "author": "保羅・史托茲",
+    "publisher": "樂金文化",
+    "publisherSource": "https://www.books.com.tw/products/0011016031",
     "shelves": [
       "growth",
       "ai-tech"
@@ -1563,6 +1871,8 @@
     "id": "recommended-preface-of-mit-golden-entrepreneurship",
     "title": "麻省理工MIT黃金創業課",
     "author": "比爾・奧萊特",
+    "publisher": "商業周刊",
+    "publisherSource": "post",
     "shelves": [
       "startup"
     ]
@@ -1571,6 +1881,8 @@
     "id": "recommended-preface-to-77-copywriting-tips",
     "title": "逼人買到剁手指的77個文案促購技巧",
     "author": "川上徹也",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.books.com.tw/products/0010744282",
     "shelves": [
       "writing",
       "marketing"
@@ -1579,6 +1891,9 @@
   {
     "id": "recommended-preface-to-a-complete-collection",
     "title": "打造理想人生的習慣大全",
+    "author": "古川武士",
+    "publisher": "采實文化",
+    "publisherSource": "post",
     "shelves": [
       "growth"
     ]
@@ -1587,6 +1902,8 @@
     "id": "recommended-preface-to-adults-weekend-entrepreneurship",
     "title": "大人的周末創業",
     "author": "藤井孝一",
+    "publisher": "今周刊",
+    "publisherSource": "post",
     "shelves": [
       "startup",
       "career"
@@ -1597,6 +1914,8 @@
     "title": "原子時間",
     "subtitle": "奇蹟的晚間4小時，改變人生、收入翻倍，社畜獸醫的時間管理實證",
     "author": "柳韓彬",
+    "publisher": "寫樂文化",
+    "publisherSource": "https://www.books.com.tw/products/0010898154",
     "shelves": [
       "growth",
       "career"
@@ -1607,6 +1926,8 @@
     "id": "recommended-preface-to-breaking-trends-your",
     "title": "引爆趨勢",
     "author": "麥爾坎・葛拉威爾",
+    "publisher": "時報出版",
+    "publisherSource": "post",
     "shelves": [
       "marketing",
       "business"
@@ -1616,6 +1937,8 @@
     "id": "recommended-preface-to-building-popular-jukeli",
     "title": "打造爆紅集客力",
     "author": "蓋布瑞・溫伯格、賈斯汀・梅爾斯",
+    "publisher": "商業周刊",
+    "publisherSource": "post",
     "shelves": [
       "startup",
       "marketing"
@@ -1625,6 +1948,8 @@
     "id": "recommended-preface-to-cash-level-literary-power",
     "title": "鈔級文字力",
     "author": "林郁棠",
+    "publisher": "布克文化",
+    "publisherSource": "https://www.books.com.tw/products/0010886115",
     "shelves": [
       "writing",
       "marketing"
@@ -1642,6 +1967,8 @@
     "id": "recommended-preface-to-competition-starts-from",
     "title": "比賽，從心開始",
     "author": "提摩西・高威",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.books.com.tw/products/0010773137",
     "shelves": [
       "growth",
       "writing"
@@ -1650,6 +1977,9 @@
   {
     "id": "recommended-preface-to-dami-economics-information",
     "title": "達蜜經濟學",
+    "author": "泰勒．科文",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.books.com.tw/products/0010470615",
     "shelves": [
       "humanities",
       "business"
@@ -1660,6 +1990,8 @@
     "title": "讀書變成「高報酬投資」的刻意自學",
     "subtitle": "「組合式讀學術」翻轉無奈人生，40歲擁有千萬10桶金",
     "author": "本山勝寬",
+    "publisher": "格致文化",
+    "publisherSource": "https://www.eslite.com/product/1001307562705914",
     "shelves": [
       "reading",
       "growth"
@@ -1671,6 +2003,8 @@
     "title": "霸氣",
     "subtitle": "孫正義衝向未來的領導學",
     "author": "嶋聡",
+    "publisher": "先覺",
+    "publisherSource": "https://www.taaze.tw/rwd_searchResult.html?keyType%5B%5D=0&keyword%5B%5D=%E5%AD%AB%E6%AD%A3%E7%BE%A9",
     "shelves": [
       "leadership",
       "business"
@@ -1681,6 +2015,8 @@
     "title": "雙軌轉型",
     "subtitle": "既有業務再升級＋發掘市場新缺口，翻轉創新的兩難",
     "author": "史考特・安東尼、克拉克・吉伯特、馬克・強生",
+    "publisher": "寶鼎出版",
+    "publisherSource": "https://www.taaze.tw/goods/11100864700.html",
     "shelves": [
       "business",
       "leadership"
@@ -1690,6 +2026,8 @@
     "id": "recommended-preface-to-efficient-reading-methods",
     "title": "高所得者的高效閱讀法",
     "author": "金川顯教",
+    "publisher": "大是文化",
+    "publisherSource": "post",
     "shelves": [
       "reading"
     ],
@@ -1699,6 +2037,8 @@
     "id": "recommended-preface-to-finding-your-ideal",
     "title": "找出理想客戶",
     "subtitle": "行銷自己來、案子接不完的16個穩贏祕訣",
+    "publisher": "商業周刊",
+    "publisherSource": "post",
     "shelves": [
       "startup",
       "marketing"
@@ -1709,6 +2049,8 @@
     "title": "自家網站大賣的鐵則",
     "subtitle": "68個技巧一PO網就大賣",
     "author": "竹內謙禮",
+    "publisher": "今周刊",
+    "publisherSource": "https://www.taaze.tw/rwd_searchResult.html?keyType%5B%5D=0&keyword%5B%5D=%E7%AB%B9%E5%85%A7%E8%AC%99%E7%A6%AE",
     "shelves": [
       "marketing",
       "business"
@@ -1717,6 +2059,9 @@
   {
     "id": "recommended-preface-to-jobs-letter-box",
     "title": "賈伯斯的信件匣",
+    "author": "馬克．米利安",
+    "publisher": "推文社",
+    "publisherSource": "https://www.books.com.tw/products/0010554570",
     "shelves": [
       "humanities",
       "business"
@@ -1727,6 +2072,8 @@
     "title": "大數據的關鍵思考",
     "subtitle": "增訂版",
     "author": "車品覺",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.books.com.tw/products/0010850243",
     "shelves": [
       "ai-tech",
       "business"
@@ -1737,6 +2084,8 @@
     "title": "精實創業",
     "subtitle": "用小實驗玩出大事業",
     "author": "艾瑞克・萊斯",
+    "publisher": "行人",
+    "publisherSource": "https://www.books.com.tw/products/0010768288",
     "shelves": [
       "startup"
     ]
@@ -1745,6 +2094,8 @@
     "id": "recommended-preface-to-learn-decision-making-from",
     "title": "向不容出錯、最會管理風險的NASA學決策",
     "author": "中村慎吾",
+    "publisher": "新樂園",
+    "publisherSource": "post",
     "shelves": [
       "leadership",
       "growth"
@@ -1754,6 +2105,8 @@
     "id": "recommended-preface-to-let-the-elephant",
     "title": "讓大象飛",
     "author": "史蒂文・霍夫曼",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010782807",
     "shelves": [
       "startup"
     ]
@@ -1761,6 +2114,9 @@
   {
     "id": "recommended-preface-to-live-broadcast-marketing",
     "title": "直播行銷革命",
+    "author": "李科成",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100817942",
     "shelves": [
       "marketing"
     ]
@@ -1769,6 +2125,8 @@
     "id": "recommended-preface-to-logistics-winning-e-commerce",
     "title": "物流致勝",
     "author": "角井亮一",
+    "publisher": "商業周刊",
+    "publisherSource": "post",
     "shelves": [
       "business"
     ]
@@ -1786,6 +2144,8 @@
     "id": "recommended-preface-to-mckinseys-precision-questioning",
     "title": "麥肯錫精準提問術",
     "author": "大嶋祥譽",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010809693",
     "shelves": [
       "career"
     ]
@@ -1794,6 +2154,8 @@
     "id": "recommended-preface-to-new-life-practices",
     "title": "晨型人的新生活實踐術",
     "author": "稅所弘",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.books.com.tw/products/0010428533",
     "shelves": [
       "growth"
     ]
@@ -1802,6 +2164,8 @@
     "id": "recommended-preface-to-relying-on-relationships",
     "title": "靠關係就能賣不停",
     "author": "藤村正宏",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100813248",
     "shelves": [
       "marketing"
     ]
@@ -1810,6 +2174,8 @@
     "id": "recommended-preface-to-shopping-revolution-to",
     "title": "購物革命",
     "author": "芭芭拉・卡恩",
+    "publisher": "寶鼎出版",
+    "publisherSource": "https://www.books.com.tw/products/0010843684",
     "shelves": [
       "business",
       "marketing"
@@ -1819,6 +2185,9 @@
     "id": "recommended-preface-to-simon-learning-method",
     "title": "西蒙學習法",
     "subtitle": "如何在短時間內快速學會新知識",
+    "author": "友榮方略",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.books.com.tw/products/0010963479",
     "shelves": [
       "reading",
       "growth"
@@ -1828,6 +2197,8 @@
     "id": "recommended-preface-to-the-era-of",
     "title": "快成長時代",
     "author": "艾許・莫瑞亞",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.taaze.tw/rwd_searchResult.html?keyType%5B%5D=0&keyword%5B%5D=%E5%BF%AB%E6%88%90%E9%95%B7%E6%99%82%E4%BB%A3",
     "shelves": [
       "startup"
     ]
@@ -1837,6 +2208,8 @@
     "title": "策展的時代",
     "subtitle": "為碎片化資訊找到連結",
     "author": "佐佐木俊尚",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.books.com.tw/products/0010971729",
     "shelves": [
       "marketing",
       "ai-tech"
@@ -1846,6 +2219,8 @@
     "id": "recommended-preface-to-the-fly-effect",
     "title": "蒼蠅效應",
     "author": "伊娃・凡登布魯克、提姆・登海爾",
+    "publisher": "平安文化",
+    "publisherSource": "https://www.books.com.tw/products/0010963423",
     "shelves": [
       "growth",
       "humanities"
@@ -1855,6 +2230,8 @@
     "id": "recommended-preface-to-the-king-of",
     "title": "內容行銷的王道",
     "subtitle": "感動人心，奪人眼球的網路行銷手法大公開",
+    "publisher": "碁峯",
+    "publisherSource": "post",
     "shelves": [
       "marketing",
       "writing"
@@ -1864,6 +2241,8 @@
     "id": "recommended-preface-to-the-realm-that",
     "title": "只有「讀」書能抵達的境界",
     "author": "齋藤孝",
+    "publisher": "采實文化",
+    "publisherSource": "https://www.books.com.tw/products/0010861472",
     "shelves": [
       "reading"
     ]
@@ -1873,6 +2252,8 @@
     "title": "自媒體百萬獲利法則",
     "subtitle": "寫給完全素人的「3333網路獲利計畫」",
     "author": "許維真",
+    "publisher": "遠流",
+    "publisherSource": "https://www.books.com.tw/products/0010819542",
     "shelves": [
       "startup",
       "marketing"
@@ -1883,6 +2264,8 @@
     "title": "引誘科學",
     "subtitle": "在分心時代，如何抓住眾人注意力，讓世界聽你的、看你的，甚至願意掏錢買單？",
     "author": "班・帕爾",
+    "publisher": "三采",
+    "publisherSource": "https://www.books.com.tw/products/0010716159",
     "shelves": [
       "marketing"
     ]
@@ -1891,6 +2274,9 @@
     "id": "recommended-preface-to-the-second-brain",
     "title": "第二大腦",
     "subtitle": "創建專屬數據資料庫，提升個人發展，傳承數位遺產",
+    "author": "涂子沛",
+    "publisher": "三采",
+    "publisherSource": "https://www.books.com.tw/products/0010963386",
     "shelves": [
       "reading",
       "ai-tech"
@@ -1901,6 +2287,8 @@
     "title": "我們用「假設」創造世界",
     "subtitle": "日本千萬暢銷書鬼才佐渡島庸平，一再化不可能為可能的奇蹟法則",
     "author": "佐渡島庸平",
+    "publisher": "核果文化",
+    "publisherSource": "https://www.taaze.tw/rwd_searchResult.html?keyType%5B%5D=0&keyword%5B%5D=%E4%BD%90%E6%B8%A1%E5%B3%B6%E5%BA%B8%E5%B9%B3",
     "shelves": [
       "business",
       "writing"
@@ -1909,6 +2297,9 @@
   {
     "id": "recommended-preface-to-wechat-legend-zhang",
     "title": "微信傳奇張小龍",
+    "author": "劉志則",
+    "publisher": "大是文化",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "business"
@@ -1918,6 +2309,8 @@
     "id": "recommended-preface-to-when-is-a",
     "title": "什麼時候是好時候",
     "author": "丹尼爾・品克",
+    "publisher": "大塊文化",
+    "publisherSource": "post",
     "shelves": [
       "growth"
     ]
@@ -1926,6 +2319,8 @@
     "id": "recommended-preface-to-why-top-notch-executives",
     "title": "為什麼一流主管都用跨頁週間行事曆",
     "author": "田島弓子",
+    "publisher": "采實文化",
+    "publisherSource": "post",
     "shelves": [
       "leadership",
       "career"
@@ -1935,6 +2330,9 @@
     "id": "recommended-sequence-for-the-misunderstanding-of",
     "title": "平均數的誤解",
     "subtitle": "正確的計算，卻帶來錯誤決策！商業人士如何解讀數據",
+    "author": "伊恩．雪帕德",
+    "publisher": "任性出版",
+    "publisherSource": "https://www.taaze.tw/products/11101027770.html",
     "shelves": [
       "marketing",
       "business"
@@ -1944,6 +2342,8 @@
     "id": "recommended-sequence-for-traffic-pool-to",
     "title": "流量池",
     "author": "楊飛",
+    "publisher": "采實文化",
+    "publisherSource": "https://www.taaze.tw/products/14100039170.html",
     "shelves": [
       "marketing"
     ]
@@ -1952,6 +2352,8 @@
     "id": "recommended-sequence-of-deep-work-deep-work-self-improvement",
     "title": "Deep Work 深度工作力",
     "author": "卡爾・紐波特",
+    "publisher": "時報出版",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014941495564/",
     "shelves": [
       "growth",
       "career"
@@ -1962,6 +2364,8 @@
     "id": "recommended-sequence-of-ig-player-success",
     "title": "IG玩家成功術",
     "author": "亨利．凱洛",
+    "publisher": "積木文化",
+    "publisherSource": "post",
     "shelves": [
       "marketing"
     ]
@@ -1971,6 +2375,8 @@
     "title": "逆分工",
     "subtitle": "AI 時代的生產力革命",
     "author": "林之晨、蔡祈岩",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "startup"
@@ -1980,6 +2386,7 @@
   {
     "id": "sales-no-longer-rely-on-luck",
     "title": "The Model",
+    "author": "福田康隆",
     "shelves": [
       "business",
       "marketing"
@@ -1989,6 +2396,9 @@
     "id": "scrum-ai-multiplier-book-review",
     "title": "SCRUM",
     "subtitle": "用一半的時間做超過兩倍的事（AI應用增訂版）",
+    "author": "傑夫．薩瑟蘭、J.J.薩瑟蘭",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.tenlong.com.tw/products/9786264700269",
     "shelves": [
       "leadership",
       "ai-tech"
@@ -1999,7 +2409,9 @@
     "id": "self-created-thinking-life-is-an-eternal",
     "title": "自創思維",
     "subtitle": "人生是永遠的測試版，瞬息萬變世界的新工作",
-    "author": "雷德．霍夫曼",
+    "author": "雷德．霍夫曼、班．卡斯諾查",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.managertoday.com.tw/books/view/59392",
     "shelves": [
       "career",
       "startup"
@@ -2009,6 +2421,9 @@
     "id": "self-discipline-dedication-and-good-communication-skills",
     "title": "零工經濟來了",
     "subtitle": "搶破頭的MBA創新課，教你勇敢挑戰多重所得、多職身分的多角化人生",
+    "author": "黛安．穆卡伊",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "startup"
@@ -2017,6 +2432,7 @@
   {
     "id": "self-home-entrepreneurship-bible-teaches-you-to",
     "title": "自宅創業聖經",
+    "author": "佐藤傳",
     "shelves": [
       "startup"
     ]
@@ -2025,6 +2441,8 @@
     "id": "selling-trust-not-products",
     "title": "頂尖銷售的底層思維",
     "author": "范永銀",
+    "publisher": "天下文化",
+    "publisherSource": "https://www.businessweekly.com.tw/management/blog/3021332",
     "shelves": [
       "career",
       "marketing"
@@ -2035,6 +2453,8 @@
     "title": "被操控的美味密碼",
     "subtitle": "味覺、感官、情緒與消費心理，揭開食物讓人著迷的祕密",
     "author": "克里斯．盧克赫斯特",
+    "publisher": "格致文化",
+    "publisherSource": "post",
     "shelves": [
       "humanities",
       "marketing"
@@ -2045,6 +2465,8 @@
     "title": "矽谷最夯・產品專案管理全書",
     "subtitle": "專案管理大師教你用可實踐的流程打造人人都喜歡的產品",
     "author": "馬蒂．凱根",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.businessweekly.com.tw/management/blog/25997",
     "shelves": [
       "business",
       "career"
@@ -2055,6 +2477,8 @@
     "title": "簡單思考",
     "subtitle": "LINE前任CEO首度公開網路時代成功術",
     "author": "森川亮",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "career"
@@ -2065,6 +2489,8 @@
     "title": "聰明的ETF投資法",
     "subtitle": "不懂財報沒關係，運用有效投資存下退休金",
     "author": "雨果",
+    "publisher": "幸福文化",
+    "publisherSource": "https://readmoo.com/search/keyword?q=聰明的ETF投資法",
     "shelves": [
       "business"
     ]
@@ -2082,6 +2508,8 @@
     "id": "social-science-research-writing-tsai",
     "title": "社會科學研究與論文寫作",
     "author": "蔡今中",
+    "publisher": "高等教育",
+    "publisherSource": "https://www.edubook.com.tw/tw/book.aspx?no=2011&bno=618",
     "shelves": [
       "writing",
       "reading"
@@ -2093,6 +2521,8 @@
     "title": "小說課之王",
     "subtitle": "折磨讀者的祕密",
     "author": "許榮哲",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/book/210133782000101",
     "shelves": [
       "writing"
     ]
@@ -2101,6 +2531,8 @@
     "id": "startup-of-you-book-review",
     "title": "人生是永遠的測試版",
     "author": "雷德．霍夫曼、Ben Casnocha",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "startup"
@@ -2110,6 +2542,8 @@
     "id": "stop-blindly-pursuing-traffic-the-secret",
     "title": "小電商賺大錢",
     "author": "李子建",
+    "publisher": "商周出版",
+    "publisherSource": "https://readmoo.com/search/keyword?q=小電商賺大錢",
     "shelves": [
       "startup",
       "marketing"
@@ -2119,6 +2553,8 @@
     "id": "sun-yun-suan-biography",
     "title": "孫運璿傳",
     "author": "楊艾俐",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "humanities",
       "leadership"
@@ -2129,6 +2565,8 @@
     "title": "超速寫作",
     "subtitle": "30秒寫出攻心關鍵句，零基礎也能成為文案行銷高手",
     "author": "呂白",
+    "publisher": "遠流",
+    "publisherSource": "https://readmoo.com/book/210149304000101",
     "shelves": [
       "writing",
       "marketing"
@@ -2138,6 +2576,8 @@
     "id": "superagency-direction-over-answers",
     "title": "超級代理效應",
     "author": "雷德．霍夫曼、葛雷格．比托",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://cna.com.tw/proj_goodbook/lifestyle/4512",
     "shelves": [
       "ai-tech"
     ]
@@ -2146,6 +2586,8 @@
     "id": "techniques-for-getting-on-stage-master",
     "title": "上台的技術",
     "author": "王永福",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100726551",
     "shelves": [
       "career"
     ]
@@ -2154,6 +2596,9 @@
     "id": "test-tools-21-thinking-tools-to-effectively",
     "title": "考具",
     "subtitle": "有效掌握企劃、發想的21個思考工具",
+    "author": "加藤昌治",
+    "publisher": "商周出版",
+    "publisherSource": "https://www.bnext.com.tw/article/5830/BN-ARTICLE-5830",
     "shelves": [
       "writing",
       "growth"
@@ -2173,6 +2618,8 @@
     "title": "最棒的一年",
     "subtitle": "5個步驟，100%實現目標，讓計畫不再是空話",
     "author": "麥可．海亞特",
+    "publisher": "遠流",
+    "publisherSource": "https://readmoo.com/book/210101583000101",
     "shelves": [
       "growth"
     ]
@@ -2182,6 +2629,8 @@
     "title": "成功最關鍵的事",
     "subtitle": "管控「不如預期」",
     "author": "DaiGo",
+    "publisher": "采實文化",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/成功最關鍵的事管控不如預期",
     "shelves": [
       "growth"
     ]
@@ -2190,7 +2639,9 @@
     "id": "the-prophet-gibran-reading-guide",
     "title": "先知",
     "subtitle": "全解讀本",
-    "author": "咖啡因",
+    "author": "紀伯倫",
+    "publisher": "布克文化",
+    "publisherSource": "https://www.books.com.tw/products/0011035832",
     "shelves": [
       "humanities",
       "growth"
@@ -2199,6 +2650,9 @@
   {
     "id": "the-soul-of-money-post-reading-experiment",
     "title": "金錢的靈魂",
+    "author": "琳恩．崔斯特",
+    "publisher": "自由之丘",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100800402",
     "shelves": [
       "growth",
       "humanities"
@@ -2208,6 +2662,8 @@
     "id": "the-story-of-life-is-the",
     "title": "請開始說你的故事",
     "author": "飛蛾組織五位核心講師",
+    "publisher": "大田出版",
+    "publisherSource": "https://www.taaze.tw/products/11101058846.html",
     "shelves": [
       "writing",
       "career"
@@ -2218,6 +2674,8 @@
     "id": "the-systems-leader-review",
     "title": "系統領導",
     "author": "羅伯．西格爾",
+    "publisher": "天下文化",
+    "publisherSource": "https://readmoo.com/search/keyword?q=系統領導",
     "shelves": [
       "leadership",
       "startup"
@@ -2229,6 +2687,8 @@
     "title": "我們辦公室沒有人！",
     "subtitle": "管理大解放，自由工作團隊如何創造更高績效",
     "author": "權自強",
+    "publisher": "PCuSER電腦人文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014941329692/",
     "shelves": [
       "leadership"
     ]
@@ -2237,6 +2697,8 @@
     "id": "think-like-amazon-digital-growth",
     "title": "亞馬遜數位成長思維",
     "author": "約翰・羅斯曼",
+    "publisher": "商業周刊",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/亞馬遜數位成長思維",
     "shelves": [
       "business",
       "leadership"
@@ -2245,6 +2707,9 @@
   {
     "id": "thoughts-and-challenges-of-starting-a",
     "title": "一人公司起步的思維與挑戰",
+    "author": "保羅．賈維斯",
+    "publisher": "遠流",
+    "publisherSource": "https://readmoo.com/book/210127590000101",
     "shelves": [
       "startup"
     ]
@@ -2253,6 +2718,8 @@
     "id": "three-minute-logic",
     "title": "三分鐘邏輯課",
     "author": "蔣巍巍",
+    "publisher": "有光文化",
+    "publisherSource": "https://readmoo.com/search/keyword?q=三分鐘邏輯課",
     "shelves": [
       "growth",
       "ai-tech"
@@ -2263,6 +2730,8 @@
     "id": "three-things-learning-to-sales-with",
     "title": "跟華爾街之狼學銷售",
     "author": "喬登．貝爾福",
+    "publisher": "大塊文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014960446509/",
     "shelves": [
       "career",
       "marketing"
@@ -2272,6 +2741,8 @@
     "id": "transformation-principles-book-review",
     "title": "頂尖投資人眼中的未來好公司",
     "author": "賀曼特．塔涅賈、凱文．曼尼",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "startup"
@@ -2291,6 +2762,8 @@
     "title": "用AI打造素人影響力",
     "subtitle": "圖解商業定位、內容策略與AI應用的24堂實戰課",
     "author": "Penny",
+    "publisher": "布克文化",
+    "publisherSource": "https://www.books.com.tw/products/0011021616",
     "shelves": [
       "marketing",
       "ai-tech"
@@ -2301,6 +2774,8 @@
     "title": "內在原力",
     "subtitle": "9個設定，活出最好的人生版本",
     "author": "愛瑞克",
+    "publisher": "新樂園",
+    "publisherSource": "https://readmoo.com/search/keyword?q=內在原力 愛瑞克",
     "shelves": [
       "growth"
     ]
@@ -2308,6 +2783,9 @@
   {
     "id": "vesta-cocoon-diary-dear-john",
     "title": "親愛的約翰",
+    "author": "權自強",
+    "publisher": "利奇佳",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2017830174250/",
     "shelves": [
       "humanities"
     ]
@@ -2317,6 +2795,8 @@
     "title": "為自己工作的九個步驟",
     "subtitle": "未來職場出路計畫",
     "author": "凱利．歐柏布納",
+    "publisher": "橡實文化",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/為自己工作的九個步驟",
     "shelves": [
       "career",
       "startup"
@@ -2327,6 +2807,8 @@
     "title": "駭客思維",
     "subtitle": "抓出生活中的不合理，優化你的人生",
     "author": "小約瑟夫．雷格爾",
+    "publisher": "究竟",
+    "publisherSource": "https://readmoo.com/book/210185754000101",
     "shelves": [
       "growth"
     ]
@@ -2344,6 +2826,8 @@
     "title": "高層次閱讀與思考",
     "subtitle": "建中名師親授，克服閱讀萬字長文的障礙，快速抓到重點，學會了比補習更有效",
     "author": "黃春木",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2010190049763/",
     "shelves": [
       "reading"
     ],
@@ -2354,6 +2838,8 @@
     "title": "一流的人，都懂得如何做選擇",
     "subtitle": "精準選出「成功率較高的選項」",
     "author": "土井英司",
+    "publisher": "幸福文化",
+    "publisherSource": "post",
     "shelves": [
       "growth"
     ]
@@ -2363,6 +2849,8 @@
     "title": "高影響力的美感文案學",
     "subtitle": "教你FB、IG、YouTube、LINE上寫出品味變現金的18個精準技巧",
     "author": "黃思齊",
+    "publisher": "一心文化",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100940047",
     "shelves": [
       "writing",
       "marketing"
@@ -2373,6 +2861,8 @@
     "title": "超業筆記",
     "subtitle": "銷售力，就是你的免疫力──鄭立德的銷售八講",
     "author": "鄭立德",
+    "publisher": "布克文化",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/超業筆記",
     "shelves": [
       "career",
       "marketing"
@@ -2383,6 +2873,8 @@
     "title": "場景行銷模式",
     "subtitle": "在無限媒體時代，突破雜訊，超越演算法，打造自動獲利的顧客旅程",
     "author": "馬修．史威茲",
+    "publisher": "天下雜誌",
+    "publisherSource": "https://readmoo.com/book/210178653000101",
     "shelves": [
       "marketing"
     ]
@@ -2392,6 +2884,8 @@
     "title": "強勢品牌成長學",
     "subtitle": "從行為經濟學解盲消費心理，關鍵六步驟打造顧客首選品牌",
     "author": "王直上",
+    "publisher": "遠流",
+    "publisherSource": "post",
     "shelves": [
       "marketing"
     ]
@@ -2400,6 +2894,9 @@
     "id": "vista-cocoon-diary-thinking-and-organizing",
     "title": "思考整理學",
     "subtitle": "最多東大生、京大生讀過的一本書！",
+    "author": "外山滋比古",
+    "publisher": "究竟",
+    "publisherSource": "https://readmoo.com/search/keyword?q=思考整理學",
     "shelves": [
       "growth",
       "reading"
@@ -2409,6 +2906,9 @@
     "id": "vista-reading-club-introduction-to-traffic",
     "title": "流量變現筆記",
     "subtitle": "超級個人IP時代 IG 抖音 增粉的52個練習",
+    "author": "冒牌生",
+    "publisher": "布克文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014960444185/",
     "shelves": [
       "marketing"
     ]
@@ -2418,6 +2918,8 @@
     "title": "離開公司，我過得還不錯",
     "subtitle": "成為自由工作者的理想生活提案",
     "author": "劉揚銘",
+    "publisher": "時報出版",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/離開公司，我過得還不錯",
     "shelves": [
       "career",
       "startup"
@@ -2427,6 +2929,8 @@
     "id": "want-to-build-a-personal-brand",
     "title": "不改變就無法生存",
     "author": "西野亮廣",
+    "publisher": "春天出版",
+    "publisherSource": "https://share.readmoo.com/book/858063/review/",
     "shelves": [
       "marketing",
       "startup"
@@ -2437,6 +2941,8 @@
     "title": "老後財富管理必修課",
     "subtitle": "養老、防詐、遺產規劃，橘子姐教你從法律面保護自己與家人",
     "author": "張麗瑱、王冠瑋",
+    "publisher": "台灣東販",
+    "publisherSource": "post",
     "shelves": [
       "business",
       "humanities"
@@ -2445,6 +2951,9 @@
   {
     "id": "wenjies-introduction-to-the-era-of",
     "title": "體驗經濟時代",
+    "author": "約瑟夫．派恩、詹姆斯．吉爾摩",
+    "publisher": "經濟新潮社",
+    "publisherSource": "https://www.taaze.tw/products/11101022263.html",
     "shelves": [
       "business",
       "marketing"
@@ -2454,6 +2963,8 @@
     "id": "what-time-investment-method-to-increase",
     "title": "年收入增加10倍的時間投資法",
     "author": "勝間和代",
+    "publisher": "晨星",
+    "publisherSource": "https://www.taaze.tw/usedList.html?oid=11100174067",
     "shelves": [
       "growth"
     ]
@@ -2463,6 +2974,8 @@
     "title": "為什麼粉絲都不理我？",
     "subtitle": "不花廣告費的內容行銷實戰手冊",
     "author": "丹・諾理斯",
+    "publisher": "商周出版",
+    "publisherSource": "post",
     "shelves": [
       "marketing",
       "writing"
@@ -2472,6 +2985,9 @@
     "id": "why-customers-will-pay-good-professionalism",
     "title": "為什麼客戶會買單",
     "subtitle": "好的專業不用賣！讓顧客自己捧錢上門的7個秘密",
+    "author": "湯姆．麥瑪欽、道格．弗萊徹",
+    "publisher": "商周出版",
+    "publisherSource": "https://readmoo.com/search/keyword?q=為什麼客戶會買單",
     "shelves": [
       "marketing",
       "career"
@@ -2481,6 +2997,8 @@
     "id": "why-do-proposal-masters-use-triangles",
     "title": "為什麼提案高手都用三角形筆記？",
     "author": "高橋晉平",
+    "publisher": "大樂文化",
+    "publisherSource": "https://www.kingstone.com.tw/basic/2014941572005/",
     "shelves": [
       "career",
       "writing"
@@ -2490,6 +3008,8 @@
     "id": "why-greatness-cannot-be-planned-review",
     "title": "為什麼偉大不能被計畫",
     "author": "肯尼斯．史丹利、喬爾．雷曼",
+    "publisher": "經濟新潮社",
+    "publisherSource": "post",
     "shelves": [
       "growth",
       "ai-tech"
@@ -2500,6 +3020,8 @@
     "id": "work-reorganized-book-review",
     "title": "工作大重組",
     "author": "萊恩．羅斯蘭斯基、阿尼許．拉曼",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
     "shelves": [
       "ai-tech",
       "career"
@@ -2510,6 +3032,8 @@
     "id": "workplace-iceberg-stop-inner-drain",
     "title": "透視職場冰山",
     "author": "李崇義",
+    "publisher": "天下文化",
+    "publisherSource": "post",
     "shelves": [
       "career",
       "growth"
@@ -2520,6 +3044,8 @@
     "title": "你可以不只是上班族",
     "subtitle": "斜槓創業，複業多賺多自由的27天行動計畫",
     "author": "克里斯．古利博",
+    "publisher": "大塊文化",
+    "publisherSource": "post",
     "shelves": [
       "startup",
       "career"
@@ -2529,6 +3055,8 @@
     "id": "you-just-look-hardworking-book-review",
     "title": "你只是看起來很努力",
     "author": "李尚龍",
+    "publisher": "春天出版",
+    "publisherSource": "https://www.kingstone.com.tw/search/key/你只是看起來很努力",
     "shelves": [
       "growth",
       "career"
@@ -2538,6 +3066,8 @@
     "id": "youll-understand-at-a-glance-from",
     "title": "一看就懂！從NG到OK！制霸職場的簡報・資料表達術",
     "author": "天野暢子",
+    "publisher": "商周出版",
+    "publisherSource": "https://readmoo.com/book/210113531000101",
     "shelves": [
       "career",
       "writing"

@@ -22,7 +22,7 @@
 - 『**思わず買いすぎてしまう77のコピー術**』（繁体字版：《逼人買到剁手指的77個文案促購技巧》）｜川上徹也<br>
   コピーライティングは精神の旅。実用的な技で思わず買いたくなる文章を書く<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/recommended-preface-to-77-copywriting-tips)
-- 『**考具：企画と発想のための21の思考ツール**』（繁体字版：《考具》）<br>
+- 『**考具：企画と発想のための21の思考ツール**』（繁体字版：《考具》）｜加藤昌治<br>
   メモ、九マス、マインドマップなどの思考道具で、企画とアイデアを生み続ける<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/test-tools-21-thinking-tools-to-effectively)
 - 『**新メディア業界のライティングと拡散108の技**』（繁体字版：《新媒體行業寫作與推廣108招》）｜陳志紅<br>
@@ -76,7 +76,7 @@
 - 『**ひと目でわかる！NGからOKへ 職場を制するプレゼン・資料術**』（繁体字版：《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》）｜天野暢子<br>
   終わりから逆算し、プレゼンの目的と結論を先に決めてから作り始める<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/youll-understand-at-a-glance-from)
-- 『**一度聞けばわかる要点の伝え方**』（繁体字版：《一聽就懂的重點表達術》）<br>
+- 『**一度聞けばわかる要点の伝え方**』（繁体字版：《一聽就懂的重點表達術》）｜木暮太一<br>
   わかりやすい公式で説明力を鍛え、聞き手が一度で理解して行動できるようにする<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/key-expression-techniques-that-are-easy)
 - 『**ものぐさ図解プレゼン術**』（繁体字版：《懶人圖解簡報術》）｜林長揚<br>
@@ -94,7 +94,7 @@
 - 『**今日はもう書いた？**』（繁体字版：《你今天寫了沒？》）｜キム・ミンシク<br>
   自己紹介を広告のように書き、SNSを通じて世界に自分を知ってもらう<br>
   [Vista Cheng・抜き書き（2018）](https://www.vista.tw/ja/blog/have-you-written-today-book-excerpt-1)
-- 『**週末の大衆食堂で学ぶ脚本講座**』（繁体字版：《週末熱炒店的編劇課》）<br>
+- 『**週末の大衆食堂で学ぶ脚本講座**』（繁体字版：《週末熱炒店的編劇課》）｜東默農<br>
   脚本未経験の初心者のために知識の呪いを解き、入門から業界入りまで導く<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/reading-experience-of-screenwriting-class-at)
 - 『**陳日新のストーリーテリング・マーケティング**』（繁体字版：《陳日新說故事行銷》）｜陳日新<br>
@@ -106,7 +106,7 @@
 - 『**コンテンツマーケティングの王道**』（繁体字版：《內容行銷的王道》）<br>
   コンテンツの力を活かし、コンテンツ制作の考え方とプロセスを体系的に学ぶ<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of)
-- 『**コンテンツの力**』（繁体字版：《內容的力量》）<br>
+- 『**コンテンツの力**』（繁体字版：《內容的力量》）｜宗像淳<br>
   ターゲット設定からペルソナまで、コンテンツ制作の前に欠かせない消費者インサイトを整理<br>
   [Vista Cheng・読書会レポート（2018）](https://www.vista.tw/ja/blog/a-brief-discussion-on-consumer-insights)
 

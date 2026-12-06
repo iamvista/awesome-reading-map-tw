@@ -47,6 +47,9 @@ The map started with the book reviews Vista Cheng has written over the years on 
 ## Full lists
 
 - [Book Index](BOOKS.md): every book on the map
+- [Index by Author](AUTHORS.md): browse the books by author
+- [Index by Publisher](PUBLISHERS.md): browse the books by Taiwanese publisher
+- [New Book Announcements](NEW-BOOKS.md): new titles and events submitted by publishers, kept apart from reader recommendations
 - [Essays on Reading](ON-READING.md): how to read, take notes and run a book club
 - [Contributors](CONTRIBUTORS.md): the reviews from each contributor
 
@@ -57,6 +60,7 @@ We hope this map becomes a shared bookshelf. You can:
 - **Recommend a good book**: no long review needed, just the title and a sentence or two on why. [Recommend it with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml).
 - **Share your book review**: if you have published a review on a blog, Vocus, Medium or a newsletter, [submit the link with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml).
 - **Authors introducing their own books**: authors are welcome to share reviews of other good books; your own books will be listed on your contributor page and marked as your work.
+- **Publishers sharing new books**: new titles and author events are welcome on the [announcement board](NEW-BOOKS.md); see [For Publishers](FOR-PUBLISHERS.md).
 
 No GitHub account? You can also send it through the [vista.tw contact form](https://www.vista.tw/contact). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
 

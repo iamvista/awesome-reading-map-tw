@@ -13,7 +13,7 @@
 - ***Open to Work*** (《工作大重組》) · Ryan Roslansky, Aneesh Raman ⭐<br>
   Once AI takes over tasks, see clearly which of your values remain irreplaceable<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/work-reorganized-book-review)
-- ***SCRUM: Do Twice the Work in Half the Time (Expanded AI Edition)*** (《SCRUM》) ⭐<br>
+- ***SCRUM: Do Twice the Work in Half the Time (Expanded AI Edition)*** (《SCRUM》) · Jeff Sutherland, J.J. Sutherland ⭐<br>
   Combine agile management with AI so even a one-person company can boost output with Scrum<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/scrum-ai-multiplier-book-review)
 - ***How AI Changes Your Customers: The Marketing Guide to Humanity's Next Chapter*** (《AI 改變了你的客戶》) · Mark W. Schaefer ⭐<br>
@@ -49,7 +49,7 @@
 - ***New Business Opportunities Under Intelligence Inflation*** (《智慧通膨下的新商機》) · Sega Cheng<br>
   When AI makes intelligence cheap, where are the new moats for individuals and industries?<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/intelligence-inflation-book-review)
-- ***The Next 1,000 Days: How Much of Your Effort Will Still Count in the AI Era?*** (《未來 1000天》)<br>
+- ***The Next 1,000 Days: How Much of Your Effort Will Still Count in the AI Era?*** (《未來 1000天》) · Luo Zhenyu<br>
   AI is changing not just our jobs but also our patience and judgment<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/future-1000-days-who-we-become)
 - ***AI Search in Practice: SEO, AEO and GEO*** (《AI 全域搜尋實戰》) · Harris<br>
@@ -79,16 +79,16 @@
 - ***The Discipline of Turning Expertise into Income*** (《專業變現的修練》) · Mineki Kokubun<br>
   Deepen professional insight in the AI era and find an irreplaceable edge by combining expertise with technology<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-the-practice-of-professional)
-- ***The Second Brain: Building a Personal Database for Growth and a Digital Legacy*** (《第二大腦》)<br>
+- ***The Second Brain: Building a Personal Database for Growth and a Digital Legacy*** (《第二大腦》) · Tu Zipei<br>
   Build a knowledge management system and use a second brain for lifelong learning in the AI era<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/recommended-preface-to-the-second-brain)
 - ***Machines, Platforms, Crowds: How to Steer Our Digital Future*** (《機器、平台、群眾》) · Andrew McAfee, Erik Brynjolfsson<br>
   Three keywords, machines, platforms and crowds, that explain where the digital revolution is heading<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-machines-platforms-crowds-how)
-- ***Apple vs. Google: The Fight of the Century*** (《Apple vs. Google 世紀大格鬥》)<br>
+- ***Apple vs. Google: The Fight of the Century*** (《Apple vs. Google 世紀大格鬥》) · Fred Vogelstein<br>
   How two tech giants compete and quietly reshape our daily lives and future<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/apple-vs-google-fight-of-the-century-recommended-preface)
-- ***Digital Complications: Is Google Making Us Stupid?*** (《數位併發症》)<br>
+- ***Digital Complications: Is Google Making Us Stupid?*** (《數位併發症》) · Mark Bauerlein<br>
   Reflects on heads-down smartphone culture and examines how technology quietly shapes our daily habits<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/digital-complications-is-google-making-us)
 - ***Amazon 2022: Bezos's Strategic Blueprint for Conquering the World*** (《亞馬遜2022》) · Michiaki Tanaka<br>
@@ -97,7 +97,7 @@
 - ***Key Thinking on Big Data (Expanded Edition)*** (《大數據的關鍵思考》) · Che Pinjue<br>
   A people-first view of big data, using data to solve real problems at work and in life<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-key-thoughts-on), [Vista Cheng・Review (2015)](https://www.vista.tw/en/blog/key-thoughts-on-big-data-action)
-- ***WeChat Legend Zhang Xiaolong*** (《微信傳奇張小龍》)<br>
+- ***WeChat Legend Zhang Xiaolong*** (《微信傳奇張小龍》) · Liu Zhize<br>
   Lessons in minimalism and refining user experience from the journey of WeChat's creator<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-wechat-legend-zhang)
 - ***IT Knowledge Is Your Competitive Edge*** (《IT知識，就是你的競爭力》) · GLOBIS<br>

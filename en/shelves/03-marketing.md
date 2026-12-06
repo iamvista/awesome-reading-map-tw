@@ -13,7 +13,7 @@
 - ***Click Here*** (《點擊成長》) · Alex Schultz ⭐<br>
   Tools change but principles last; learn to judge new digital marketing tactics with sound principles<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/click-here-meta-marketing-principles)
-- ***Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand*** (《暢玩一人公司》) · Paul Jarvis ⭐<br>
+- ***Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand*** (《暢玩一人公司》) · Yu Wei-chang ⭐<br>
   Interest-driven, a one-person company that doesn't chase growth and supports your ideal way of working<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-playing-one-man-company-use)
 - ***The Hidden Code of Flavor: Taste, Senses, Emotion and Consumer Psychology*** (《被操控的美味密碼》) · Chris Lukehurst<br>
@@ -28,7 +28,7 @@
 - ***The Underlying Mindset of Top Salespeople*** (《頂尖銷售的底層思維》) · Fan Yongyin<br>
   Why customers buy from you in the AI era: trust that makes them feel only you will do<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/selling-trust-not-products)
-- ***Influencer Marketing in Practice for Marketers*** (《行銷人不可不懂的網紅行銷實戰學》)<br>
+- ***Influencer Marketing in Practice for Marketers*** (《行銷人不可不懂的網紅行銷實戰學》) · Gordon Glenister<br>
   Finding the right person matters more than finding a famous one; a practical influencer marketing guide<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/influencer-marketing-practical-guide-review)
 - ***Small E-commerce, Big Money*** (《小電商賺大錢》) · Li Tzu-chien<br>
@@ -37,10 +37,10 @@
 - ***77 Copywriting Techniques That Make People Buy*** (《逼人買到剁手指的77個文案促購技巧》) · Tetsuya Kawakami<br>
   Copywriting is a spiritual journey, with practical techniques for writing words that make people want to buy<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/recommended-preface-to-77-copywriting-tips)
-- ***Knowledge Compounding: Monetizing Content and Building an Expert Personal Brand*** (《知識複利》)<br>
+- ***Knowledge Compounding: Monetizing Content and Building an Expert Personal Brand*** (《知識複利》) · Ho Tse-wen, Kao Yung-chi<br>
   Build an expert personal brand by producing effective output and systematically accumulating content and knowledge<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-knowledge-compound-interest-strategies)
-- ***The Model*** (《The Model》)<br>
+- ***The Model*** (《The Model》) · Yasutaka Fukuda<br>
   Breaks down Japan's B2B sales division of labor and growth process so results don't depend on luck<br>
   [Vista Cheng・Book club notes (2025)](https://www.vista.tw/en/blog/sales-no-longer-rely-on-luck)
 - ***The Traffic Pool*** (《流量池》) · Yang Fei<br>
@@ -61,13 +61,13 @@
 - ***108 Writing and Promotion Tips for New Media*** (《新媒體行業寫作與推廣108招》) · Chen Zhihong<br>
   Use writing to build a presence in new media and a personal brand, starting with understanding the industry<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-108-tips-for-writing)
-- ***Notes on Monetizing Traffic: 52 Exercises for Growing a Following on IG and Douyin*** (《流量變現筆記》)<br>
+- ***Notes on Monetizing Traffic: 52 Exercises for Growing a Following on IG and Douyin*** (《流量變現筆記》) · Maopaisheng<br>
   Fifty-two exercises for positioning your brand, creating content and engaging with followers<br>
   [Vista Cheng・Book club notes (2024)](https://www.vista.tw/en/blog/vista-reading-club-introduction-to-traffic)
 - ***Turning Ads into Revenue*** (《廣告變現》) · Drew Eric Whitman<br>
   A handy desk reference for digital marketers that explains through psychology why ads work<br>
   [Vista Cheng・Foreword (2024)](https://www.vista.tw/en/blog/advertising-monetization-recommended-preface-an-engaging)
-- ***The Misunderstanding of Averages: Right Calculations, Wrong Decisions*** (《平均數的誤解》)<br>
+- ***The Misunderstanding of Averages: Right Calculations, Wrong Decisions*** (《平均數的誤解》) · Ian Shepherd<br>
   Read data with insight so your marketing avoids the trap of averages<br>
   [Vista Cheng・Foreword (2024)](https://www.vista.tw/en/blog/recommended-sequence-for-the-misunderstanding-of)
 - ***Money-Making Words: 20 Copywriting Lessons from Writing Coach Elton*** (《鈔級文字》) · Lin Yu-tang<br>
@@ -76,7 +76,7 @@
 - ***Money-Making Writing Power*** (《鈔級文字力》) · Lin Yu-tang<br>
   Build the writing power that turns readers' attention and site traffic into actual orders<br>
   [Vista Cheng・Foreword (2022)](https://www.vista.tw/en/blog/recommended-preface-to-cash-level-literary-power)
-- ***Peak Experience: Spotting Hidden Needs and Shaping Customer Decisions at Key Moments*** (《峰值體驗》)<br>
+- ***Peak Experience: Spotting Hidden Needs and Shaping Customer Decisions at Key Moments*** (《峰值體驗》) · Wang Zhiqian, Zhu Haibei<br>
   Uncover the hidden needs customers can't articulate and influence their decisions at the moments that matter<br>
   [Vista Cheng・Review (2022)](https://www.vista.tw/en/blog/luoyang-zhigui)
 - ***The Small Group Effect: The Hidden Force Behind Massive User Growth*** (《小群效應》) · Xu Zhibin<br>
@@ -103,7 +103,7 @@
 - ***The Scenario Marketing Model*** (《場景行銷模式》) · Matthew Sweezey<br>
   Use scenarios to create seamless customer experiences and persuade consumers through media noise<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vista-cocoon-diary-scenario-marketing-model)
-- ***The Emotional Economy: Building Business Models Everyone Loves*** (《情緒經濟時代》)<br>
+- ***The Emotional Economy: Building Business Models Everyone Loves*** (《情緒經濟時代》) · Kyle MK<br>
   Design business models that move people by mastering five core emotions: joy, sorrow, anger, fear and disgust<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/i-read-the-emotional-economy-era)
 - ***Super Output! Turning the Information You Take In into Money*** (《Super Output！黃金輸出術》) · Makoto Naruke<br>
@@ -118,7 +118,7 @@
 - ***Instagram Success Secrets*** (《IG玩家成功術》) · Henry Carroll<br>
   Photography skills and account strategy for running an Instagram account with taste and followers<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-sequence-of-ig-player-success-1)
-- ***The Live Streaming Marketing Revolution*** (《直播行銷革命》)<br>
+- ***The Live Streaming Marketing Revolution*** (《直播行銷革命》) · Li Kecheng<br>
   From media to e-commerce, a systematic overview of how live streaming developed and its seven rules<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-live-broadcast-marketing)
 - ***Change or Perish*** (《不改變就無法生存》) · Akihiro Nishino<br>
@@ -151,7 +151,7 @@
 - ***Finding Your Ideal Clients: 16 Tips for Marketing Yourself and Never Running Out of Work*** (《找出理想客戶》)<br>
   Sixteen tips for independent workers to map out their business and find ideal clients<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-finding-your-ideal)
-- ***Why Customers Buy: Good Expertise Doesn't Need Selling*** (《為什麼客戶會買單》)<br>
+- ***Why Customers Buy: Good Expertise Doesn't Need Selling*** (《為什麼客戶會買單》) · Tom McMakin, Doug Fletcher<br>
   Professionals can drive more conversions by working from the customer's experience journey rather than selling<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/why-customers-will-pay-good-professionalism)
 - ***The Science of Allure: Capturing Attention in an Age of Distraction*** (《引誘科學》) · Ben Parr<br>
@@ -196,7 +196,7 @@
 - ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》)<br>
   Harness the power of content and learn the concepts and process of content production systematically<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-the-king-of)
-- ***The Power of Content*** (《內容的力量》)<br>
+- ***The Power of Content*** (《內容的力量》) · Jun Munakata<br>
   From target audiences to personas, the consumer insights to gather before producing any content<br>
   [Vista Cheng・Book club notes (2018)](https://www.vista.tw/en/blog/a-brief-discussion-on-consumer-insights)
 - ***Learning to Sell from the Wolf of Wall Street*** (《跟華爾街之狼學銷售》) · Jordan Belfort<br>
@@ -217,7 +217,7 @@
 - ***Antifragile*** (《反脆弱》) · Nassim Nicholas Taleb<br>
   Marketing seen through antifragility, so companies and individuals grow stronger through change<br>
   [Vista Cheng・Review (2013)](https://www.vista.tw/en/blog/marketing-is-an-organic-creature-looking)
-- ***The Experience Economy Era*** (《體驗經濟時代》)<br>
+- ***The Experience Economy Era*** (《體驗經濟時代》) · B. Joseph Pine II, James H. Gilmore<br>
   Escape price competition by moving from goods toward the economic value of services and experiences<br>
   [Vista Cheng・Book club notes (2013)](https://www.vista.tw/en/blog/wenjies-introduction-to-the-era-of)
 - ***Who Is Steering Your Choices?*** (《誰在操縱你的選擇》) · Sheena Iyengar<br>

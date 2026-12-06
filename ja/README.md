@@ -88,6 +88,9 @@
 ## 一覧
 
 - [書名索引](BOOKS.md)：日本語の書名順に並べた全書目
+- [著者別索引](AUTHORS.md)：著者ごとに本を探す
+- [出版社別索引](PUBLISHERS.md)：台湾の出版社ごとに本を探す
+- [新刊情報](NEW-BOOKS.md)：出版社から寄せられた新刊とイベント情報（読者のおすすめとは別扱い）
 - [読書についての記事](ON-READING.md)：読み方、ノートの取り方、読書会の進め方
 - [投稿者](CONTRIBUTORS.md)：投稿者ごとの感想一覧
 
@@ -98,6 +101,7 @@
 - **良書を推薦する**：長い感想は必要ありません。書名と一言二言の推薦理由だけで大丈夫です。[フォームから推薦する](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)
 - **読書感想を共有する**：ブログ、vocus（方格子）、Medium、ニュースレターなどで公開済みの感想を、[フォームから URL で投稿する](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)
 - **著者が自著を紹介する**：ほかの良書の感想もぜひ共有してください。ご自身の著作は投稿者ページに掲載し、本人の著作であることを明記します。
+- **出版社による新刊情報**：新刊や著者イベントは[新刊情報](NEW-BOOKS.md)のボードに掲載できます。ルールは[出版社の方へ](FOR-PUBLISHERS.md)をご覧ください。
 
 GitHub を使わない方は、[vista.tw のお問い合わせフォーム](https://www.vista.tw/contact)からお送りください。掲載基準と形式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 

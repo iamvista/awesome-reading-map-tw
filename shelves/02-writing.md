@@ -20,7 +20,7 @@
 - 《**逼人買到剁手指的77個文案促購技巧**》｜川上徹也<br>
   文案寫作是一段精神旅程，用實用技巧寫出讓人想買的文字<br>
   [Vista Cheng・推薦序（2025）](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips)
-- 《**考具**》：有效掌握企劃、發想的21個思考工具<br>
+- 《**考具**》：有效掌握企劃、發想的21個思考工具｜加藤昌治<br>
   用備忘錄、九宮格、心智圖等思考道具，持續激發企劃與創意<br>
   [Vista Cheng・推薦序（2025）](https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively)
 - 《**新媒體行業寫作與推廣108招**》：打造專業內容，成就企業品牌｜陳志紅<br>
@@ -74,7 +74,7 @@
 - 《**一看就懂！從NG到OK！制霸職場的簡報・資料表達術**》｜天野暢子<br>
   以終為始，先想清楚簡報的目的與結論再動手製作<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/youll-understand-at-a-glance-from)
-- 《**一聽就懂的重點表達術**》：不只秒懂，還能讓人自發行動的說明力<br>
+- 《**一聽就懂的重點表達術**》：不只秒懂，還能讓人自發行動的說明力｜木暮太一<br>
   用淺顯易懂的公式練習說明力，讓聽眾一聽就懂並採取行動<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/key-expression-techniques-that-are-easy)
 - 《**懶人圖解簡報術**》：把複雜知識變成一看就秒懂的圖解懶人包｜林長揚<br>
@@ -92,7 +92,7 @@
 - 《**你今天寫了沒？**》：寫出斜槓人生的深度練習法｜金敏植<br>
   把自我介紹寫得像廣告，讓世界從社群認識你<br>
   [Vista Cheng・書摘（2018）](https://www.vista.tw/blog/have-you-written-today-book-excerpt-1)
-- 《**週末熱炒店的編劇課**》<br>
+- 《**週末熱炒店的編劇課**》｜東默農<br>
   為零經驗的編劇初學者打破知識詛咒，從入門一路帶到入行<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at)
 - 《**陳日新說故事行銷**》｜陳日新<br>
@@ -104,7 +104,7 @@
 - 《**內容行銷的王道**》：感動人心，奪人眼球的網路行銷手法大公開<br>
   善用內容的力量，系統學習內容產製的觀念與流程<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
-- 《**內容的力量**》<br>
+- 《**內容的力量**》｜宗像淳<br>
   從目標受眾到人物誌，整理內容產製前必做的消費者洞察<br>
   [Vista Cheng・讀書會紀錄（2018）](https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights)
 

@@ -79,7 +79,7 @@
 - ***Seeing the Workplace Iceberg*** (《透視職場冰山》) · Lee Chung-yi<br>
   Four survival stances behind workplace burnout, and how to let go of the unfinished tasks replaying in your head<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/workplace-iceberg-stop-inner-drain)
-- ***The Next 1,000 Days: How Much of Your Effort Will Still Count in the AI Era?*** (《未來 1000天》)<br>
+- ***The Next 1,000 Days: How Much of Your Effort Will Still Count in the AI Era?*** (《未來 1000天》) · Luo Zhenyu<br>
   AI is changing not just our jobs but also our patience and judgment<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/future-1000-days-who-we-become)
 - ***The Book of Elon*** (《馬斯克寶典》) · Eric Jorgenson<br>
@@ -91,22 +91,22 @@
 - ***From Self-Discipline to Freedom*** (《自律到自由的本事》) · Liu Yiyou<br>
   Self-discipline is not austerity but multiplying self-management and value creation to earn freedom<br>
   [Vista Cheng・Talk / interview (2026)](https://www.vista.tw/en/blog/discipline-to-freedom-liu-yiyou)
-- ***Getting Rich, Illustrated*** (《圖解致富》)<br>
+- ***Getting Rich, Illustrated*** (《圖解致富》) · Chiu Yi-lin<br>
   Design a system that makes money on its own, and a life you would gladly live again, with one diagram<br>
   [Vista Cheng・Foreword (2026)](https://www.vista.tw/en/blog/illustrated-wealth-draw-your-first-map)
 - ***Spending Wisely*** (《花錢有道》) · Hao Hsu-lieh<br>
   Treat spending as a choice about value and learn to spend with understanding and good return<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/money-is-a-choice-not-a-math-problem)
-- ***The Prophet: A Complete Reading Guide*** (《先知》) · Caffeine<br>
+- ***The Prophet: A Complete Reading Guide*** (《先知》) · Kahlil Gibran<br>
   How century-old poetic wisdom speaks to life today, and how to read this book<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/the-prophet-gibran-reading-guide)
-- ***Breakthrough Thinking*** (《破局思維》)<br>
+- ***Breakthrough Thinking*** (《破局思維》) · Lai Sheng-kun<br>
   Read the situation, set up your moves and break out, in three stages<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/breaking-through-mindset-review)
 - ***Deliberate Intuition*** (《刻意直覺》) · Huang Le-jen<br>
   Intuition is not mysticism but a skill you can deliberately practice and use to support decisions<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/deliberate-intuition-review)
-- ***No One Can Steal Your Focus*** (《誰也偷不走你的專注力》)<br>
+- ***No One Can Steal Your Focus*** (《誰也偷不走你的專注力》) · Mark Tigchelaar, Oscar de Bos<br>
   Your focus isn't stolen, you hand it over; learn how to guard it<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/focus-book-review)
 - ***You Only Look Like You're Working Hard*** (《你只是看起來很努力》) · Li Shanglong<br>
@@ -121,16 +121,16 @@
 - ***Find Your Sweet Spot*** (《找到你的甜蜜點》) · Sam Richards<br>
   Find your own rhythm in life's hitting zone instead of measuring growth by other people's pace<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/find-your-sweet-spot)
-- ***Thinking Tools: 21 Tools for Planning and Ideation*** (《考具》)<br>
+- ***Thinking Tools: 21 Tools for Planning and Ideation*** (《考具》) · Masaharu Kato<br>
   Thinking tools such as memos, nine-grid charts and mind maps to keep planning and ideas flowing<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/test-tools-21-thinking-tools-to-effectively)
-- ***Focus on the 20%: Doing High-Density Work*** (《聚焦20%高密度工作力》)<br>
+- ***Focus on the 20%: Doing High-Density Work*** (《聚焦20%高密度工作力》) · Takeshi Furukawa<br>
   Drop perfectionism, pick the right work and set time limits to become a high-density worker<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/focus-20-high-density-work)
 - ***What Working Mothers Learn*** (《工作媽媽學會的事》) · Chiu Mei-chen<br>
   Motherhood, parenting and self-fulfillment intertwine in a working mother's notes to herself<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/not-sacrifice-but-fulfillment-to-every)
-- ***At Our Last Meeting, We Spoke Only of Joy*** (《最後一次相遇，我們只談喜悅》)<br>
+- ***At Our Last Meeting, We Spoke Only of Joy*** (《最後一次相遇，我們只談喜悅》) · Dalai Lama, Desmond Tutu<br>
   A gentle conversation between two elders about suffering, faith and death that ends in joy<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-the-last-time-we)
 - ***Write One Magic Sticky Note a Day and Most of Your Wishes Will Come True*** (《每天寫一張神可貼，九成願望都能實現！》) · Jin Sakashita<br>
@@ -145,16 +145,16 @@
 - ***20 Drawers of Creativity*** (《創意的20個抽屜》) · Kazunari Uchida<br>
   Organize your sources of inspiration into twenty drawers and turn information into innovative ideas<br>
   [Vista Cheng・Book club notes (2024)](https://www.vista.tw/en/blog/inspiration-unlocked-use-20-drawers-of)
-- ***Compound Thinking: Turning Small Changes into Big Transformations*** (《複利思維》)<br>
+- ***Compound Thinking: Turning Small Changes into Big Transformations*** (《複利思維》) · Wang Zhiyuan<br>
   Six kinds of compound thinking that turn small changes into getting a little smarter every day<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/compound-interest-thinking-make-small-changes)
-- ***The Simon Learning Method: How to Learn New Knowledge Fast*** (《西蒙學習法》)<br>
+- ***The Simon Learning Method: How to Learn New Knowledge Fast*** (《西蒙學習法》) · Yourong Fanglue<br>
   Break knowledge into chunks and master a new subject within six months<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/recommended-preface-to-simon-learning-method)
 - ***The Fly Effect*** (《蒼蠅效應》) · Eva van den Broek, Tim den Heijer<br>
   Put on behavioral science glasses and see the small things that sway everyday decisions<br>
   [Vista Cheng・Foreword (2023)](https://www.vista.tw/en/blog/recommended-preface-to-the-fly-effect)
-- ***Doodle! Change Your Life with Visual Templates*** (《塗鴉吧！用視覺模板翻轉人生》)<br>
+- ***Doodle! Change Your Life with Visual Templates*** (《塗鴉吧！用視覺模板翻轉人生》) · Chiu Yi-lin<br>
   Visual notes and image-plus-text communication that bring clarity to learning and work<br>
   [Vista Cheng・Foreword (2022)](https://www.vista.tw/en/blog/doodle-recommended-preface-of-use-visual)
 - ***The Money You Spend Comes Back to You: Starting the Money Spiral*** (《花掉的錢都會自己流回來》) · DaiGo<br>
@@ -175,7 +175,7 @@
 - ***Vista's Stay-at-Home Diary*** (《維斯塔繭居日記》)<br>
   Sorting your time into five types helps you see priorities clearly when making choices<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/diary-of-the-vesta-cocoon-reading)
-- ***The Art of Organizing Your Thinking*** (《思考整理學》)<br>
+- ***The Art of Organizing Your Thinking*** (《思考整理學》) · Shigehiko Toyama<br>
   Rethink how you think, starting from the contrast between glider people and airplane people<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vista-cocoon-diary-thinking-and-organizing)
 - ***Hacker Thinking: Spot What Doesn't Make Sense and Optimize Your Life*** (《駭客思維》) · Joseph M. Reagle Jr.<br>
@@ -217,7 +217,7 @@
 - ***The Game Begins in the Mind*** (《比賽，從心開始》) · Timothy Gallwey<br>
   Through the inner game of tennis, see why real practice is how you truly learn<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-competition-starts-from-1)
-- ***The Complete Book of Habits for an Ideal Life*** (《打造理想人生的習慣大全》)<br>
+- ***The Complete Book of Habits for an Ideal Life*** (《打造理想人生的習慣大全》) · Takeshi Furukawa<br>
   Start by building good habits and use a happiness formula to create your ideal life<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-a-complete-collection)
 - ***The Most Critical Thing for Success: Managing the Unexpected*** (《成功最關鍵的事》) · DaiGo<br>
@@ -241,7 +241,7 @@
 - ***When Is the Right Time?*** (《什麼時候是好時候》) · Daniel H. Pink<br>
   Set a life rhythm that balances fast and slow and choose the right time to act<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-when-is-a)
-- ***The Soul of Money*** (《金錢的靈魂》)<br>
+- ***The Soul of Money*** (《金錢的靈魂》) · Lynne Twist<br>
   A post-reading experiment with three thousand dollars that reveals the connections money creates as it flows<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/the-soul-of-money-post-reading-experiment)
 - ***How Do You Measure Your Life? The Most Important Lesson at Harvard Business School*** (《你要如何衡量你的人生？》) · Clayton M. Christensen, James Allworth, Karen Dillon<br>

@@ -38,16 +38,16 @@
 - 《**每天寫一張神可貼，九成願望都能實現！**》｜坂下仁<br>
   每天一張便利貼，用寫下、貼上與重新排列釐清自己想要什麼<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-write-a-magical-note)
-- 《**西蒙學習法**》：如何在短時間內快速學會新知識<br>
+- 《**西蒙學習法**》：如何在短時間內快速學會新知識｜友榮方略<br>
   用組塊拆解知識，在半年內掌握一門新學問<br>
   [Vista Cheng・推薦序（2023）](https://www.vista.tw/blog/recommended-preface-to-simon-learning-method)
-- 《**第二大腦**》：創建專屬數據資料庫，提升個人發展，傳承數位遺產<br>
+- 《**第二大腦**》：創建專屬數據資料庫，提升個人發展，傳承數位遺產｜涂子沛<br>
   建立知識管理體系，用第二大腦迎接 AI 時代的終身學習<br>
   [Vista Cheng・推薦序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-second-brain)
-- 《**塗鴉吧！用視覺模板翻轉人生**》：6種框架x4個步驟，學習、工作、時間管理全搞定<br>
+- 《**塗鴉吧！用視覺模板翻轉人生**》：6種框架x4個步驟，學習、工作、時間管理全搞定｜邱奕霖<br>
   用視覺筆記與圖文溝通，把學習和工作整理得更清楚<br>
   [Vista Cheng・推薦序（2022）](https://www.vista.tw/blog/doodle-recommended-preface-of-use-visual)
-- 《**思考整理學**》：最多東大生、京大生讀過的一本書！<br>
+- 《**思考整理學**》：最多東大生、京大生讀過的一本書！｜外山滋比古<br>
   從滑翔翼人與飛機人談起，重新整理自己的思考方式<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing)
 - 《**跟著考霸記筆記**》：教你在考試中通關的筆記學習法｜碓井孝介<br>
@@ -65,10 +65,10 @@
 - 《**辦到了日記**》：1天5分鐘，列「辦到了清單」，聚焦累積「小成就」為成功扎根｜永谷研一<br>
   每天五分鐘記錄辦到的小事，用小成就累積成長與自信<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-diary-of-making-it)
-- 《**拆解問題的技術**》：讓工作、學習、人生難事變簡單的30張思考圖表<br>
+- 《**拆解問題的技術**》：讓工作、學習、人生難事變簡單的30張思考圖表｜趙胤丞<br>
   用30張思考圖表拆解問題，提升職場的分析與解題力<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems)
-- 《**一流商業人士都在用的行事曆．備忘錄．筆記活用術**》<br>
+- 《**一流商業人士都在用的行事曆．備忘錄．筆記活用術**》｜鈴木真理子<br>
   整理六十六項行事曆與筆記技巧，讓記錄成為職場的第二大腦<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/a-calendar-used-by-top-business)
 - 《**電腦玩物站長的筆記思考術**》｜Esor<br>

@@ -22,7 +22,7 @@
 - ***77 Copywriting Techniques That Make People Buy*** (《逼人買到剁手指的77個文案促購技巧》) · Tetsuya Kawakami<br>
   Copywriting is a spiritual journey, with practical techniques for writing words that make people want to buy<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/recommended-preface-to-77-copywriting-tips)
-- ***Thinking Tools: 21 Tools for Planning and Ideation*** (《考具》)<br>
+- ***Thinking Tools: 21 Tools for Planning and Ideation*** (《考具》) · Masaharu Kato<br>
   Thinking tools such as memos, nine-grid charts and mind maps to keep planning and ideas flowing<br>
   [Vista Cheng・Foreword (2025)](https://www.vista.tw/en/blog/test-tools-21-thinking-tools-to-effectively)
 - ***108 Writing and Promotion Tips for New Media*** (《新媒體行業寫作與推廣108招》) · Chen Zhihong<br>
@@ -76,7 +76,7 @@
 - ***Understand at a Glance! Presentation and Data Skills for the Workplace*** (《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》) · Nobuko Amano<br>
   Begin with the end in mind: clarify a presentation's purpose and conclusion before you build it<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/youll-understand-at-a-glance-from)
-- ***Explaining So People Get It the First Time*** (《一聽就懂的重點表達術》)<br>
+- ***Explaining So People Get It the First Time*** (《一聽就懂的重點表達術》) · Taichi Kogure<br>
   Easy formulas for practicing explanation so listeners understand at once and act<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/key-expression-techniques-that-are-easy)
 - ***Illustrated Presentations for the Busy: Turning Complex Knowledge into Visual Explainers*** (《懶人圖解簡報術》) · Lin Chang-yang<br>
@@ -94,7 +94,7 @@
 - ***Have You Written Today? Deep Writing Practice for a Multi-Career Life*** (《你今天寫了沒？》) · Kim Min-sik<br>
   Write your self-introduction like an ad so the world can find you through social media<br>
   [Vista Cheng・Excerpt (2018)](https://www.vista.tw/en/blog/have-you-written-today-book-excerpt-1)
-- ***A Screenwriting Class at the Weekend Stir-Fry Diner*** (《週末熱炒店的編劇課》)<br>
+- ***A Screenwriting Class at the Weekend Stir-Fry Diner*** (《週末熱炒店的編劇課》) · Tung Mo-nung<br>
   Breaks the curse of knowledge for screenwriting beginners and takes them from first steps into the industry<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/reading-experience-of-screenwriting-class-at)
 - ***Storytelling Marketing with Chen Rixin*** (《陳日新說故事行銷》) · Chen Rixin<br>
@@ -106,7 +106,7 @@
 - ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》)<br>
   Harness the power of content and learn the concepts and process of content production systematically<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-the-king-of)
-- ***The Power of Content*** (《內容的力量》)<br>
+- ***The Power of Content*** (《內容的力量》) · Jun Munakata<br>
   From target audiences to personas, the consumer insights to gather before producing any content<br>
   [Vista Cheng・Book club notes (2018)](https://www.vista.tw/en/blog/a-brief-discussion-on-consumer-insights)
 

@@ -16,7 +16,7 @@
 - ***Running a One-Person Company in the AI Era: Skip the All-In Gamble and Start for the Price of a Coffee*** (《AI時代的一人公司經營學》) · Hung Ju-ming ⭐<br>
   Start a one-person company with low risk and little money by leaning on AI<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/ai-era-one-person-company-book-review)
-- ***Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand*** (《暢玩一人公司》) · Paul Jarvis ⭐<br>
+- ***Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand*** (《暢玩一人公司》) · Yu Wei-chang ⭐<br>
   Interest-driven, a one-person company that doesn't chase growth and supports your ideal way of working<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-playing-one-man-company-use)
 - ***Good Companies of the Future Through Top Investors' Eyes*** (《頂尖投資人眼中的未來好公司》) · Hemant Taneja, Kevin Maney<br>
@@ -37,7 +37,7 @@
 - ***One Click to Profit: 300 Ways to Earn in the Sharing Economy*** (《一鍵獲利》) · Nick Loper<br>
   Three hundred profit ideas for the sharing economy that help you take stock of resources and build a multifaceted life<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-watched-one-click-to-profit)
-- ***Knowledge Compounding: Monetizing Content and Building an Expert Personal Brand*** (《知識複利》)<br>
+- ***Knowledge Compounding: Monetizing Content and Building an Expert Personal Brand*** (《知識複利》) · Ho Tse-wen, Kao Yung-chi<br>
   Build an expert personal brand by producing effective output and systematically accumulating content and knowledge<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-knowledge-compound-interest-strategies)
 - ***The Age of Multiple Careers*** (《複業時代來了》)<br>
@@ -58,19 +58,19 @@
 - ***Nine Steps to Working for Yourself*** (《為自己工作的九個步驟》) · Kary Oberbrunner<br>
   Nine steps for planning to leave your job, start a business and work for yourself<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vesta-cocoon-diary-nine-steps-to)
-- ***Self-Made Thinking: Life Is a Permanent Beta*** (《自創思維》) · Reid Hoffman<br>
+- ***Self-Made Thinking: Life Is a Permanent Beta*** (《自創思維》) · Reid Hoffman, Ben Casnocha<br>
   Run your career like a startup: keep iterating, gather allies and gain from every transition<br>
   [Vista Cheng・Foreword (2021)](https://www.vista.tw/en/blog/self-created-thinking-life-is-an-eternal)
 - ***Weekend Entrepreneurship for Grown-Ups*** (《大人的周末創業》) · Koichi Fujii<br>
   How office workers can use weekends to start a low-risk side business<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-adults-weekend-entrepreneurship)
-- ***The Mindset and Challenges of Starting a One-Person Company*** (《一人公司起步的思維與挑戰》)<br>
+- ***The Mindset and Challenges of Starting a One-Person Company*** (《一人公司起步的思維與挑戰》) · Paul Jarvis<br>
   Learn the starting mindset and principles of a one-person company, then reread the first book for more<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/thoughts-and-challenges-of-starting-a)
-- ***Business Lessons from Maker Mentor Cheng Tianzong*** (《創客創業導師程天縱的經營學》)<br>
+- ***Business Lessons from Maker Mentor Cheng Tianzong*** (《創客創業導師程天縱的經營學》) · Cheng Tien-tsung<br>
   Book club notes on the maker spirit and becoming the entrepreneur of your own life<br>
   [Vista Cheng・Book club notes (2020)](https://www.vista.tw/en/blog/business-studies-from-maker-entrepreneurship-mentor)
-- ***The Home-Based Business Bible*** (《自宅創業聖經》)<br>
+- ***The Home-Based Business Bible*** (《自宅創業聖經》) · Den Sato<br>
   Take stock of your resources with a nine-grid chart and build multiple income streams from home<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/self-home-entrepreneurship-bible-teaches-you-to)
 - ***Change or Perish*** (《不改變就無法生存》) · Akihiro Nishino<br>
@@ -106,7 +106,7 @@
 - ***Cadence: A Tale of Fast Business Growth*** (《夢想可以當飯吃》) · Pete Williams<br>
   Teaches marketing principles through a story, showing how small businesses can find the rhythm to double profits<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-read-dreams-can-be-earned)
-- ***Start Your Business from 1, Not 0*** (《創業。從１開始》)<br>
+- ***Start Your Business from 1, Not 0*** (《創業。從１開始》) · Lin Ke-wei<br>
   Start a business on the shoulders of those before you instead of figuring everything out from zero<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/entrepreneurship-start-from-1-from-0)
 - ***Lean Startup: Building a Big Business Through Small Experiments*** (《精實創業》) · Eric Ries<br>
@@ -133,7 +133,7 @@
 - ***MIT's Golden Entrepreneurship Course*** (《麻省理工MIT黃金創業課》) · Bill Aulet<br>
   Entrepreneurship happens step by step, by working through a systematic startup process from start to finish<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-of-mit-golden-entrepreneurship)
-- ***A Profit Model for One*** (《一個人的獲利模式》)<br>
+- ***A Profit Model for One*** (《一個人的獲利模式》) · Tim Clark<br>
   Use a single diagram to explore and design your personal profit model and unique value proposition<br>
   [Vista Cheng・Book club notes (2018)](https://www.vista.tw/en/blog/i-read-one-persons-profit-model)
 - ***E-commerce Zero to One*** (《電商 Zero to One》) · Liu Chia-sheng<br>
@@ -148,7 +148,7 @@
 - ***Let the Elephant Fly*** (《讓大象飛》) · Steven S. Hoffman<br>
   A guide for entrepreneurs from a Silicon Valley startup godfather, worth returning to often<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-let-the-elephant)
-- ***The Gig Economy Is Here*** (《零工經濟來了》)<br>
+- ***The Gig Economy Is Here*** (《零工經濟來了》) · Diane Mulcahy<br>
   Welcome the gig economy with three essentials for multiple roles: discipline, dedication and communication<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/self-discipline-dedication-and-good-communication-skills)
 - ***A Profit Model from Zero: An Online Business Guide for the Mobile Era*** (《從0開始的獲利模式》) · Yu Wei-chang<br>

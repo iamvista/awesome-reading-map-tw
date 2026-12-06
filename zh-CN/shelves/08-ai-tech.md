@@ -11,7 +11,7 @@
 - 《**工作大重组**》｜莱恩．罗斯兰斯基、阿尼许．拉曼　⭐<br>
   AI 接手任务后，看清自己还剩下哪些不可取代的价值<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/work-reorganized-book-review)
-- 《**SCRUM**》：用一半的时间做超过两倍的事（AI应用增订版）　⭐<br>
+- 《**SCRUM**》：用一半的时间做超过两倍的事（AI应用增订版）｜杰夫．萨瑟兰、J.J.萨瑟兰　⭐<br>
   把敏捷管理与 AI 协作结合，一人公司也能用 SCRUM 提升产出<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/scrum-ai-multiplier-book-review)
 - 《**AI 改变了你的客户**》｜马克・薛佛　⭐<br>
@@ -47,7 +47,7 @@
 - 《**智慧通膨下的新商机**》｜程世嘉<br>
   当AI让智慧变便宜，思考个人与产业的新护城河在哪里<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/intelligence-inflation-book-review)
-- 《**未来 1000天**》：你现在的努力，有多少会在 AI 时代失效？<br>
+- 《**未来 1000天**》：你现在的努力，有多少会在 AI 时代失效？｜罗振宇<br>
   AI 改变的不只是工作，也在改变我们的耐性与判断力<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/future-1000-days-who-we-become)
 - 《**AI 全域搜寻实战**》：SEO・AEO・GEO｜Harris<br>
@@ -77,16 +77,16 @@
 - 《**专业变现的修练**》｜国分峰树<br>
   在AI时代深化专业洞察，找到与技术结合的不可取代竞争力<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-the-practice-of-professional)
-- 《**第二大脑**》：创建专属数据资料库，提升个人发展，传承数位遗产<br>
+- 《**第二大脑**》：创建专属数据资料库，提升个人发展，传承数位遗产｜涂子沛<br>
   建立知识管理体系，用第二大脑迎接 AI 时代的终身学习<br>
   [Vista Cheng・推荐序（2023）](https://www.vista.tw/blog/recommended-preface-to-the-second-brain)
 - 《**机器、平台、群众**》：如何驾驭我们的数位未来｜安德鲁・麦克费、艾瑞克・布林优夫森<br>
   用机器、平台与群众三个关键字，看懂数位革命的方向<br>
   [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-machines-platforms-crowds-how)
-- 《**Apple vs. Google 世纪大格斗**》<br>
+- 《**Apple vs. Google 世纪大格斗**》｜弗雷德・沃格斯坦<br>
   看两大科技巨擘如何竞争，并悄悄改变我们的生活与未来<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/apple-vs-google-fight-of-the-century-recommended-preface)
-- 《**数位并发症**》：Google把我们变笨了吗？<br>
+- 《**数位并发症**》：Google把我们变笨了吗？｜马克．包尔连<br>
   从低头族现象反思数位生活，检视科技如何影响我们的习惯<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/digital-complications-is-google-making-us)
 - 《**亚马逊2022**》：贝佐斯征服全球的策略蓝图｜田中道昭<br>
@@ -95,7 +95,7 @@
 - 《**大数据的关键思考**》：增订版｜车品觉<br>
   以人为本看大数据，用数据解决工作与生活的实际问题<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-key-thoughts-on)、[Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/key-thoughts-on-big-data-action)
-- 《**微信传奇张小龙**》<br>
+- 《**微信传奇张小龙**》｜刘志则<br>
   从微信创办人的历程，学习极简主义与用户体验的淬炼<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-wechat-legend-zhang)
 - 《**IT知识，就是你的竞争力**》：5小时特训升级数位脑，让你思考、决策、进化，都比别人快准好！｜GLOBIS商学院<br>

@@ -22,7 +22,7 @@
 - ***Becoming a Person with History*** (《成為有歷史的人》) · Wu Yi-jung<br>
   Why history still matters in the AI era: it explains how things came to be the way they are<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/becoming-a-person-with-history)
-- ***The Prophet: A Complete Reading Guide*** (《先知》) · Caffeine<br>
+- ***The Prophet: A Complete Reading Guide*** (《先知》) · Kahlil Gibran<br>
   How century-old poetic wisdom speaks to life today, and how to read this book<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/the-prophet-gibran-reading-guide)
 - ***The Land Trap*** (《土地制富》) · Mike Bird<br>
@@ -37,7 +37,7 @@
 - ***The Driver in the Driverless Car: How Our Technology Choices Will Create the Future*** (《科技選擇》) · Vivek Wadhwa, Alex Salkever<br>
   Three questions for weighing fairness, risk and autonomy to make better technology choices<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-watch-technology-choice-think-carefully)
-- ***At Our Last Meeting, We Spoke Only of Joy*** (《最後一次相遇，我們只談喜悅》)<br>
+- ***At Our Last Meeting, We Spoke Only of Joy*** (《最後一次相遇，我們只談喜悅》) · Dalai Lama, Desmond Tutu<br>
   A gentle conversation between two elders about suffering, faith and death that ends in joy<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-the-last-time-we)
 - ***Source Code: Becoming Bill Gates*** (《原始碼》) · Bill Gates<br>
@@ -49,10 +49,10 @@
 - ***Tadanori Yokoo in Conversation with Nine Classic Creators*** (《橫尾忠則X9位經典創作者的生命對話》) · Tadanori Yokoo<br>
   Ten creators over eighty talk about seizing the moment and creating for a lifetime<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/reading-experience-of-tadanori-yokoo-and)
-- ***Dear John*** (《親愛的約翰》)<br>
+- ***Dear John*** (《親愛的約翰》) · Chuan Tzu-chiang<br>
   Life stories told in a plain, sincere voice that is warm and inspiring to read<br>
   [Vista Cheng・Review (2021)](https://www.vista.tw/en/blog/vesta-cocoon-diary-dear-john)
-- ***Digital Complications: Is Google Making Us Stupid?*** (《數位併發症》)<br>
+- ***Digital Complications: Is Google Making Us Stupid?*** (《數位併發症》) · Mark Bauerlein<br>
   Reflects on heads-down smartphone culture and examines how technology quietly shapes our daily habits<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/digital-complications-is-google-making-us)
 - ***Letters to a Young Journalist*** (《給年輕記者的信》) · Samuel G. Freedman<br>
@@ -61,22 +61,22 @@
 - ***Homework Doers, Inc.*** (《代做功課股份有限公司》) · Taruhi Furuta<br>
   A children's book that brings back childhood memories and inspired the author toward entrepreneurship and freelancing<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-watched-homework-doing-co-ltd)
-- ***Dami Economics*** (《達蜜經濟學》)<br>
+- ***Dami Economics*** (《達蜜經濟學》) · Tyler Cowen<br>
   Learn from people with autism how to resist information anxiety and stay objective<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-dami-economics-information)
-- ***Steve Jobs's Inbox*** (《賈伯斯的信件匣》)<br>
+- ***Steve Jobs's Inbox*** (《賈伯斯的信件匣》) · Mark Milian<br>
   Rediscover the thinking and style of this entrepreneur through Steve Jobs's emails<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-jobs-letter-box)
 - ***Designing a Comfortable Home*** (《設計舒適的家》) · Flora<br>
   An interior designer's principles for creating a comfortable home through writing and design<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-read-designing-a-comfortable-home)
-- ***A Screenwriting Class at the Weekend Stir-Fry Diner*** (《週末熱炒店的編劇課》)<br>
+- ***A Screenwriting Class at the Weekend Stir-Fry Diner*** (《週末熱炒店的編劇課》) · Tung Mo-nung<br>
   Breaks the curse of knowledge for screenwriting beginners and takes them from first steps into the industry<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/reading-experience-of-screenwriting-class-at)
 - ***Lose 5 kg Without Trying: 49 Low-Carb Vegetable Noodle Recipes*** (《不小心就少了5公斤！49道蔬菜做的偽麵條料理》) · Yukiko Murayama<br>
   Low-starch recipes that turn vegetables into mock noodles, perfect for light summer meals<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-watched-accidentally-lost-5-kilograms)
-- ***The Soul of Money*** (《金錢的靈魂》)<br>
+- ***The Soul of Money*** (《金錢的靈魂》) · Lynne Twist<br>
   A post-reading experiment with three thousand dollars that reveals the connections money creates as it flows<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/the-soul-of-money-post-reading-experiment)
 - ***Kyoto Through a Bookstore Window*** (《從書店窗口看京都》)<br>

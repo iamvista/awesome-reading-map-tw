@@ -10,7 +10,7 @@
 - ***OGSM 2.0 for Highly Collaborative Teams: One Sheet to Align Strategy and Action*** (《OGSM 2.0 帶出高協作團隊》) · Chang Min-min ⭐<br>
   One sheet that links company strategy to everyone's daily work and aligns the team around goals<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/ogsm-2-book-review)
-- ***SCRUM: Do Twice the Work in Half the Time (Expanded AI Edition)*** (《SCRUM》) ⭐<br>
+- ***SCRUM: Do Twice the Work in Half the Time (Expanded AI Edition)*** (《SCRUM》) · Jeff Sutherland, J.J. Sutherland ⭐<br>
   Combine agile management with AI so even a one-person company can boost output with Scrum<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/scrum-ai-multiplier-book-review)
 - ***Systems Leadership*** (《系統領導》) · Robert E. Siegel ⭐<br>

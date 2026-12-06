@@ -29,7 +29,7 @@
 - 《**请为这道蛋包饭创造附加价值**》｜柿内尚文<br>
   AI 抹平作业之后，学会为商品与自己创造附加价值<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/omurice-added-value)
-- 《**图解致富**》<br>
+- 《**图解致富**》｜邱奕霖<br>
   用一张图设计会自己赚钱的系统，也画出愿意重来一次的人生<br>
   [Vista Cheng・推荐序（2026）](https://www.vista.tw/blog/illustrated-wealth-draw-your-first-map)
 - 《**花钱有道**》｜郝旭烈<br>
@@ -47,7 +47,7 @@
 - 《**亚马逊数位成长思维**》｜约翰・罗斯曼<br>
   不是学做大，而是学亚马逊的 Day 1 心态与数位成长做法<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/think-like-amazon-digital-growth)
-- 《**The Model**》<br>
+- 《**The Model**》｜福田康隆<br>
   拆解日本 B2B 销售分工与成长流程，让业绩不再靠运气<br>
   [Vista Cheng・读书会纪录（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck)
 - 《**解谜茑屋**》：TSUTAYA的未来生活提案实验所<br>
@@ -56,13 +56,13 @@
 - 《**DEALS 交易力**》：从商业合约设计到并购谈判的8堂实战课｜麦克・克劳斯纳、古汉・苏布拉曼尼安<br>
   用经济学思维看懂交易结构，设计出创造价值的合约与谈判<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-deals-trading-power-understand-the)
-- 《**平均数的误解**》：正确的计算，却带来错误决策！商业人士如何解读数据<br>
+- 《**平均数的误解**》：正确的计算，却带来错误决策！商业人士如何解读数据｜伊恩．雪帕德<br>
   懂得洞察数据，做行销才能避开平均数的陷阱<br>
   [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of)
 - 《**聪明的ETF投资法**》：不懂财报没关系，运用有效投资存下退休金｜雨果<br>
   不必看懂财报，用简单明了的 ETF 方法为退休金避开常见的坑<br>
   [Vista Cheng・推荐序（2022）](https://www.vista.tw/blog/smart-etf-investment-method-it-doesnt)
-- 《**峰值体验**》：洞察隐而未知的需求，掌握关键时刻影响顾客决策<br>
+- 《**峰值体验**》：洞察隐而未知的需求，掌握关键时刻影响顾客决策｜汪志谦、朱海蓓<br>
   洞察顾客隐而未知的需求，掌握关键时刻影响顾客决策<br>
   [Vista Cheng・读书心得（2022）](https://www.vista.tw/blog/luoyang-zhigui)
 - 《**花掉的钱都会自己流回来**》：启动「金钱螺旋」，用钱越多反而更有钱｜Daigo<br>
@@ -74,7 +74,7 @@
 - 《**领导者的数位转型**》｜马可．颜西提、卡林．拉哈尼<br>
   疫情之后数位转型势在必行，领导者要重新打造商业模式<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-digital-transformation-for-leaders)
-- 《**情绪经济时代**》：如何打造人见人爱的商业模式<br>
+- 《**情绪经济时代**》：如何打造人见人爱的商业模式｜凯尔．MK<br>
   掌握乐、悲、怒、惧、厌五大情绪，设计打动人心的商业模式<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/i-read-the-emotional-economy-era)
 - 《**自家网站大卖的铁则**》：68个技巧一PO网就大卖｜竹内谦礼<br>
@@ -86,7 +86,7 @@
 - 《**参与感行销时代**》：专注小众忠诚度，让粉丝滚动出不停止的品牌旋风｜黎万强<br>
   小米共同创办人分享让用户参与、口碑自然扩散的行销做法<br>
   [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-read-the-era-of-participatory)
-- 《**Apple vs. Google 世纪大格斗**》<br>
+- 《**Apple vs. Google 世纪大格斗**》｜弗雷德・沃格斯坦<br>
   看两大科技巨擘如何竞争，并悄悄改变我们的生活与未来<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/apple-vs-google-fight-of-the-century-recommended-preface)
 - 《**设计要怎么企划**》：培养设计创新的执行力！｜Ken Nah<br>
@@ -125,7 +125,7 @@
 - 《**引爆会员经济**》：打造成长骇客的关键核心，Netflix、Amazon和Adobe最重要的获利秘密｜萝比．凯尔曼．巴克斯特<br>
   从组织、漏斗到留住会员的七个关键，看懂会员经济的获利逻辑<br>
   [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-detonating-the-membership-economy)
-- 《**达蜜经济学**》<br>
+- 《**达蜜经济学**》｜泰勒．科文<br>
   向自闭症者取经，学会抵抗资讯焦虑并维持客观<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-dami-economics-information)
 - 《**大数据的关键思考**》：增订版｜车品觉<br>
@@ -137,7 +137,7 @@
 - 《**购物革命**》｜芭芭拉・卡恩<br>
   从顾客的愉悦、优势与利益出发，展现商品的独特价值<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-shopping-revolution-to)
-- 《**微信传奇张小龙**》<br>
+- 《**微信传奇张小龙**》｜刘志则<br>
   从微信创办人的历程，学习极简主义与用户体验的淬炼<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-wechat-legend-zhang)
 - 《**梦想可以当饭吃**》：小经营也能赚大钱的获利翻倍关键｜皮特・威廉斯<br>
@@ -149,7 +149,7 @@
 - 《**矽谷最夯・产品专案管理全书**》：专案管理大师教你用可实践的流程打造人人都喜欢的产品｜马蒂．凯根<br>
   想走产品经理之路，从零到一打造产品的实践流程<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/silicon-valleys-most-powerful-product-project)
-- 《**贾伯斯的信件匣**》<br>
+- 《**贾伯斯的信件匣**》｜马克．米利安<br>
   从贾伯斯的信件，重新认识这位创业家的思维与风格<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-jobs-letter-box)
 - 《**引爆趋势**》｜麦尔坎・葛拉威尔<br>
@@ -158,7 +158,7 @@
 - 《**如何让商品畅销又长销？**》：日本国民零食POCKY品牌经理教你，商品由黑转红｜太田昌宏<br>
   前Pocky品牌经理分享实战经验，教你从消费者利益出发打造爆品<br>
   [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-how-to-make-products)
-- 《**一个人的获利模式**》<br>
+- 《**一个人的获利模式**》｜提姆．克拉克<br>
   用一张图探索并设计个人的获利模式与独特价值主张<br>
   [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/i-read-one-persons-profit-model)
 - 《**数字力就是赚钱力**》｜古屋悟司<br>
@@ -173,7 +173,7 @@
 - 《**反脆弱**》｜纳西姆．尼可拉斯．塔雷伯<br>
   从反脆弱的角度看行销，让企业与个人在变动中愈挫愈强<br>
   [Vista Cheng・读书心得（2013）](https://www.vista.tw/blog/marketing-is-an-organic-creature-looking)
-- 《**体验经济时代**》<br>
+- 《**体验经济时代**》｜约瑟夫．派恩、詹姆斯．吉尔摩<br>
   跳离价格竞争，从商品走向服务与体验的经济价值<br>
   [Vista Cheng・读书会纪录（2013）](https://www.vista.tw/blog/wenjies-introduction-to-the-era-of)
 

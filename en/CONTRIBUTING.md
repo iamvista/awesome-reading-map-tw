@@ -40,6 +40,7 @@ If you want to open a pull request directly, all data lives in `data/`. Run the 
   "title": "Book title (without 《》)",
   "subtitle": "Subtitle, omit if none",
   "author": "Author; for translated books, the original author's name as rendered in Chinese",
+  "publisher": "Publisher of the Traditional Chinese edition, e.g. 商周出版",
   "shelves": ["growth"],
   "featured": false
 }
@@ -81,4 +82,4 @@ node scripts/build.mjs --check  # compare only, used in CI
 node scripts/lint-zh.mjs        # Chinese wording check
 ```
 
-`shelves/`, `contributors/`, `zh-CN/`, the generated pages in `en/` and `ja/`, `BOOKS.md`, `CONTRIBUTORS.md`, `ON-READING.md` and the marked blocks in the READMEs are generated files. Edit `data/` or `i18n/` and rebuild instead of editing them by hand.
+`shelves/`, `contributors/`, `zh-CN/`, the generated pages in `en/` and `ja/`, `BOOKS.md`, `AUTHORS.md`, `PUBLISHERS.md`, `CONTRIBUTORS.md`, `ON-READING.md` and the marked blocks in the READMEs are generated files. Edit `data/` or `i18n/` and rebuild instead of editing them by hand.

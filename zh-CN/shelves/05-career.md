@@ -80,13 +80,13 @@
 - 《**简报的技术**》｜王永福<br>
   从传播学视角看简报的本质，以及 AI 时代上台的人为何仍是你<br>
   [Vista Cheng・讲座与访谈（2026）](https://www.vista.tw/blog/presentation-technique-book-review)
-- 《**破局思维**》<br>
+- 《**破局思维**》｜赖声焜<br>
   用见局、布局、破局三阶段，看清自己身处的局势并主动突围<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/breaking-through-mindset-review)
 - 《**刻意直觉**》｜黄乐仁<br>
   直觉不是玄学，而是可以刻意练习并用来辅助决策的能力<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/deliberate-intuition-review)
-- 《**谁也偷不走你的专注力**》<br>
+- 《**谁也偷不走你的专注力**》｜马克．提赫拉尔、奥斯卡．德．博斯<br>
   专注力不是被偷走，而是自己交出去，学会守住它<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/focus-book-review)
 - 《**你只是看起来很努力**》｜李尚龙<br>
@@ -98,7 +98,7 @@
 - 《**一键获利**》：发掘共享经济时代新商机，让知识、技能、物品变黄金的300个绝技｜尼克．洛普<br>
   300个共享经济时代的获利点子，教你盘点资源开拓多角人生<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-one-click-to-profit)
-- 《**聚焦20%高密度工作力**》：学会「挑工作做」，用最少时间得到最大成效<br>
+- 《**聚焦20%高密度工作力**》：学会「挑工作做」，用最少时间得到最大成效｜古川武士<br>
   放下完美主义，挑对工作并限定时间，成为高密度工作者<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/focus-20-high-density-work)
 - 《**在 AI 时代胜出**》：行销自己的秘密｜永井孝尚<br>
@@ -134,7 +134,7 @@
 - 《**超业笔记**》：销售力，就是你的免疫力──郑立德的销售八讲｜郑立德<br>
   把销售力当成免疫力，卖的是价值、服务与梦想而非产品<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/vista-cocoon-diary-notes-from-the)
-- 《**自创思维**》：人生是永远的测试版，瞬息万变世界的新工作｜雷德．霍夫曼<br>
+- 《**自创思维**》：人生是永远的测试版，瞬息万变世界的新工作｜雷德．霍夫曼、班．卡斯诺查<br>
   把职涯当新创经营，持续迭代、累积盟友，每次转换都加分<br>
   [Vista Cheng・推荐序（2021）](https://www.vista.tw/blog/self-created-thinking-life-is-an-eternal)
 - 《**不办清单**》：史上最不励志的烂泥哲学书｜pha<br>
@@ -176,7 +176,7 @@
 - 《**一看就懂！从NG到OK！制霸职场的简报・资料表达术**》｜天野畅子<br>
   以终为始，先想清楚简报的目的与结论再动手制作<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/youll-understand-at-a-glance-from)
-- 《**一听就懂的重点表达术**》：不只秒懂，还能让人自发行动的说明力<br>
+- 《**一听就懂的重点表达术**》：不只秒懂，还能让人自发行动的说明力｜木暮太一<br>
   用浅显易懂的公式练习说明力，让听众一听就懂并采取行动<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/key-expression-techniques-that-are-easy)
 - 《**懒人图解简报术**》：把复杂知识变成一看就秒懂的图解懒人包｜林长扬<br>
@@ -185,7 +185,7 @@
 - 《**忘形流简报思考术**》：找到说服逻辑，让你的价值被看见！｜张忘形<br>
   跳脱传统简报框架，先找到说服逻辑再放飞灵感设计简报<br>
   [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-zangxingliu-briefing-thinking-technique)
-- 《**为什么客户会买单**》：好的专业不用卖！让顾客自己捧钱上门的7个秘密<br>
+- 《**为什么客户会买单**》：好的专业不用卖！让顾客自己捧钱上门的7个秘密｜汤姆．麦玛钦、道格．弗莱彻<br>
   专业人士从顾客体验旅程切入，促进订单转化<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/why-customers-will-pay-good-professionalism)
 - 《**矽谷最夯・产品专案管理全书**》：专案管理大师教你用可实践的流程打造人人都喜欢的产品｜马蒂．凯根<br>
@@ -209,13 +209,13 @@
 - 《**为什么提案高手都用三角形笔记？**》｜高桥晋平<br>
   建立自己的灵感资料库，让提案题材随时可取用<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/why-do-proposal-masters-use-triangles)
-- 《**拆解问题的技术**》：让工作、学习、人生难事变简单的30张思考图表<br>
+- 《**拆解问题的技术**》：让工作、学习、人生难事变简单的30张思考图表｜赵胤丞<br>
   用30张思考图表拆解问题，提升职场的分析与解题力<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-techniques-for-dismantling-problems)
 - 《**CAN DO工作学**》：遇到挑战先说Yes，让今天的坏遭遇变成明天的好故事｜浦孟涵<br>
   用 CAN DO 精神面对挑战，把坏遭遇变成明天的好故事<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-read-can-do-work-study-say)
-- 《**一流商业人士都在用的行事历．备忘录．笔记活用术**》<br>
+- 《**一流商业人士都在用的行事历．备忘录．笔记活用术**》｜铃木真理子<br>
   整理六十六项行事历与笔记技巧，让记录成为职场的第二大脑<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/a-calendar-used-by-top-business)
 - 《**多动力就是你的富能力**》｜堀江贵文<br>
@@ -224,7 +224,7 @@
 - 《**X计划**》：打造人生黄金交叉线的转机与关键｜刘恭甫<br>
   从求职到职场应对，凡事先往后想两步再行动<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/project-x-from-job-hunting-to)
-- 《**零工经济来了**》：抢破头的MBA创新课，教你勇敢挑战多重所得、多职身分的多角化人生<br>
+- 《**零工经济来了**》：抢破头的MBA创新课，教你勇敢挑战多重所得、多职身分的多角化人生｜黛安．穆卡伊<br>
   迎接零工经济，自律、敬业与沟通是多重身分必备的三件事<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/self-discipline-dedication-and-good-communication-skills)
 - 《**跟华尔街之狼学销售**》｜乔登．贝尔福<br>

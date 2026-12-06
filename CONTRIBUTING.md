@@ -38,6 +38,7 @@
   "title": "書名（不含《》）",
   "subtitle": "副標題，沒有就省略",
   "author": "作者，譯本寫原作者中文譯名",
+  "publisher": "繁體中文版出版社，例如 商周出版",
   "shelves": ["growth"],
   "featured": false
 }
@@ -75,4 +76,4 @@ node scripts/build.mjs --check  # 只比對，CI 用
 node scripts/lint-zh.mjs        # 用字檢查
 ```
 
-`shelves/`、`contributors/`、`zh-CN/`、`BOOKS.md`、`CONTRIBUTORS.md`、`ON-READING.md` 與 README 的標記區塊都是產生檔，請改 `data/` 後重跑，不要手改。
+`shelves/`、`contributors/`、`zh-CN/`、`BOOKS.md`、`AUTHORS.md`、`PUBLISHERS.md`、`CONTRIBUTORS.md`、`ON-READING.md` 與 README 的標記區塊都是產生檔，請改 `data/` 後重跑，不要手改。

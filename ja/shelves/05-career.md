@@ -82,13 +82,13 @@
 - 『**プレゼンの技術**』（繁体字版：《簡報的技術》）｜王永福<br>
   コミュニケーション学の視点からプレゼンの本質を見る。AI時代でも登壇するのはあなた<br>
   [Vista Cheng・講演・インタビュー（2026）](https://www.vista.tw/ja/blog/presentation-technique-book-review)
-- 『**局面を打ち破る思考**』（繁体字版：《破局思維》）<br>
+- 『**局面を打ち破る思考**』（繁体字版：《破局思維》）｜賴聲焜<br>
   局面を見る、整える、破るの三段階で、自分の置かれた状況を見極めて突破する<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/breaking-through-mindset-review)
 - 『**意図的な直感**』（繁体字版：《刻意直覺》）｜黃樂仁<br>
   直感は神秘ではなく、意識して鍛え、意思決定に役立てることのできる能力<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/deliberate-intuition-review)
-- 『**誰にも集中力は奪えない**』（繁体字版：《誰也偷不走你的專注力》）<br>
+- 『**誰にも集中力は奪えない**』（繁体字版：《誰也偷不走你的專注力》）｜マーク・ティヘラール、オスカー・デ・ボス<br>
   集中力は盗まれるのではなく自分から差し出している。それを守る方法を学ぶ<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/focus-book-review)
 - 『**がんばっているように見えるだけ**』（繁体字版：《你只是看起來很努力》）｜李尚龍<br>
@@ -100,7 +100,7 @@
 - 『**ワンクリックで稼ぐ**』（繁体字版：《一鍵獲利》）｜ニック・ローパー<br>
   シェアリングエコノミー時代の300の稼ぐアイデア。資源を棚卸しして多角的な人生を開く<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-watched-one-click-to-profit)
-- 『**20%に集中する高密度仕事術**』（繁体字版：《聚焦20%高密度工作力》）<br>
+- 『**20%に集中する高密度仕事術**』（繁体字版：《聚焦20%高密度工作力》）｜古川武士<br>
   完璧主義を手放し、仕事を選んで時間を区切り、高密度で働く人になる<br>
   [Vista Cheng・推薦文（2025）](https://www.vista.tw/ja/blog/focus-20-high-density-work)
 - 『**「あなた」という商品を高く売る方法**』（繁体字版：《在 AI 時代勝出》）｜永井孝尚<br>
@@ -136,7 +136,7 @@
 - 『**トップセールスのノート**』（繁体字版：《超業筆記》）｜鄭立德<br>
   販売力を免疫力と捉える。売るのは商品ではなく、価値、サービス、そして夢<br>
   [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-notes-from-the)
-- 『**自分をつくる思考：人生は永遠のベータ版**』（繁体字版：《自創思維》）｜リード・ホフマン<br>
+- 『**自分をつくる思考：人生は永遠のベータ版**』（繁体字版：《自創思維》）｜リード・ホフマン、ベン・カスノーカ<br>
   キャリアをスタートアップのように経営し、改善を重ね仲間を増やして転機ごとに強くなる<br>
   [Vista Cheng・推薦文（2021）](https://www.vista.tw/ja/blog/self-created-thinking-life-is-an-eternal)
 - 『**やらないことリスト**』（繁体字版：《不辦清單》）｜pha<br>
@@ -178,7 +178,7 @@
 - 『**ひと目でわかる！NGからOKへ 職場を制するプレゼン・資料術**』（繁体字版：《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》）｜天野暢子<br>
   終わりから逆算し、プレゼンの目的と結論を先に決めてから作り始める<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/youll-understand-at-a-glance-from)
-- 『**一度聞けばわかる要点の伝え方**』（繁体字版：《一聽就懂的重點表達術》）<br>
+- 『**一度聞けばわかる要点の伝え方**』（繁体字版：《一聽就懂的重點表達術》）｜木暮太一<br>
   わかりやすい公式で説明力を鍛え、聞き手が一度で理解して行動できるようにする<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/key-expression-techniques-that-are-easy)
 - 『**ものぐさ図解プレゼン術**』（繁体字版：《懶人圖解簡報術》）｜林長揚<br>
@@ -187,7 +187,7 @@
 - 『**忘形流プレゼン思考術**』（繁体字版：《忘形流簡報思考術》）｜張忘形<br>
   従来のプレゼンの型を抜け出し、説得のロジックを見つけてから自由に発想してデザインする<br>
   [Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-read-zangxingliu-briefing-thinking-technique)
-- 『**顧客はなぜお金を払うのか**』（繁体字版：《為什麼客戶會買單》）<br>
+- 『**顧客はなぜお金を払うのか**』（繁体字版：《為什麼客戶會買單》）｜トム・マクメイキン、ダグ・フレッチャー<br>
   専門家が顧客体験の流れから切り込み、受注への転換を後押しする<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/why-customers-will-pay-good-professionalism)
 - 『**シリコンバレー流プロダクトマネジメント大全**』（繁体字版：《矽谷最夯・產品專案管理全書》）｜マーティ・ケーガン<br>
@@ -211,13 +211,13 @@
 - 『**企画上手はなぜ三角形のメモを使うのか**』（繁体字版：《為什麼提案高手都用三角形筆記？》）｜高橋晋平<br>
   自分だけのアイデアのデータベースをつくり、提案の題材をいつでも取り出せるようにする<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/why-do-proposal-masters-use-triangles)
-- 『**問題を分解する技術**』（繁体字版：《拆解問題的技術》）<br>
+- 『**問題を分解する技術**』（繁体字版：《拆解問題的技術》）｜趙胤丞<br>
   30枚の思考チャートで問題を分解し、職場での分析力と問題解決力を高める<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-read-techniques-for-dismantling-problems)
 - 『**CAN DOの仕事術**』（繁体字版：《CAN DO工作學》）｜浦孟涵<br>
   CAN DO精神で課題に向き合い、今日の悪い出来事を明日のよい物語に変える<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-read-can-do-work-study-say)
-- 『**一流のビジネスパーソンが使う手帳・メモ・ノート活用術**』（繁体字版：《一流商業人士都在用的行事曆．備忘錄．筆記活用術》）<br>
+- 『**一流のビジネスパーソンが使う手帳・メモ・ノート活用術**』（繁体字版：《一流商業人士都在用的行事曆．備忘錄．筆記活用術》）｜鈴木真理子<br>
   66の手帳とノートの技を整理し、記録を仕事の「第二の脳」にする<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/a-calendar-used-by-top-business)
 - 『**多動力こそ豊かになる力**』（繁体字版：《多動力就是你的富能力》）｜堀江貴文<br>
@@ -226,7 +226,7 @@
 - 『**Xプロジェクト：人生のゴールデンクロスをつくる転機**』（繁体字版：《X計畫》）｜劉恭甫<br>
   就職活動から職場での対応まで、何事もまず二歩先を考えてから動く<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/project-x-from-job-hunting-to)
-- 『**ギグエコノミーがやってきた**』（繁体字版：《零工經濟來了》）<br>
+- 『**ギグエコノミーがやってきた**』（繁体字版：《零工經濟來了》）｜ダイアン・マルケイ<br>
   ギグエコノミーを迎えるにあたり、複数の肩書きに欠かせない自律、献身、伝える力<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/self-discipline-dedication-and-good-communication-skills)
 - 『**ウォール街のウルフに学ぶセールス**』（繁体字版：《跟華爾街之狼學銷售》）｜ジョーダン・ベルフォート<br>

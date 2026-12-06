@@ -38,6 +38,7 @@
   "title": "書名（《》は付けない）",
   "subtitle": "副題。なければ省略",
   "author": "著者。翻訳書は原著者の中国語表記",
+  "publisher": "繁体字中国語版の出版社（例：商周出版）",
   "shelves": ["growth"],
   "featured": false
 }
@@ -77,4 +78,4 @@ node scripts/build.mjs --check  # 比較のみ（CI 用）
 node scripts/lint-zh.mjs        # 用字チェック
 ```
 
-`shelves/`、`contributors/`、`zh-CN/`、`en/` と `ja/` の生成ページ、`BOOKS.md`、`CONTRIBUTORS.md`、`ON-READING.md`、README のマーカー区間はすべて生成ファイルです。直接編集せず、`data/` や `i18n/` を編集してから再実行してください。
+`shelves/`、`contributors/`、`zh-CN/`、`en/` と `ja/` の生成ページ、`BOOKS.md`、`AUTHORS.md`、`PUBLISHERS.md`、`CONTRIBUTORS.md`、`ON-READING.md`、README のマーカー区間はすべて生成ファイルです。直接編集せず、`data/` や `i18n/` を編集してから再実行してください。

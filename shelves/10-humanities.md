@@ -20,7 +20,7 @@
 - 《**成為有歷史的人**》｜吳宜蓉<br>
   AI 時代仍要學歷史，因為歷史教我們看懂事情為何走到現在<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/becoming-a-person-with-history)
-- 《**先知**》：全解讀本｜咖啡因<br>
+- 《**先知**》：全解讀本｜紀伯倫<br>
   百年前的詩意智慧如何照進今日生活，以及這本書該怎麼讀<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/the-prophet-gibran-reading-guide)
 - 《**土地制富**》｜麥克・伯德<br>
@@ -35,7 +35,7 @@
 - 《**科技選擇**》｜費維克．華德瓦、亞歷克斯．沙基佛<br>
   用三個提問審慎思考公平、風險與自主，做出更好的科技選擇<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-watch-technology-choice-think-carefully)
-- 《**最後一次相遇，我們只談喜悅**》<br>
+- 《**最後一次相遇，我們只談喜悅**》｜達賴喇嘛、戴斯蒙．屠圖<br>
   兩位長者的溫柔對話，談苦痛與信仰也談死亡，最後留下喜悅<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-the-last-time-we)
 - 《**原始碼**》：成為比爾・蓋茲｜比爾・蓋茲<br>
@@ -47,10 +47,10 @@
 - 《**橫尾忠則X9位經典創作者的生命對話**》｜橫尾忠則<br>
   十位年過八旬的創作者談把握當下，一輩子都能持續創作<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/reading-experience-of-tadanori-yokoo-and)
-- 《**親愛的約翰**》<br>
+- 《**親愛的約翰**》｜權自強<br>
   以平實筆觸記下人生故事，讀來溫暖又有啟發<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/vesta-cocoon-diary-dear-john)
-- 《**數位併發症**》：Google把我們變笨了嗎？<br>
+- 《**數位併發症**》：Google把我們變笨了嗎？｜馬克．包爾連<br>
   從低頭族現象反思數位生活，檢視科技如何影響我們的習慣<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/digital-complications-is-google-making-us)
 - 《**給年輕記者的信**》｜塞繆爾．弗里德曼<br>
@@ -59,22 +59,22 @@
 - 《**代做功課股份有限公司**》｜古田足日<br>
   勾起童年回憶，也啟發了作者走上創業與自由工作之路的童書<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-homework-doing-co-ltd)
-- 《**達蜜經濟學**》<br>
+- 《**達蜜經濟學**》｜泰勒．科文<br>
   向自閉症者取經，學會抵抗資訊焦慮並維持客觀<br>
   [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-dami-economics-information)
-- 《**賈伯斯的信件匣**》<br>
+- 《**賈伯斯的信件匣**》｜馬克．米利安<br>
   從賈伯斯的信件，重新認識這位創業家的思維與風格<br>
   [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/recommended-preface-to-jobs-letter-box)
 - 《**設計舒適的家**》：跟著二十年經驗的室內設計師把家變舒適｜Flora<br>
   室內設計師的居家設計心法，從書寫與設計創造舒適的家<br>
   [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-read-designing-a-comfortable-home)
-- 《**週末熱炒店的編劇課**》<br>
+- 《**週末熱炒店的編劇課**》｜東默農<br>
   為零經驗的編劇初學者打破知識詛咒，從入門一路帶到入行<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at)
 - 《**不小心就少了5公斤！49道蔬菜做的偽麵條料理**》：低澱粉、高營養的驚奇美味｜村山由紀子<br>
   用蔬菜做成偽麵條的低澱粉食譜，適合夏日清爽飲食<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watched-accidentally-lost-5-kilograms)
-- 《**金錢的靈魂**》<br>
+- 《**金錢的靈魂**》｜琳恩．崔斯特<br>
   用三千元做讀後實驗，體會金錢流動帶來的連結與影響<br>
   [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/the-soul-of-money-post-reading-experiment)
 - 《**從書店窗口看京都**》<br>

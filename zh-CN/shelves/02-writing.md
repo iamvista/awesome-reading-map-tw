@@ -20,7 +20,7 @@
 - 《**逼人买到剁手指的77个文案促购技巧**》｜川上彻也<br>
   文案写作是一段精神旅程，用实用技巧写出让人想买的文字<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/recommended-preface-to-77-copywriting-tips)
-- 《**考具**》：有效掌握企划、发想的21个思考工具<br>
+- 《**考具**》：有效掌握企划、发想的21个思考工具｜加藤昌治<br>
   用备忘录、九宫格、心智图等思考道具，持续激发企划与创意<br>
   [Vista Cheng・推荐序（2025）](https://www.vista.tw/blog/test-tools-21-thinking-tools-to-effectively)
 - 《**新媒体行业写作与推广108招**》：打造专业内容，成就企业品牌｜陈志红<br>
@@ -74,7 +74,7 @@
 - 《**一看就懂！从NG到OK！制霸职场的简报・资料表达术**》｜天野畅子<br>
   以终为始，先想清楚简报的目的与结论再动手制作<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/youll-understand-at-a-glance-from)
-- 《**一听就懂的重点表达术**》：不只秒懂，还能让人自发行动的说明力<br>
+- 《**一听就懂的重点表达术**》：不只秒懂，还能让人自发行动的说明力｜木暮太一<br>
   用浅显易懂的公式练习说明力，让听众一听就懂并采取行动<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/key-expression-techniques-that-are-easy)
 - 《**懒人图解简报术**》：把复杂知识变成一看就秒懂的图解懒人包｜林长扬<br>
@@ -92,7 +92,7 @@
 - 《**你今天写了没？**》：写出斜杠人生的深度练习法｜金敏植<br>
   把自我介绍写得像广告，让世界从社群认识你<br>
   [Vista Cheng・书摘（2018）](https://www.vista.tw/blog/have-you-written-today-book-excerpt-1)
-- 《**周末热炒店的编剧课**》<br>
+- 《**周末热炒店的编剧课**》｜东默农<br>
   为零经验的编剧初学者打破知识诅咒，从入门一路带到入行<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at)
 - 《**陈日新说故事行销**》｜陈日新<br>
@@ -104,7 +104,7 @@
 - 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开<br>
   善用内容的力量，系统学习内容产制的观念与流程<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
-- 《**内容的力量**》<br>
+- 《**内容的力量**》｜宗像淳<br>
   从目标受众到人物志，整理内容产制前必做的消费者洞察<br>
   [Vista Cheng・读书会纪录（2018）](https://www.vista.tw/blog/a-brief-discussion-on-consumer-insights)
 
