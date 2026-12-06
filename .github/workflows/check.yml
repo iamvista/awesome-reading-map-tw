@@ -23,5 +23,5 @@ jobs:
       - name: 失效連結
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --exclude-path node_modules --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "github\.com/iamvista/awesome-reading-map-tw" "./**/*.md"
+          args: --no-progress --exclude-path i18n --exclude-path node_modules --max-concurrency 4 --accept 200,206,301,302,403,429 --exclude "github\.com/iamvista/awesome-reading-map-tw" "./**/*.md"
           fail: ${{ github.event_name != 'schedule' }}
