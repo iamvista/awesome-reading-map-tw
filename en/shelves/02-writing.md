@@ -109,7 +109,7 @@
 - ***Why Do Top Proposal Makers Take Notes in Triangles?*** (《為什麼提案高手都用三角形筆記？》) · Shimpei Takahashi<br>
   Build your own inspiration database so proposal ideas are always at hand<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/why-do-proposal-masters-use-triangles)
-- ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》)<br>
+- ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》) · Yukihisa Narita<br>
   Harness the power of content and learn the concepts and process of content production systematically<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-the-king-of)
 - ***The Power of Content*** (《內容的力量》) · Jun Munakata<br>

@@ -125,7 +125,7 @@
 - 《**現學現用的麥肯錫思考技術**》｜周國元<br>
   把麥肯錫的思考技術，立刻用在簡報、邏輯表達與寫作<br>
   [Vista Cheng・推薦序（2024）](https://www.vista.tw/blog/recommended-preface-to-mckinsey-thinking-techniques)
-- 《**複業時代來了**》：多重職業創造多份收入，過一個財富自由的人生<br>
+- 《**複業時代來了**》：多重職業創造多份收入，過一個財富自由的人生｜Daniel DiPiazza<br>
   從π型人到零工經濟，學習用多重職業創造多份收入<br>
   [Vista Cheng・讀書心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption)
 - 《**你可以不只是上班族**》：斜槓創業，複業多賺多自由的27天行動計畫｜克里斯．古利博<br>
@@ -158,8 +158,8 @@
 - 《**未來履歷書**》：人生100年時代，設計你的未來商業藍圖｜高橋恭介、田中道昭<br>
   用未來履歷書設定長期目標，提升自己在人生百年時代的市場價值<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-future-resume-design-your)
-- 《**不憂鬱，哪算是工作**》：你一定要知道的職場成功術<br>
-  在憂鬱與煩惱中累積成就，換個角度看待工作與職場成功<br>
+- 《**不憂鬱，哪算是工作**》：你一定要知道的職場成功術｜見城徹、藤田晉<br>
+  輕鬆的工作難有大成就，敢直面煩惱與難題才能創造價值<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-if-im-not-melancholy)
 - 《**打造年過40仍是「公司不可或缺的人才」價值的學習的技術**》｜石田淳<br>
   職涯中年不被淘汰，學會自我思考並以終為始規劃發展<br>

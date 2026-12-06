@@ -85,7 +85,7 @@
 - 『**インターネットは私たちを愚かにするのか**』（繁体字版：《網路讓我們變笨？》）｜ニコラス・カー<br>
   ネットが脳と読書をどう変えたかを省み、世界と向き合う深い思考を取り戻す<br>
   [Vista Cheng・読書感想（2015）](https://www.vista.tw/ja/blog/is-the-internet-making-us-dumb)
-- 『**本屋の窓から京都を見る**』（繁体字版：《從書店窗口看京都》）<br>
+- 『**本屋の窓から京都を見る**』（繁体字版：《從書店窗口看京都》）｜恵文社一乗寺店<br>
   恵文社の選書哲学から、一冊の本が書店へ導く宝の地図になる理由を見る<br>
   [Vista Cheng・読書感想（2012）](https://www.vista.tw/ja/blog/viewing-kyoto-from-the-bookstore-window)
 

@@ -83,7 +83,7 @@
 - 《**网路让我们变笨？**》：数位科技正在改变我们的大脑、思考与阅读行为｜尼可拉斯．卡尔<br>
   反思网路如何改变大脑与阅读，找回与世界对话的深度思绪<br>
   [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/is-the-internet-making-us-dumb)
-- 《**从书店窗口看京都**》<br>
+- 《**从书店窗口看京都**》｜惠文社一乘寺店<br>
   从惠文社的选书哲学，看一本书如何成为通往书店的藏宝图<br>
   [Vista Cheng・读书心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window)
 

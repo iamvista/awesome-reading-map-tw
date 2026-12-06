@@ -152,7 +152,7 @@
 - 《**购物革命**》｜芭芭拉・卡恩<br>
   从顾客的愉悦、优势与利益出发，展现商品的独特价值<br>
   [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-shopping-revolution-to)
-- 《**找出理想客户**》：行销自己来、案子接不完的16个稳赢秘诀<br>
+- 《**找出理想客户**》：行销自己来、案子接不完的16个稳赢秘诀｜麦可．波特<br>
   独立工作者用16个秘诀勾勒事业蓝图，找到理想客户<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal)
 - 《**为什么客户会买单**》：好的专业不用卖！让顾客自己捧钱上门的7个秘密｜汤姆．麦玛钦、道格．弗莱彻<br>
@@ -182,7 +182,7 @@
 - 《**你今天写了没？**》：写出斜杠人生的深度练习法｜金敏植<br>
   把自我介绍写得像广告，让世界从社群认识你<br>
   [Vista Cheng・书摘（2018）](https://www.vista.tw/blog/have-you-written-today-book-excerpt-1)
-- 《**蜻蜓效应**》<br>
+- 《**蜻蜓效应**》｜珍妮佛．艾克、安迪．史密斯<br>
   运用掌握重点、抓住目光、建立关系、采取行动四片翅膀经营社群<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when)
 - 《**数位行销教科书**》：虚实全通路导入大数据的获利管理学｜牧田幸裕<br>
@@ -197,7 +197,7 @@
 - 《**电商 Zero to One**》：从0到1｜刘家升<br>
   从零开始经营电商，以Hack精神分享团圆坚果的实战心得<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/i-watched-e-commerce-zero-to-one-from-0-to)
-- 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开<br>
+- 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开｜成田幸久<br>
   善用内容的力量，系统学习内容产制的观念与流程<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
 - 《**内容的力量**》｜宗像淳<br>
@@ -230,7 +230,7 @@
 - 《**策展的时代**》：为碎片化资讯找到连结｜佐佐木俊尚<br>
   资讯不再稀缺的时代，懂得策展才是核心能力<br>
   [Vista Cheng・推荐序（2012）](https://www.vista.tw/blog/recommended-preface-to-the-era-of)
-- 《**社群效应**》：小圈圈如何改变世界<br>
+- 《**社群效应**》：小圈圈如何改变世界｜Paul Adams<br>
   从社群网站的小圈圈，看社群如何改变我们的生活<br>
   [Vista Cheng・推荐序（2012）](https://www.vista.tw/blog/recommended-preface-to-community-effect-when)
 

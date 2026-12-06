@@ -85,7 +85,7 @@
 - ***Is the Internet Making Us Stupid? How Digital Technology Changes Our Brains, Thinking and Reading*** (《網路讓我們變笨？》) · Nicholas Carr<br>
   Reflects on how the internet changes our brains and reading, and how to recover deep thinking<br>
   [Vista Cheng・Review (2015)](https://www.vista.tw/en/blog/is-the-internet-making-us-dumb)
-- ***Kyoto Through a Bookstore Window*** (《從書店窗口看京都》)<br>
+- ***Kyoto Through a Bookstore Window*** (《從書店窗口看京都》) · Keibunsha Ichijoji<br>
   Keibunsha's book selection philosophy shows how a book can become a treasure map leading to a bookstore<br>
   [Vista Cheng・Review (2012)](https://www.vista.tw/en/blog/viewing-kyoto-from-the-bookstore-window)
 

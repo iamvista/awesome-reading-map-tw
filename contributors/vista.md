@@ -167,7 +167,7 @@
 - [《教學的技術》｜讀書心得](https://www.vista.tw/blog/i-read-chapter-1-of-teaching)：線上課程第一章心得，學習如何讓學員知道、學到與做到（2020）
 - [《教練自己》｜讀書心得](https://www.vista.tw/blog/i-watched-coach-myself-from-the)：從球場到職場的經驗，教你以自律與學習當自己的教練（2020）
 - [《未來履歷書》｜讀書心得](https://www.vista.tw/blog/i-read-future-resume-design-your)：用未來履歷書設定長期目標，提升自己在人生百年時代的市場價值（2020）
-- [《不憂鬱，哪算是工作》｜讀書心得](https://www.vista.tw/blog/i-watched-if-im-not-melancholy)：在憂鬱與煩惱中累積成就，換個角度看待工作與職場成功（2020）
+- [《不憂鬱，哪算是工作》｜讀書心得](https://www.vista.tw/blog/i-watched-if-im-not-melancholy)：輕鬆的工作難有大成就，敢直面煩惱與難題才能創造價值（2020）
 - [《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》｜讀書心得](https://www.vista.tw/blog/i-read-creating-learning-technologies-for)：職涯中年不被淘汰，學會自我思考並以終為始規劃發展（2020）
 - [《我用模組化簡報，解決99.9%的工作難題》｜推薦序](https://www.vista.tw/blog/i-use-modular-presentations-to-solve)：從目標受眾的角度出發，用模組化方法設計好簡報（2020）
 - [《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》｜推薦序](https://www.vista.tw/blog/youll-understand-at-a-glance-from)：以終為始，先想清楚簡報的目的與結論再動手製作（2019）

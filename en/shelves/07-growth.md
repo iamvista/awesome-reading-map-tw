@@ -166,7 +166,7 @@
 - ***The Money You Spend Comes Back to You: Starting the Money Spiral*** (《花掉的錢都會自己流回來》) · DaiGo<br>
   Spending is about choice and focus; take risks on your interests to find the key to success<br>
   [Vista Cheng・Review (2022)](https://www.vista.tw/en/blog/reading-experience-of-the-money-you), [Vista Cheng・Book club notes (2019)](https://www.vista.tw/en/blog/money-flows-back-book-review-wealth-mindset)
-- ***13 Atomic Habits for Multi-Career Workers*** (《斜槓族的13個原子習慣》)<br>
+- ***13 Atomic Habits for Multi-Career Workers*** (《斜槓族的13個原子習慣》) · Wang Chun-kai et al.<br>
   Thirteen authors share how good habits help people with multiple careers grow across boundaries<br>
   [Vista Cheng・Talk / interview (2021)](https://www.vista.tw/en/blog/the-13-atomic-habits-of-the)
 - ***Tadanori Yokoo in Conversation with Nine Classic Creators*** (《橫尾忠則X9位經典創作者的生命對話》) · Tadanori Yokoo<br>
@@ -199,8 +199,8 @@
 - ***The Future Resume: Designing Your Business Blueprint for a 100-Year Life*** (《未來履歷書》) · Kyosuke Takahashi, Michiaki Tanaka<br>
   Use a future resume to set long-term goals and raise your market value for a 100-year life<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-future-resume-design-your)
-- ***If It Doesn't Get You Down, It Isn't Work*** (《不憂鬱，哪算是工作》)<br>
-  Build achievements through gloom and worry, and see work and career success from a new angle<br>
+- ***If It Doesn't Get You Down, It Isn't Work*** (《不憂鬱，哪算是工作》) · Toru Kenjo, Susumu Fujita<br>
+  Easy work rarely leads to great achievement; facing worries and hard problems head-on is what creates value<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-watched-if-im-not-melancholy)
 - ***Learning Techniques for Staying Indispensable After 40*** (《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》) · Jun Ishida<br>
   Avoid being sidelined in mid-career by thinking for yourself and planning with the end in mind<br>
@@ -232,7 +232,7 @@
 - ***The Motivation Revolution: For a Generation That Won't Work Just for Money*** (《動機革命》) · Kazuhiro Obara<br>
   Link people through creativity and expertise, a guide to a life where you don't work just for money<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-watched-motivation-revolution-use-creativity)
-- ***I Hear You're Starting a Business*** (《聽說你在創業》)<br>
+- ***I Hear You're Starting a Business*** (《聽說你在創業》) · Lin Yu-sheng<br>
   Words of encouragement for founders, showing how to find meaning in life amid the hardships of starting up<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-watched-i-heard-you-are)
 - ***Get It Done!*** (《搞定！》) · David Allen<br>

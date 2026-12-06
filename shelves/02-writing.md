@@ -107,7 +107,7 @@
 - 《**為什麼提案高手都用三角形筆記？**》｜高橋晉平<br>
   建立自己的靈感資料庫，讓提案題材隨時可取用<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/why-do-proposal-masters-use-triangles)
-- 《**內容行銷的王道**》：感動人心，奪人眼球的網路行銷手法大公開<br>
+- 《**內容行銷的王道**》：感動人心，奪人眼球的網路行銷手法大公開｜成田幸久<br>
   善用內容的力量，系統學習內容產製的觀念與流程<br>
   [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
 - 《**內容的力量**》｜宗像淳<br>

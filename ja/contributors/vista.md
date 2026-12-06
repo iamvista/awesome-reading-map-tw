@@ -167,7 +167,7 @@
 - [『教える技術』（《教學的技術》）｜読書感想](https://www.vista.tw/ja/blog/i-read-chapter-1-of-teaching)：オンライン講座第1章の感想。受講者に知って、学んで、実践してもらう方法を学ぶ（2020）
 - [『自分のコーチになる』（《教練自己》）｜読書感想](https://www.vista.tw/ja/blog/i-watched-coach-myself-from-the)：コートから職場までの経験をもとに、自律と学びで自分のコーチになる方法を教える（2020）
 - [『あしたの履歴書』（《未來履歷書》）｜読書感想](https://www.vista.tw/ja/blog/i-read-future-resume-design-your)：未来の履歴書で長期目標を立て、人生100年時代の自分の市場価値を高める（2020）
-- [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）｜読書感想](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy)：憂鬱や悩みの中で成果を積み重ね、仕事と職場での成功を別の角度から見る（2020）
+- [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）｜読書感想](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy)：楽な仕事で大きな成果はめったに生まれない。悩みや難題に正面から向き合ってこそ価値が生まれる（2020）
 - [『40歳を過ぎても「会社に欠かせない人材」であるための学びの技術』（《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》）｜読書感想](https://www.vista.tw/ja/blog/i-read-creating-learning-technologies-for)：キャリアの中盤で取り残されないよう、自分で考え、終わりから逆算して成長を計画する（2020）
 - [『モジュール式プレゼンで仕事の難題の99.9％を解決する』（《我用模組化簡報，解決99.9%的工作難題》）｜推薦文](https://www.vista.tw/ja/blog/i-use-modular-presentations-to-solve)：聞き手の立場から出発し、モジュール化の手法でよいプレゼンを設計する（2020）
 - [『ひと目でわかる！NGからOKへ 職場を制するプレゼン・資料術』（《一看就懂！從NG到OK！制霸職場的簡報・資料表達術》）｜推薦文](https://www.vista.tw/ja/blog/youll-understand-at-a-glance-from)：終わりから逆算し、プレゼンの目的と結論を先に決めてから作り始める（2019）

@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 著者別索引
 
-著者 282 人、266 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 11 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
+著者 293 人、275 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 2 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
 
 | 著者 | 本 |
 |---|---|
@@ -23,6 +23,7 @@
 | アレックス・シュルツ | [『クリックで成長する』（《點擊成長》）](https://www.vista.tw/ja/blog/click-here-meta-marketing-principles) ⭐ |
 | アンガス・フレッチャー | [『原始の知恵』（《原始智慧》）](https://www.vista.tw/ja/blog/primal-intelligence) ⭐ |
 | アンジェラ・ダックワース | [『粘り抜く力：人生で成功する究極の能力』（《恆毅力》）](https://www.vista.tw/ja/blog/i-read-perseverance-the-ultimate-ability) ⭐ |
+| アンディ・スミス | [『トンボ効果』（《蜻蜓效應》）](https://www.vista.tw/ja/blog/i-watch-the-dragonfly-effect-when) |
 | アンドリュー・マカフィー | [『マシン、プラットフォーム、クラウド』（《機器、平台、群眾》）](https://www.vista.tw/ja/blog/i-read-machines-platforms-crowds-how) |
 | イアン・シェパード | [『平均値の誤解』（《平均數的誤解》）](https://www.vista.tw/ja/blog/recommended-sequence-for-the-misunderstanding-of) |
 | ヴィヴェック・ワドワ | [『テクノロジーの選択』（《科技選擇》）](https://www.vista.tw/ja/blog/i-watch-technology-choice-think-carefully) |
@@ -68,6 +69,7 @@
 | ジェームス・W・ヤング | [『アイデアを無から生む』（《創意，從無到有》）](https://www.vista.tw/ja/blog/reading-experience-of-creativity-from-scratch) ⭐ |
 | ジェームズ・アルワース | [『あなたの人生をどう測るか』（《你要如何衡量你的人生？》）](https://www.vista.tw/ja/blog/how-do-you-measure-your-life) |
 | ジェームズ・ギルモア | [『経験経済の時代』（《體驗經濟時代》）](https://www.vista.tw/ja/blog/wenjies-introduction-to-the-era-of) |
+| ジェニファー・アーカー | [『トンボ効果』（《蜻蜓效應》）](https://www.vista.tw/ja/blog/i-watch-the-dragonfly-effect-when) |
 | ジェニファー・ミューラー | [『創造性へのバイアス』（《創意的偏見》）](https://www.vista.tw/ja/blog/creative-bias-recommended-preface-enjoy-the) |
 | ジェフ・サザーランド | [『SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）』（《SCRUM》）](https://www.vista.tw/ja/blog/scrum-ai-multiplier-book-review) ⭐ |
 | ジェレミー・ミラー | [『バフェットの投資原則』（《巴菲特的投資原則》）](https://www.vista.tw/ja/blog/i-read-warren-buffetts-investment-principles) |
@@ -88,6 +90,7 @@
 | ダイナ・デナム・スミス | [『感情の過労』（《情緒過勞》）](https://www.vista.tw/ja/blog/emotionally-charged-book-review) |
 | タイラー・コーエン | [『達蜜経済学』（《達蜜經濟學》）](https://www.vista.tw/ja/blog/recommended-preface-to-dami-economics-information) |
 | ダグ・フレッチャー | [『顧客はなぜお金を払うのか』（《為什麼客戶會買單》）](https://www.vista.tw/ja/blog/why-customers-will-pay-good-professionalism) |
+| ダニエル・ディピアッツァ | [『複業の時代が来た』（《複業時代來了》）](https://www.vista.tw/ja/blog/i-watched-the-era-of-resumption) |
 | ダニエル・ピンク | [『いつがよいタイミングか』（《什麼時候是好時候》）](https://www.vista.tw/ja/blog/recommended-preface-to-when-is-a) |
 | ダライ・ラマ | [『最後の出会いで、私たちは喜びだけを語った』（《最後一次相遇，我們只談喜悅》）](https://www.vista.tw/ja/blog/i-read-the-last-time-we) |
 | ダリウス・フォルー | [『本質を考える力』（《關鍵思考力》）](https://www.vista.tw/ja/blog/i-read-key-thinking-power-learn) ⭐ |
@@ -120,6 +123,7 @@
 | ベン・カスノカ | [『人生は永遠のベータ版』（《人生是永遠的測試版》）](https://www.vista.tw/ja/blog/startup-of-you-book-review) |
 | ベン・パー | [『注目を集める科学』（《引誘科學》）](https://www.vista.tw/ja/blog/recommended-preface-to-the-science-of-1) |
 | ヘンリー・キャロル | [『インスタグラマーの成功術』（《IG玩家成功術》）](https://www.vista.tw/ja/blog/recommended-sequence-of-ig-player-success-1) |
+| ポール・アダムス | [『コミュニティ効果：小さな輪が世界を変える』（《社群效應》）](https://www.vista.tw/ja/blog/recommended-preface-to-community-effect-when) |
 | ポール・ジャーヴィス | [『一人会社を始めるための思考と課題』（《一人公司起步的思維與挑戰》）](https://www.vista.tw/ja/blog/thoughts-and-challenges-of-starting-a) |
 | ポール・ストルツ | [『心を強くする逆境指数の思考』（《強大心理韌性的逆商思維》）](https://www.vista.tw/ja/blog/rebirth-from-adversity-how-to-strengthen) |
 | マーク・シェーファー | [『AIが顧客を変える』（《AI 改變了你的客戶》）](https://www.vista.tw/ja/blog/ai-changes-your-customers-radio) ⭐ |
@@ -131,6 +135,7 @@
 | マイク・バード | [『土地が富を支配する』（《土地制富》）](https://www.vista.tw/ja/blog/land-trap-wealth-distribution) |
 | マイケル・クラウスナー | [『DEALS 取引の力』（《DEALS 交易力》）](https://www.vista.tw/ja/blog/i-watched-deals-trading-power-understand-the) |
 | マイケル・ハイアット | [『最高の一年』（《最棒的一年》）](https://www.vista.tw/ja/blog/the-best-year-5-steps-to) |
+| マイケル・ポート | [『理想の顧客を見つける』（《找出理想客戶》）](https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal) |
 | マシュー・スウィージー | [『シーン・マーケティング・モデル』（《場景行銷模式》）](https://www.vista.tw/ja/blog/vista-cocoon-diary-scenario-marketing-model) |
 | マヤ・ライチューラ | [『正しい脳トレで、パフォーマンスが上がる』（《做對大腦練習，表現就升級》）](https://www.vista.tw/ja/blog/mental-rehearsal-uncertain-times) ⭐ |
 | マルコ・イアンシティ | [『リーダーのためのデジタルトランスフォーメーション』（《領導者的數位轉型》）](https://www.vista.tw/ja/blog/i-read-digital-transformation-for-leaders) |
@@ -156,6 +161,7 @@
 | 横尾忠則 | [『横尾忠則と9人の創作者の人生対話』（《橫尾忠則X9位經典創作者的生命對話》）](https://www.vista.tw/ja/blog/reading-experience-of-tadanori-yokoo-and) |
 | 王永福 | [『プレゼンの技術』（《簡報的技術》）](https://www.vista.tw/ja/blog/presentation-technique-book-review)、[『教える技術』（《教學的技術》）](https://www.vista.tw/ja/blog/i-read-chapter-1-of-teaching)、[『人前に立つ技術』（《上台的技術》）](https://www.vista.tw/ja/blog/techniques-for-getting-on-stage-master) |
 | 王冠瑋 | [『老後の資産管理必修講座』（《老後財富管理必修課》）](https://www.vista.tw/ja/blog/wealth-management-after-retirement) |
+| 王俊凱ほか | [『複業人の13の小さな習慣』（《斜槓族的13個原子習慣》）](https://www.vista.tw/ja/blog/the-13-atomic-habits-of-the) |
 | 王智遠 | [『複利思考』（《複利思維》）](https://www.vista.tw/ja/blog/compound-interest-thinking-make-small-changes) |
 | 王直上 | [『強いブランドの成長学』（《強勢品牌成長學》）](https://www.vista.tw/ja/blog/vista-cocoon-diary-the-study-of) |
 | 王伯達 | [『計算力の時代：AIが開く第二の大分岐』（《算力時代》）](https://www.vista.tw/ja/blog/compute-age-book-review) |
@@ -171,6 +177,8 @@
 | 許朝陽 | [『全ネットマーケティング』（《全網行銷》）](https://www.vista.tw/ja/blog/reading-experience-of-whole-network-marketing) |
 | 許榮哲 | [『小説講座の王様：読者をじらす秘密』（《小說課之王》）](https://www.vista.tw/ja/blog/start-your-novel-journey-with-the) |
 | 金川顕教 | [『高所得者の効率的な読書術』（《高所得者的高效閱讀法》）](https://www.vista.tw/ja/blog/recommended-preface-to-efficient-reading-methods) ⭐ |
+| 恵文社一乗寺店 | [『本屋の窓から京都を見る』（《從書店窗口看京都》）](https://www.vista.tw/ja/blog/viewing-kyoto-from-the-bookstore-window) |
+| 見城徹 | [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy) |
 | 古屋悟司 | [『数字力こそ稼ぐ力』（《數字力就是賺錢力》）](https://www.vista.tw/ja/blog/entrepreneurship-of-style-flower-shop-re-understanding) |
 | 古川武士 | [『20%に集中する高密度仕事術』（《聚焦20%高密度工作力》）](https://www.vista.tw/ja/blog/focus-20-high-density-work)、[『理想の人生をつくる習慣大全』（《打造理想人生的習慣大全》）](https://www.vista.tw/ja/blog/recommended-preface-to-a-complete-collection) |
 | 古田足日 | [『宿題代行株式会社』（《代做功課股份有限公司》）](https://www.vista.tw/ja/blog/i-watched-homework-doing-co-ltd) |
@@ -192,6 +200,7 @@
 | 勝間和代 | [『年収を10倍にする時間投資法』（《年收入增加10倍的時間投資法》）](https://www.vista.tw/ja/blog/what-time-investment-method-to-increase) |
 | 新名史典 | [『17勝1敗！勝率を上げるプレゼン強化術』（《17勝1敗！高勝率簡報強化術》）](https://www.vista.tw/ja/blog/presentation-17-wins-1-loss-book-review) |
 | 森川亮 | [『シンプルに考える』（《簡單思考》）](https://www.vista.tw/ja/blog/simple-thinking-lines-former-ceo-reveals) |
+| 成田幸久 | [『コンテンツマーケティングの王道』（《內容行銷的王道》）](https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of) |
 | 成毛眞 | [『スーパーアウトプット！黄金の出力術』（《Super Output！黃金輸出術》）](https://www.vista.tw/ja/blog/i-watch-super-output-gold-output-technique) |
 | 西野亮廣 | [『変わらなければ生き残れない』（《不改變就無法生存》）](https://www.vista.tw/ja/blog/want-to-build-a-personal-brand-1) |
 | 税所弘 | [『朝型人間の新しい生活術』（《晨型人的新生活實踐術》）](https://www.vista.tw/ja/blog/recommended-preface-to-new-life-practices) |
@@ -228,6 +237,7 @@
 | 藤井孝一 | [『大人の週末起業』（《大人的周末創業》）](https://www.vista.tw/ja/blog/recommended-preface-to-adults-weekend-entrepreneurship) |
 | 藤村正宏 | [『つながりで売れ続ける』（《靠關係就能賣不停》）](https://www.vista.tw/ja/blog/recommended-preface-to-relying-on-relationships) |
 | 藤拓弘 | [『大成功するピアノ教室のマーケティング大全』（《超成功鋼琴教室行銷大全》）](https://www.vista.tw/ja/blog/i-read-super-successful-piano-classroom) |
+| 藤田晋 | [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy) |
 | 内田和成 | [『アイデアを生む20の引き出し』（《創意的20個抽屜》）](https://www.vista.tw/ja/blog/inspiration-unlocked-use-20-drawers-of)、[『創造的思考の日々の練習』（《創意思考的日常練習》）](https://www.vista.tw/ja/blog/i-read-daily-practice-of-creative) |
 | 梅塔 | [『利他の貯金通帳』（《利他存摺》）](https://www.vista.tw/ja/blog/altruistic-passbook-accumulate-every-day-and) |
 | 樋口裕一 | [『頭のいい人は「質問」で差をつける』（《精準提問的關鍵技巧》）](https://www.vista.tw/ja/blog/precision-questioning-skills-ai-era) ⭐ |
@@ -257,6 +267,7 @@
 | 劉揚銘 | [『会社を辞めても、けっこううまくやっている』（《離開公司，我過得還不錯》）](https://www.vista.tw/ja/blog/want-to-become-a-freelance-worker) |
 | 劉奕酉 | [『モジュール式プレゼンで仕事の難題の99.9％を解決する』（《我用模組化簡報，解決99.9%的工作難題》）](https://www.vista.tw/ja/blog/i-use-modular-presentations-to-solve)、[『自律から自由へ』（《自律到自由的本事》）](https://www.vista.tw/ja/blog/discipline-to-freedom-liu-yiyou) |
 | 梁志成 | [『ソーシャル・インフルエンス：SOCIAL ROI』（《社交影響力》）](https://www.vista.tw/ja/blog/social-influence-social-roi-we-are-all) |
+| 林育聖 | [『起業するんだって？』（《聽說你在創業》）](https://www.vista.tw/ja/blog/i-watched-i-heard-you-are) |
 | 林郁棠 | [『お札級の文章：20の売れるコピー講座』（《鈔級文字》）](https://www.vista.tw/ja/blog/i-watched-banknote-grade-writing-creating-super)、[『お札級の文章力』（《鈔級文字力》）](https://www.vista.tw/ja/blog/recommended-preface-to-cash-level-literary-power) |
 | 林克威 | [『起業は1から始める』（《創業。從１開始》）](https://www.vista.tw/ja/blog/entrepreneurship-start-from-1-from-0) |
 | 林長揚 | [『ものぐさ図解プレゼン術』（《懶人圖解簡報術》）](https://www.vista.tw/ja/blog/i-read-the-lazy-mans-illustrated) |
@@ -291,13 +302,4 @@
 ## 著者不明
 
 - [『ヴィスタの巣ごもり日記』（《維斯塔繭居日記》）](https://www.vista.tw/ja/blog/diary-of-the-vesta-cocoon-reading)
-- [『コミュニティ効果：小さな輪が世界を変える』（《社群效應》）](https://www.vista.tw/ja/blog/recommended-preface-to-community-effect-when)
-- [『コンテンツマーケティングの王道』（《內容行銷的王道》）](https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of)
-- [『トンボ効果』（《蜻蜓效應》）](https://www.vista.tw/ja/blog/i-watch-the-dragonfly-effect-when)
-- [『起業するんだって？』（《聽說你在創業》）](https://www.vista.tw/ja/blog/i-watched-i-heard-you-are)
 - [『蔦屋の謎を解く：TSUTAYAの未来生活提案ラボ』（《解謎蔦屋》）](https://www.vista.tw/ja/blog/tsutaya-bookstore-taught-me-user-management)
-- [『複業の時代が来た』（《複業時代來了》）](https://www.vista.tw/ja/blog/i-watched-the-era-of-resumption)
-- [『複業人の13の小さな習慣』（《斜槓族的13個原子習慣》）](https://www.vista.tw/ja/blog/the-13-atomic-habits-of-the)
-- [『本屋の窓から京都を見る』（《從書店窗口看京都》）](https://www.vista.tw/ja/blog/viewing-kyoto-from-the-bookstore-window)
-- [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy)
-- [『理想の顧客を見つける』（《找出理想客戶》）](https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal)

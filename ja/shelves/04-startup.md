@@ -46,7 +46,7 @@
 - 『**知識の複利**』（繁体字版：《知識複利》）｜何則文、高永祺<br>
   効果的なアウトプットを起点に、知識を体系的に蓄積して専門家型の個人ブランドを築く<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-read-knowledge-compound-interest-strategies)
-- 『**複業の時代が来た**』（繁体字版：《複業時代來了》）<br>
+- 『**複業の時代が来た**』（繁体字版：《複業時代來了》）｜ダニエル・ディピアッツァ<br>
   π型人材からギグエコノミーまで、複数の仕事で複数の収入をつくる方法を学ぶ<br>
   [Vista Cheng・読書感想（2023）](https://www.vista.tw/ja/blog/i-watched-the-era-of-resumption)
 - 『**ゼロからの起業**』（繁体字版：《從０創業》）｜吉江勝、北野哲正<br>
@@ -58,7 +58,7 @@
 - 『**個人メディアで百万を稼ぐ法則**』（繁体字版：《自媒體百萬獲利法則》）｜許維真<br>
   推薦文。素人でも誠実な共有と実践を重ねれば、一歩ずつ個人メディアを育てられる<br>
   [Vista Cheng・推薦文（2021）](https://www.vista.tw/ja/blog/recommended-preface-to-the-rules-of)、[Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-read-the-rules-of-profiting)
-- 『**複業人の13の小さな習慣**』（繁体字版：《斜槓族的13個原子習慣》）<br>
+- 『**複業人の13の小さな習慣**』（繁体字版：《斜槓族的13個原子習慣》）｜王俊凱ほか<br>
   13人の著者が、複数の肩書きを持つ人がよい習慣で分野を越えて活躍する方法を語る<br>
   [Vista Cheng・講演・インタビュー（2021）](https://www.vista.tw/ja/blog/the-13-atomic-habits-of-the)
 - 『**自分のために働く9つのステップ**』（繁体字版：《為自己工作的九個步驟》）｜ケーリー・オバーブルナー<br>
@@ -106,7 +106,7 @@
 - 『**会社に行かずにもっと稼ぐ**』（繁体字版：《不上班賺更多》）｜エマ・ギャノン<br>
   複合型キャリアで複数の収入源をつくり、自分なりの成功モデルを描く<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/earn-more-without-working-a-composite)
-- 『**理想の顧客を見つける**』（繁体字版：《找出理想客戶》）<br>
+- 『**理想の顧客を見つける**』（繁体字版：《找出理想客戶》）｜マイケル・ポート<br>
   フリーランスが16の秘訣で事業の青写真を描き、理想の顧客を見つける<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal)
 - 『**夢で食べていく**』（繁体字版：《夢想可以當飯吃》）｜ピート・ウィリアムズ<br>
@@ -130,7 +130,7 @@
 - 『**夢をかなえる！ハンドメイド魂を目覚めさせる**』（繁体字版：《夢想成真！喚醒你的手作魂》）｜田中正志<br>
   手づくりの趣味を商品にするための100のこと。コンテンツでブランドに付加価値をつける<br>
   [Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-watched-dreams-come-true-awakening)
-- 『**起業するんだって？**』（繁体字版：《聽說你在創業》）<br>
+- 『**起業するんだって？**』（繁体字版：《聽說你在創業》）｜林育聖<br>
   起業家への励まし。苦難の中にこそ人生の意味を見いだすことができる<br>
   [Vista Cheng・読書感想（2019）](https://www.vista.tw/ja/blog/i-watched-i-heard-you-are)
 - 『**CAN DOの仕事術**』（繁体字版：《CAN DO工作學》）｜浦孟涵<br>

@@ -112,7 +112,7 @@
 |---|---|---|---|
 | 《打造爆紅集客力》 | 蓋布瑞・溫伯格、賈斯汀・梅爾斯 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-building-popular-jukeli-1) |
 | 《企業創生3．台灣新賽道》 | 黃日燦 | [商業、經濟與產業](shelves/09-business.md)、[管理、領導與團隊](shelves/06-leadership.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/enterprise-creation-new-track) |
-| 《找出理想客戶》 |  | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal) |
+| 《找出理想客戶》 | 麥可．波特 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal) |
 | 《投資最重要的事》 | 霍華・馬克斯 | [商業、經濟與產業](shelves/09-business.md) | [Vista Cheng・讀書心得（2017）](https://www.vista.tw/blog/reading-experience-of-the-most-important) |
 | 《亞馬遜數位成長思維》 | 約翰・羅斯曼 | [商業、經濟與產業](shelves/09-business.md)、[管理、領導與團隊](shelves/06-leadership.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/think-like-amazon-digital-growth) |
 | 《物流致勝》 | 角井亮一 | [商業、經濟與產業](shelves/09-business.md) | [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-logistics-winning-e-commerce) |
@@ -652,7 +652,7 @@
 
 | 書名 | 作者 | 書架 | 心得 |
 |---|---|---|---|
-| 《內容行銷的王道》 |  | [行銷、品牌與社群](shelves/03-marketing.md)、[寫作、文案與內容創作](shelves/02-writing.md) | [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of) |
+| 《內容行銷的王道》 | 成田幸久 | [行銷、品牌與社群](shelves/03-marketing.md)、[寫作、文案與內容創作](shelves/02-writing.md) | [Vista Cheng・推薦序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of) |
 
 ## 境好出版
 
@@ -723,7 +723,7 @@
 | 書名 | 作者 | 書架 | 心得 |
 |---|---|---|---|
 | 《不小心就少了5公斤！49道蔬菜做的偽麵條料理》 | 村山由紀子 | [人文、歷史、傳記與生活](shelves/10-humanities.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watched-accidentally-lost-5-kilograms) |
-| 《不憂鬱，哪算是工作》 |  | [職場、溝通與職涯](shelves/05-career.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-if-im-not-melancholy) |
+| 《不憂鬱，哪算是工作》 | 見城徹、藤田晉 | [職場、溝通與職涯](shelves/05-career.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-if-im-not-melancholy) |
 | 《五十歲，我走到了烏江邊》 | 慕凡 | [人文、歷史、傳記與生活](shelves/10-humanities.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/mufan-wujiang-memoir-book-review) |
 | 《用LINE貼圖月入30萬！下載率NO.1的香蕉人角色經濟必勝技》 | 楊劍雄 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2015）](https://www.vista.tw/blog/earn-300000-per-month-with-line) |
 | 《在網上讓「女性」搶購》 | 谷本理惠子 | [寫作、文案與內容創作](shelves/02-writing.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-read-making-women-buy-online) |
@@ -731,13 +731,13 @@
 | 《自流量生活》 | 斯科特．福克斯 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watch-self-traffic-life-creating-a) |
 | 《快速打造超人氣網站》 | 史蒂芬妮・戴蒙 | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2015）](https://www.vista.tw/blog/quickly-build-a-super-popular-website) |
 | 《社交影響力》 | 梁志成 | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2015）](https://www.vista.tw/blog/social-influence-social-roi-we-are-all) |
-| 《社群效應》 |  | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2012）](https://www.vista.tw/blog/recommended-preface-to-community-effect-when) |
+| 《社群效應》 | Paul Adams | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2012）](https://www.vista.tw/blog/recommended-preface-to-community-effect-when) |
 | 《動機革命》 | 尾原和啓 | [職場、溝通與職涯](shelves/05-career.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-motivation-revolution-use-creativity) |
 | 《從０創業》 | 吉江勝、北野哲正 | [創業、一人公司與斜槓](shelves/04-startup.md) | [Vista Cheng・讀書心得（2023）](https://www.vista.tw/blog/i-read-starting-a-business-from) |
 | 《從0開始的獲利模式》 | 于為暢 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2017）](https://www.vista.tw/blog/i-read-profit-model-from-zero) |
-| 《從書店窗口看京都》 |  | [人文、歷史、傳記與生活](shelves/10-humanities.md)、[閱讀、筆記與學習方法](shelves/01-reading.md) | [Vista Cheng・讀書心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window) |
+| 《從書店窗口看京都》 | 惠文社一乘寺店 | [人文、歷史、傳記與生活](shelves/10-humanities.md)、[閱讀、筆記與學習方法](shelves/01-reading.md) | [Vista Cheng・讀書心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window) |
 | 《敘事弧》 | 傑克・哈特 | [寫作、文案與內容創作](shelves/02-writing.md) | [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize) |
-| 《斜槓族的13個原子習慣》 |  | [創業、一人公司與斜槓](shelves/04-startup.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・講座與訪談（2021）](https://www.vista.tw/blog/the-13-atomic-habits-of-the) |
+| 《斜槓族的13個原子習慣》 | 王俊凱等 | [創業、一人公司與斜槓](shelves/04-startup.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・講座與訪談（2021）](https://www.vista.tw/blog/the-13-atomic-habits-of-the) |
 | 《現學現用的麥肯錫思考技術》 | 周國元 | [職場、溝通與職涯](shelves/05-career.md)、[寫作、文案與內容創作](shelves/02-writing.md) | [Vista Cheng・推薦序（2024）](https://www.vista.tw/blog/recommended-preface-to-mckinsey-thinking-techniques) |
 | 《設計舒適的家》 | Flora | [人文、歷史、傳記與生活](shelves/10-humanities.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-read-designing-a-comfortable-home) |
 | 《超成功鋼琴教室行銷大全》 | 藤拓弘 | [行銷、品牌與社群](shelves/03-marketing.md)、[創業、一人公司與斜槓](shelves/04-startup.md) | [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-super-successful-piano-classroom) |
@@ -748,10 +748,10 @@
 | 《電腦玩物站長的筆記思考術》 | Esor | [閱讀、筆記與學習方法](shelves/01-reading.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique) |
 | 《夢想成真！喚醒你的手作魂》 | 田中正志 | [創業、一人公司與斜槓](shelves/04-startup.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening) |
 | 《維斯塔繭居日記》 |  | [自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading) |
-| 《蜻蜓效應》 |  | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
-| 《複業時代來了》 |  | [創業、一人公司與斜槓](shelves/04-startup.md)、[職場、溝通與職涯](shelves/05-career.md) | [Vista Cheng・讀書心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
+| 《蜻蜓效應》 | 珍妮佛．艾克、安迪．史密斯 | [行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
+| 《複業時代來了》 | Daniel DiPiazza | [創業、一人公司與斜槓](shelves/04-startup.md)、[職場、溝通與職涯](shelves/05-career.md) | [Vista Cheng・讀書心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
 | 《學校不會教的人生閱讀課》 | 宋怡慧 | [閱讀、筆記與學習方法](shelves/01-reading.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/life-reading-ai-era) |
 | 《識人之明》 | 理查．戴維斯 | [管理、領導與團隊](shelves/06-leadership.md)、[職場、溝通與職涯](shelves/05-career.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/good-judgment-book-review) |
-| 《聽說你在創業》 |  | [創業、一人公司與斜槓](shelves/04-startup.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-i-heard-you-are) |
+| 《聽說你在創業》 | 林育聖 | [創業、一人公司與斜槓](shelves/04-startup.md)、[自我成長、習慣與心態](shelves/07-growth.md) | [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-i-heard-you-are) |
 | 《Super Output！黃金輸出術》 | 成毛真 | [閱讀、筆記與學習方法](shelves/01-reading.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/i-watch-super-output-gold-output-technique) |
 | 《The Model》 | 福田康隆 | [商業、經濟與產業](shelves/09-business.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck) |

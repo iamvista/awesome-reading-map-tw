@@ -44,7 +44,7 @@
 - 《**知识复利**》：将内容变现，打造专家型个人品牌的策略｜何则文、高永祺<br>
   从有效输出出发，系统化累积内容与知识打造专家型个人品牌<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-knowledge-compound-interest-strategies)
-- 《**复业时代来了**》：多重职业创造多份收入，过一个财富自由的人生<br>
+- 《**复业时代来了**》：多重职业创造多份收入，过一个财富自由的人生｜Daniel DiPiazza<br>
   从π型人到零工经济，学习用多重职业创造多份收入<br>
   [Vista Cheng・读书心得（2023）](https://www.vista.tw/blog/i-watched-the-era-of-resumption)
 - 《**从０创业**》：如何让经验、知识变黄金｜吉江胜、北野哲正<br>
@@ -56,7 +56,7 @@
 - 《**自媒体百万获利法则**》：写给完全素人的「3333网路获利计划」｜许维真<br>
   素人也能靠真诚分享与实践，一步步经营自媒体<br>
   [Vista Cheng・推荐序（2021）](https://www.vista.tw/blog/recommended-preface-to-the-rules-of)、[Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-read-the-rules-of-profiting)
-- 《**斜杠族的13个原子习惯**》：建立正确习惯，改变未来人生<br>
+- 《**斜杠族的13个原子习惯**》：建立正确习惯，改变未来人生｜王俊凯等<br>
   十三位作者分享斜杠族如何靠好习惯跨界发展<br>
   [Vista Cheng・讲座与访谈（2021）](https://www.vista.tw/blog/the-13-atomic-habits-of-the)
 - 《**为自己工作的九个步骤**》：未来职场出路计划｜凯利．欧柏布纳<br>
@@ -104,7 +104,7 @@
 - 《**不上班赚更多**》：复合式职涯创造自主人生，生活不将就、工时变自由｜艾玛・甘侬<br>
   用复合式职涯打造多元收入，勾勒属于自己的成功模式<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/earn-more-without-working-a-composite)
-- 《**找出理想客户**》：行销自己来、案子接不完的16个稳赢秘诀<br>
+- 《**找出理想客户**》：行销自己来、案子接不完的16个稳赢秘诀｜麦可．波特<br>
   独立工作者用16个秘诀勾勒事业蓝图，找到理想客户<br>
   [Vista Cheng・推荐序（2019）](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal)
 - 《**梦想可以当饭吃**》：小经营也能赚大钱的获利翻倍关键｜皮特・威廉斯<br>
@@ -128,7 +128,7 @@
 - 《**梦想成真！唤醒你的手作魂**》：从兴趣到贩售的必作事项100｜田中正志<br>
   把手作兴趣商品化的100件事，用内容替品牌加值<br>
   [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening)
-- 《**听说你在创业**》：长的是磨难，短的是人生<br>
+- 《**听说你在创业**》：长的是磨难，短的是人生｜林育圣<br>
   写给创业者的鼓励，在磨难中看见人生的意义<br>
   [Vista Cheng・读书心得（2019）](https://www.vista.tw/blog/i-watched-i-heard-you-are)
 - 《**CAN DO工作学**》：遇到挑战先说Yes，让今天的坏遭遇变成明天的好故事｜浦孟涵<br>

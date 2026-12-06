@@ -154,7 +154,7 @@
 - ***The Shopping Revolution*** (《購物革命》) · Barbara Kahn<br>
   Show a product's unique value starting from the customer's pleasure, advantage and benefit<br>
   [Vista Cheng・Foreword (2020)](https://www.vista.tw/en/blog/recommended-preface-to-shopping-revolution-to)
-- ***Finding Your Ideal Clients: 16 Tips for Marketing Yourself and Never Running Out of Work*** (《找出理想客戶》)<br>
+- ***Finding Your Ideal Clients: 16 Tips for Marketing Yourself and Never Running Out of Work*** (《找出理想客戶》) · Michael Port<br>
   Sixteen tips for independent workers to map out their business and find ideal clients<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-finding-your-ideal)
 - ***Why Customers Buy: Good Expertise Doesn't Need Selling*** (《為什麼客戶會買單》) · Tom McMakin, Doug Fletcher<br>
@@ -184,7 +184,7 @@
 - ***Have You Written Today? Deep Writing Practice for a Multi-Career Life*** (《你今天寫了沒？》) · Kim Min-sik<br>
   Write your self-introduction like an ad so the world can find you through social media<br>
   [Vista Cheng・Excerpt (2018)](https://www.vista.tw/en/blog/have-you-written-today-book-excerpt-1)
-- ***The Dragonfly Effect*** (《蜻蜓效應》)<br>
+- ***The Dragonfly Effect*** (《蜻蜓效應》) · Jennifer Aaker, Andy Smith<br>
   Build communities with four wings: focus, grab attention, engage and take action<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-watch-the-dragonfly-effect-when)
 - ***The Digital Marketing Textbook: Omnichannel Profit Management with Big Data*** (《數位行銷教科書》) · Yukihiro Makita<br>
@@ -199,7 +199,7 @@
 - ***E-commerce Zero to One*** (《電商 Zero to One》) · Liu Chia-sheng<br>
   Running an e-commerce business from scratch with a hacker spirit, from the founder of a nut brand<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/i-watched-e-commerce-zero-to-one-from-0-to)
-- ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》)<br>
+- ***The Royal Road of Content Marketing: Moving Hearts and Catching Eyes Online*** (《內容行銷的王道》) · Yukihisa Narita<br>
   Harness the power of content and learn the concepts and process of content production systematically<br>
   [Vista Cheng・Foreword (2018)](https://www.vista.tw/en/blog/recommended-preface-to-the-king-of)
 - ***The Power of Content*** (《內容的力量》) · Jun Munakata<br>
@@ -232,7 +232,7 @@
 - ***The Age of Curation: Finding Connections in Fragmented Information*** (《策展的時代》) · Toshinao Sasaki<br>
   When information is no longer scarce, the ability to curate becomes the core skill<br>
   [Vista Cheng・Foreword (2012)](https://www.vista.tw/en/blog/recommended-preface-to-the-era-of)
-- ***The Community Effect: How Small Circles Change the World*** (《社群效應》)<br>
+- ***The Community Effect: How Small Circles Change the World*** (《社群效應》) · Paul Adams<br>
   How small circles on social networks show the ways communities change our lives<br>
   [Vista Cheng・Foreword (2012)](https://www.vista.tw/en/blog/recommended-preface-to-community-effect-when)
 

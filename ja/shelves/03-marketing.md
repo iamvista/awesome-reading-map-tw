@@ -154,7 +154,7 @@
 - 『**ショッピング革命**』（繁体字版：《購物革命》）｜バーバラ・カーン<br>
   顧客の楽しさ、優位性、利益から出発し、商品の独自の価値を示す<br>
   [Vista Cheng・推薦文（2020）](https://www.vista.tw/ja/blog/recommended-preface-to-shopping-revolution-to)
-- 『**理想の顧客を見つける**』（繁体字版：《找出理想客戶》）<br>
+- 『**理想の顧客を見つける**』（繁体字版：《找出理想客戶》）｜マイケル・ポート<br>
   フリーランスが16の秘訣で事業の青写真を描き、理想の顧客を見つける<br>
   [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-finding-your-ideal)
 - 『**顧客はなぜお金を払うのか**』（繁体字版：《為什麼客戶會買單》）｜トム・マクメイキン、ダグ・フレッチャー<br>
@@ -184,7 +184,7 @@
 - 『**今日はもう書いた？**』（繁体字版：《你今天寫了沒？》）｜キム・ミンシク<br>
   自己紹介を広告のように書き、SNSを通じて世界に自分を知ってもらう<br>
   [Vista Cheng・抜き書き（2018）](https://www.vista.tw/ja/blog/have-you-written-today-book-excerpt-1)
-- 『**トンボ効果**』（繁体字版：《蜻蜓效應》）<br>
+- 『**トンボ効果**』（繁体字版：《蜻蜓效應》）｜ジェニファー・アーカー、アンディ・スミス<br>
   要点をつかむ、注目を集める、関係を築く、行動を起こすの四枚の羽でSNSを運営する<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-watch-the-dragonfly-effect-when)
 - 『**デジタルマーケティングの教科書**』（繁体字版：《數位行銷教科書》）｜牧田幸裕<br>
@@ -199,7 +199,7 @@
 - 『**EC Zero to One：0から1へ**』（繁体字版：《電商 Zero to One》）｜劉家昇<br>
   ゼロからECを経営する。ハック精神でナッツのネットショップの実践経験を共有する<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/i-watched-e-commerce-zero-to-one-from-0-to)
-- 『**コンテンツマーケティングの王道**』（繁体字版：《內容行銷的王道》）<br>
+- 『**コンテンツマーケティングの王道**』（繁体字版：《內容行銷的王道》）｜成田幸久<br>
   コンテンツの力を活かし、コンテンツ制作の考え方とプロセスを体系的に学ぶ<br>
   [Vista Cheng・推薦文（2018）](https://www.vista.tw/ja/blog/recommended-preface-to-the-king-of)
 - 『**コンテンツの力**』（繁体字版：《內容的力量》）｜宗像淳<br>
@@ -232,7 +232,7 @@
 - 『**キュレーションの時代**』（繁体字版：《策展的時代》）｜佐々木俊尚<br>
   情報が希少でなくなった時代、キュレーションできることこそが核となる力<br>
   [Vista Cheng・推薦文（2012）](https://www.vista.tw/ja/blog/recommended-preface-to-the-era-of)
-- 『**コミュニティ効果：小さな輪が世界を変える**』（繁体字版：《社群效應》）<br>
+- 『**コミュニティ効果：小さな輪が世界を変える**』（繁体字版：《社群效應》）｜ポール・アダムス<br>
   SNSの小さな輪から、コミュニティが私たちの生活をどう変えるのかを見る<br>
   [Vista Cheng・推薦文（2012）](https://www.vista.tw/ja/blog/recommended-preface-to-community-effect-when)
 

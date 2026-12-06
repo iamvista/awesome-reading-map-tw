@@ -164,7 +164,7 @@
 - 《**花掉的錢都會自己流回來**》：啟動「金錢螺旋」，用錢越多反而更有錢｜Daigo<br>
   花錢重在選擇與集中，為興趣冒險找到成功的鑰匙<br>
   [Vista Cheng・讀書心得（2022）](https://www.vista.tw/blog/reading-experience-of-the-money-you)、[Vista Cheng・讀書會紀錄（2019）](https://www.vista.tw/blog/money-flows-back-book-review-wealth-mindset)
-- 《**斜槓族的13個原子習慣**》：建立正確習慣，改變未來人生<br>
+- 《**斜槓族的13個原子習慣**》：建立正確習慣，改變未來人生｜王俊凱等<br>
   十三位作者分享斜槓族如何靠好習慣跨界發展<br>
   [Vista Cheng・講座與訪談（2021）](https://www.vista.tw/blog/the-13-atomic-habits-of-the)
 - 《**橫尾忠則X9位經典創作者的生命對話**》｜橫尾忠則<br>
@@ -197,8 +197,8 @@
 - 《**未來履歷書**》：人生100年時代，設計你的未來商業藍圖｜高橋恭介、田中道昭<br>
   用未來履歷書設定長期目標，提升自己在人生百年時代的市場價值<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-read-future-resume-design-your)
-- 《**不憂鬱，哪算是工作**》：你一定要知道的職場成功術<br>
-  在憂鬱與煩惱中累積成就，換個角度看待工作與職場成功<br>
+- 《**不憂鬱，哪算是工作**》：你一定要知道的職場成功術｜見城徹、藤田晉<br>
+  輕鬆的工作難有大成就，敢直面煩惱與難題才能創造價值<br>
   [Vista Cheng・讀書心得（2020）](https://www.vista.tw/blog/i-watched-if-im-not-melancholy)
 - 《**打造年過40仍是「公司不可或缺的人才」價值的學習的技術**》｜石田淳<br>
   職涯中年不被淘汰，學會自我思考並以終為始規劃發展<br>
@@ -230,7 +230,7 @@
 - 《**動機革命**》：寫給不想為了錢工作的世代｜尾原和啓<br>
   用創意與專業連結緣份，找到不為了錢工作的人生使用說明書<br>
   [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-motivation-revolution-use-creativity)
-- 《**聽說你在創業**》：長的是磨難，短的是人生<br>
+- 《**聽說你在創業**》：長的是磨難，短的是人生｜林育聖<br>
   寫給創業者的鼓勵，在磨難中看見人生的意義<br>
   [Vista Cheng・讀書心得（2019）](https://www.vista.tw/blog/i-watched-i-heard-you-are)
 - 《**搞定！**》｜戴維．艾倫<br>

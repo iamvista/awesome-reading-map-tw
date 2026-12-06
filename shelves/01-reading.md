@@ -83,7 +83,7 @@
 - 《**網路讓我們變笨？**》：數位科技正在改變我們的大腦、思考與閱讀行為｜尼可拉斯．卡爾<br>
   反思網路如何改變大腦與閱讀，找回與世界對話的深度思緒<br>
   [Vista Cheng・讀書心得（2015）](https://www.vista.tw/blog/is-the-internet-making-us-dumb)
-- 《**從書店窗口看京都**》<br>
+- 《**從書店窗口看京都**》｜惠文社一乘寺店<br>
   從惠文社的選書哲學，看一本書如何成為通往書店的藏寶圖<br>
   [Vista Cheng・讀書心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window)
 

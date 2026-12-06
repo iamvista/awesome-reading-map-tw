@@ -107,7 +107,7 @@
 - 《**为什么提案高手都用三角形笔记？**》｜高桥晋平<br>
   建立自己的灵感资料库，让提案题材随时可取用<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/why-do-proposal-masters-use-triangles)
-- 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开<br>
+- 《**内容行销的王道**》：感动人心，夺人眼球的网路行销手法大公开｜成田幸久<br>
   善用内容的力量，系统学习内容产制的观念与流程<br>
   [Vista Cheng・推荐序（2018）](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
 - 《**内容的力量**》｜宗像淳<br>

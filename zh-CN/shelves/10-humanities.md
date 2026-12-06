@@ -83,7 +83,7 @@
 - 《**金钱的灵魂**》｜琳恩．崔斯特<br>
   用三千元做读后实验，体会金钱流动带来的连结与影响<br>
   [Vista Cheng・读书心得（2018）](https://www.vista.tw/blog/the-soul-of-money-post-reading-experiment)
-- 《**从书店窗口看京都**》<br>
+- 《**从书店窗口看京都**》｜惠文社一乘寺店<br>
   从惠文社的选书哲学，看一本书如何成为通往书店的藏宝图<br>
   [Vista Cheng・读书心得（2012）](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window)
 

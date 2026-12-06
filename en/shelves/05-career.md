@@ -127,7 +127,7 @@
 - ***McKinsey Thinking Techniques You Can Use Right Away*** (《現學現用的麥肯錫思考技術》) · Chou Kuo-yuan<br>
   Apply McKinsey's thinking techniques right away to presentations, logical expression and writing<br>
   [Vista Cheng・Foreword (2024)](https://www.vista.tw/en/blog/recommended-preface-to-mckinsey-thinking-techniques)
-- ***The Age of Multiple Careers*** (《複業時代來了》)<br>
+- ***The Age of Multiple Careers*** (《複業時代來了》) · Daniel DiPiazza<br>
   From pi-shaped people to the gig economy, learn to earn multiple incomes through multiple careers<br>
   [Vista Cheng・Review (2023)](https://www.vista.tw/en/blog/i-watched-the-era-of-resumption)
 - ***You Can Be More Than an Office Worker: A 27-Day Plan for a Side Business*** (《你可以不只是上班族》) · Chris Guillebeau<br>
@@ -160,8 +160,8 @@
 - ***The Future Resume: Designing Your Business Blueprint for a 100-Year Life*** (《未來履歷書》) · Kyosuke Takahashi, Michiaki Tanaka<br>
   Use a future resume to set long-term goals and raise your market value for a 100-year life<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-read-future-resume-design-your)
-- ***If It Doesn't Get You Down, It Isn't Work*** (《不憂鬱，哪算是工作》)<br>
-  Build achievements through gloom and worry, and see work and career success from a new angle<br>
+- ***If It Doesn't Get You Down, It Isn't Work*** (《不憂鬱，哪算是工作》) · Toru Kenjo, Susumu Fujita<br>
+  Easy work rarely leads to great achievement; facing worries and hard problems head-on is what creates value<br>
   [Vista Cheng・Review (2020)](https://www.vista.tw/en/blog/i-watched-if-im-not-melancholy)
 - ***Learning Techniques for Staying Indispensable After 40*** (《打造年過40仍是「公司不可或缺的人才」價值的學習的技術》) · Jun Ishida<br>
   Avoid being sidelined in mid-career by thinking for yourself and planning with the end in mind<br>

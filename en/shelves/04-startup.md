@@ -46,7 +46,7 @@
 - ***Knowledge Compounding: Monetizing Content and Building an Expert Personal Brand*** (《知識複利》) · Ho Tse-wen, Kao Yung-chi<br>
   Build an expert personal brand by producing effective output and systematically accumulating content and knowledge<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-read-knowledge-compound-interest-strategies)
-- ***The Age of Multiple Careers*** (《複業時代來了》)<br>
+- ***The Age of Multiple Careers*** (《複業時代來了》) · Daniel DiPiazza<br>
   From pi-shaped people to the gig economy, learn to earn multiple incomes through multiple careers<br>
   [Vista Cheng・Review (2023)](https://www.vista.tw/en/blog/i-watched-the-era-of-resumption)
 - ***Starting a Business from Zero: Turning Experience and Knowledge into Gold*** (《從０創業》) · Masaru Yoshie, Tetsumasa Kitano<br>
@@ -58,7 +58,7 @@
 - ***Rules for Earning a Million from Self-Media: The 3333 Online Profit Plan for Complete Beginners*** (《自媒體百萬獲利法則》) · Hsu Wei-chen<br>
   Through sincere sharing and practice, even beginners can build their own self-media<br>
   [Vista Cheng・Foreword (2021)](https://www.vista.tw/en/blog/recommended-preface-to-the-rules-of), [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-read-the-rules-of-profiting)
-- ***13 Atomic Habits for Multi-Career Workers*** (《斜槓族的13個原子習慣》)<br>
+- ***13 Atomic Habits for Multi-Career Workers*** (《斜槓族的13個原子習慣》) · Wang Chun-kai et al.<br>
   Thirteen authors share how good habits help people with multiple careers grow across boundaries<br>
   [Vista Cheng・Talk / interview (2021)](https://www.vista.tw/en/blog/the-13-atomic-habits-of-the)
 - ***Nine Steps to Working for Yourself*** (《為自己工作的九個步驟》) · Kary Oberbrunner<br>
@@ -106,7 +106,7 @@
 - ***Earn More Without a Day Job: An Independent Life Through a Multi-Track Career*** (《不上班賺更多》) · Emma Gannon<br>
   Build multiple income streams with a multi-track career and define your own model of success<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/earn-more-without-working-a-composite)
-- ***Finding Your Ideal Clients: 16 Tips for Marketing Yourself and Never Running Out of Work*** (《找出理想客戶》)<br>
+- ***Finding Your Ideal Clients: 16 Tips for Marketing Yourself and Never Running Out of Work*** (《找出理想客戶》) · Michael Port<br>
   Sixteen tips for independent workers to map out their business and find ideal clients<br>
   [Vista Cheng・Foreword (2019)](https://www.vista.tw/en/blog/recommended-preface-to-finding-your-ideal)
 - ***Cadence: A Tale of Fast Business Growth*** (《夢想可以當飯吃》) · Pete Williams<br>
@@ -130,7 +130,7 @@
 - ***Dreams Come True! 100 Steps from Craft Hobby to Craft Business*** (《夢想成真！喚醒你的手作魂》) · Masashi Tanaka<br>
   A hundred steps for turning a craft hobby into products, using content to add value to your brand<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-watched-dreams-come-true-awakening)
-- ***I Hear You're Starting a Business*** (《聽說你在創業》)<br>
+- ***I Hear You're Starting a Business*** (《聽說你在創業》) · Lin Yu-sheng<br>
   Words of encouragement for founders, showing how to find meaning in life amid the hardships of starting up<br>
   [Vista Cheng・Review (2019)](https://www.vista.tw/en/blog/i-watched-i-heard-you-are)
 - ***CAN DO at Work: Say Yes to Challenges and Turn Bad Days into Good Stories*** (《CAN DO工作學》) · Shannon Pu<br>

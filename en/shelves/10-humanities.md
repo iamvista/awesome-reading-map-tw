@@ -85,7 +85,7 @@
 - ***The Soul of Money*** (《金錢的靈魂》) · Lynne Twist<br>
   A post-reading experiment with three thousand dollars that reveals the connections money creates as it flows<br>
   [Vista Cheng・Review (2018)](https://www.vista.tw/en/blog/the-soul-of-money-post-reading-experiment)
-- ***Kyoto Through a Bookstore Window*** (《從書店窗口看京都》)<br>
+- ***Kyoto Through a Bookstore Window*** (《從書店窗口看京都》) · Keibunsha Ichijoji<br>
   Keibunsha's book selection philosophy shows how a book can become a treasure map leading to a bookstore<br>
   [Vista Cheng・Review (2012)](https://www.vista.tw/en/blog/viewing-kyoto-from-the-bookstore-window)
 

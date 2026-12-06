@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 作者索引
 
-共 283 位作者、266 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。11 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
+共 294 位作者、275 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。2 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
 
 | 作者 | 书 |
 |---|---|
@@ -26,6 +26,7 @@
 | 王永福 | [《上台的技术》](https://www.vista.tw/blog/techniques-for-getting-on-stage-master)、[《教学的技术》](https://www.vista.tw/blog/i-read-chapter-1-of-teaching)、[《简报的技术》](https://www.vista.tw/blog/presentation-technique-book-review) |
 | 王伯达 | [《算力时代》](https://www.vista.tw/blog/compute-age-book-review) |
 | 王直上 | [《强势品牌成长学》](https://www.vista.tw/blog/vista-cocoon-diary-the-study-of) |
+| 王俊凯等 | [《斜杠族的13个原子习惯》](https://www.vista.tw/blog/the-13-atomic-habits-of-the) |
 | 王冠玮 | [《老后财富管理必修课》](https://www.vista.tw/blog/wealth-management-after-retirement) |
 | 王智远 | [《复利思维》](https://www.vista.tw/blog/compound-interest-thinking-make-small-changes) |
 | 丘美珍 | [《工作妈妈学会的事》](https://www.vista.tw/blog/not-sacrifice-but-fulfillment-to-every) |
@@ -60,10 +61,12 @@
 | 伊娃・凡登布鲁克 | [《苍蝇效应》](https://www.vista.tw/blog/recommended-preface-to-the-fly-effect) |
 | 伊恩．雪帕德 | [《平均数的误解》](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of) |
 | 吉江胜 | [《从０创业》](https://www.vista.tw/blog/i-read-starting-a-business-from) |
+| 安迪．史密斯 | [《蜻蜓效应》](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
 | 安格斯・弗莱契 | [《原始智慧》](https://www.vista.tw/blog/primal-intelligence) ⭐ |
 | 安琪拉．达克沃斯 | [《恒毅力》](https://www.vista.tw/blog/i-read-perseverance-the-ultimate-ability) ⭐ |
 | 安德鲁・麦克费 | [《机器、平台、群众》](https://www.vista.tw/blog/i-read-machines-platforms-crowds-how) |
 | 成毛真 | [《Super Output！黄金输出术》](https://www.vista.tw/blog/i-watch-super-output-gold-output-technique) |
+| 成田幸久 | [《内容行销的王道》](https://www.vista.tw/blog/recommended-preface-to-the-king-of) |
 | 朱海蓓 | [《峰值体验》](https://www.vista.tw/blog/luoyang-zhigui) |
 | 竹内谦礼 | [《自家网站大卖的铁则》](https://www.vista.tw/blog/recommended-preface-to-iron-rules-for-1) |
 | 艾莉西亚．格兰迪 | [《情绪过劳》](https://www.vista.tw/blog/emotionally-charged-book-review) |
@@ -98,6 +101,7 @@
 | 村山由纪子 | [《不小心就少了5公斤！49道蔬菜做的伪面条料理》](https://www.vista.tw/blog/i-watched-accidentally-lost-5-kilograms) |
 | 杜维克 | [《心态致胜》](https://www.vista.tw/blog/i-read-mindset-to-win-in) ⭐ |
 | 汪志谦 | [《峰值体验》](https://www.vista.tw/blog/luoyang-zhigui) |
+| 见城彻 | [《不忧郁，哪算是工作》](https://www.vista.tw/blog/i-watched-if-im-not-melancholy) |
 | 角井亮一 | [《物流致胜》](https://www.vista.tw/blog/recommended-preface-to-logistics-winning-e-commerce) |
 | 谷本理惠子 | [《在网上让「女性」抢购》](https://www.vista.tw/blog/i-read-making-women-buy-online) |
 | 车品觉 | [《大数据的关键思考》](https://www.vista.tw/blog/recommended-preface-to-key-thoughts-on) |
@@ -112,6 +116,7 @@
 | 东默农 | [《周末热炒店的编剧课》](https://www.vista.tw/blog/reading-experience-of-screenwriting-class-at) |
 | 林之晨 | [《逆分工》](https://www.vista.tw/blog/reverse-division-of-labor) ⭐ |
 | 林克威 | [《创业。从１开始》](https://www.vista.tw/blog/entrepreneurship-start-from-1-from-0) |
+| 林育圣 | [《听说你在创业》](https://www.vista.tw/blog/i-watched-i-heard-you-are) |
 | 林长扬 | [《懒人图解简报术》](https://www.vista.tw/blog/i-read-the-lazy-mans-illustrated) |
 | 林郁棠 | [《钞级文字》](https://www.vista.tw/blog/i-watched-banknote-grade-writing-creating-super)、[《钞级文字力》](https://www.vista.tw/blog/recommended-preface-to-cash-level-literary-power) |
 | 牧田幸裕 | [《数位行销教科书》](https://www.vista.tw/blog/digital-marketing-textbook-profit-management-by) |
@@ -131,6 +136,7 @@
 | 柳韩彬 | [《原子时间》](https://www.vista.tw/blog/recommended-preface-to-atomic-time-dont) ⭐ |
 | 柿内尚文 | [《请为这道蛋包饭创造附加价值》](https://www.vista.tw/blog/omurice-added-value) |
 | 洪儒明 | [《AI时代的一人公司经营学》](https://www.vista.tw/blog/ai-era-one-person-company-book-review) ⭐ |
+| 珍妮佛．艾克 | [《蜻蜓效应》](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when) |
 | 珍妮佛．穆勒 | [《创意的偏见》](https://www.vista.tw/blog/creative-bias-recommended-preface-enjoy-the) |
 | 科林．谢尔 | [《AI行销学》](https://www.vista.tw/blog/i-read-ai-marketing-the-road-to) |
 | 科特．史卓文克 | [《顶尖CEO的蜕变修炼》](https://www.vista.tw/blog/mckinsey-ceo-for-all-seasons-book-review) |
@@ -177,6 +183,7 @@
 | 陈日新 | [《陈日新说故事行销》](https://www.vista.tw/blog/reading-experience-of-storytelling-marketing-by) |
 | 陈志红 | [《新媒体行业写作与推广108招》](https://www.vista.tw/blog/i-read-108-tips-for-writing) |
 | 陈威如 | [《平台革命》](https://www.vista.tw/blog/platform-revolution-embrace-the-platform-and) |
+| 麦可．波特 | [《找出理想客户》](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal) |
 | 麦可．海亚特 | [《最棒的一年》](https://www.vista.tw/blog/the-best-year-5-steps-to) |
 | 麦克・伯德 | [《土地制富》](https://www.vista.tw/blog/land-trap-wealth-distribution) |
 | 麦克・克劳斯纳 | [《DEALS 交易力》](https://www.vista.tw/blog/i-watched-deals-trading-power-understand-the) |
@@ -193,6 +200,7 @@
 | 乔登．贝尔福 | [《跟华尔街之狼学销售》](https://www.vista.tw/blog/three-things-learning-to-sales-with) |
 | 乔尔．雷曼 | [《为什么伟大不能被计划》](https://www.vista.tw/blog/why-greatness-cannot-be-planned-review) ⭐ |
 | 彭建文 | [《主管的最强工作术》](https://www.vista.tw/blog/manager-work-method-book-review)、[《思维的良率》](https://www.vista.tw/blog/i-read-the-yield-of-thinking) ⭐ |
+| 惠文社一乘寺店 | [《从书店窗口看京都》](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window) |
 | 惠特曼 | [《广告变现》](https://www.vista.tw/blog/advertising-monetization-recommended-preface-an-engaging) |
 | 提姆・登海尔 | [《苍蝇效应》](https://www.vista.tw/blog/recommended-preface-to-the-fly-effect) |
 | 提姆．克拉克 | [《一个人的获利模式》](https://www.vista.tw/blog/i-read-one-persons-profit-model) |
@@ -269,6 +277,7 @@
 | 罗伯．西格尔 | [《系统领导》](https://www.vista.tw/blog/the-systems-leader-review) ⭐ |
 | 罗振宇 | [《未来 1000天》](https://www.vista.tw/blog/future-1000-days-who-we-become) |
 | 藤井孝一 | [《大人的周末创业》](https://www.vista.tw/blog/recommended-preface-to-adults-weekend-entrepreneurship) |
+| 藤田晋 | [《不忧郁，哪算是工作》](https://www.vista.tw/blog/i-watched-if-im-not-melancholy) |
 | 藤村正宏 | [《靠关系就能卖不停》](https://www.vista.tw/blog/recommended-preface-to-relying-on-relationships) |
 | 藤拓弘 | [《超成功钢琴教室行销大全》](https://www.vista.tw/blog/i-read-super-successful-piano-classroom) |
 | 权自强 | [《我们办公室没有人！》](https://www.vista.tw/blog/there-is-no-one-in-our)、[《亲爱的约翰》](https://www.vista.tw/blog/vesta-cocoon-diary-dear-john) |
@@ -277,6 +286,7 @@
 | Ben Casnocha | [《人生是永远的测试版》](https://www.vista.tw/blog/startup-of-you-book-review) |
 | Daigo | [《花掉的钱都会自己流回来》](https://www.vista.tw/blog/reading-experience-of-the-money-you) |
 | DaiGo | [《成功最关键的事》](https://www.vista.tw/blog/the-most-critical-thing-to-success) |
+| Daniel DiPiazza | [《复业时代来了》](https://www.vista.tw/blog/i-watched-the-era-of-resumption) |
 | Eric Jorgenson | [《马斯克宝典》](https://www.vista.tw/blog/book-of-elon-review) |
 | Esor | [《电脑玩物站长的笔记思考术》](https://www.vista.tw/blog/computer-toy-webmasters-note-taking-thinking-technique) |
 | Flora | [《设计舒适的家》](https://www.vista.tw/blog/i-read-designing-a-comfortable-home) |
@@ -285,20 +295,12 @@
 | Harris | [《AI 全域搜寻实战》](https://www.vista.tw/blog/i-built-my-site-can-ai-read-it) |
 | J.J.萨瑟兰 | [《SCRUM》](https://www.vista.tw/blog/scrum-ai-multiplier-book-review) ⭐ |
 | Ken Nah | [《设计要怎么企划》](https://www.vista.tw/blog/i-read-how-to-plan-design) |
+| Paul Adams | [《社群效应》](https://www.vista.tw/blog/recommended-preface-to-community-effect-when) |
 | Penny | [《用AI打造素人影响力》](https://www.vista.tw/blog/using-ai-to-create-amateur-influence) |
 | pha | [《不办清单》](https://www.vista.tw/blog/i-read-dont-do-list-the) |
 | Xdite | [《闪电式开发》](https://www.vista.tw/blog/reading-and-listening-experience-of-lightning) |
 
 ## 作者待补
 
-- [《不忧郁，哪算是工作》](https://www.vista.tw/blog/i-watched-if-im-not-melancholy)
-- [《内容行销的王道》](https://www.vista.tw/blog/recommended-preface-to-the-king-of)
-- [《找出理想客户》](https://www.vista.tw/blog/recommended-preface-to-finding-your-ideal)
-- [《社群效应》](https://www.vista.tw/blog/recommended-preface-to-community-effect-when)
-- [《从书店窗口看京都》](https://www.vista.tw/blog/viewing-kyoto-from-the-bookstore-window)
-- [《斜杠族的13个原子习惯》](https://www.vista.tw/blog/the-13-atomic-habits-of-the)
 - [《解谜茑屋》](https://www.vista.tw/blog/tsutaya-bookstore-taught-me-user-management)
 - [《维斯塔茧居日记》](https://www.vista.tw/blog/diary-of-the-vesta-cocoon-reading)
-- [《蜻蜓效应》](https://www.vista.tw/blog/i-watch-the-dragonfly-effect-when)
-- [《复业时代来了》](https://www.vista.tw/blog/i-watched-the-era-of-resumption)
-- [《听说你在创业》](https://www.vista.tw/blog/i-watched-i-heard-you-are)

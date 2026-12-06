@@ -85,7 +85,7 @@
 - 『**お金の魂**』（繁体字版：《金錢的靈魂》）｜リン・トゥイスト<br>
   3000元で読後の実験を行い、お金の流れが生むつながりと影響を体感する<br>
   [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/the-soul-of-money-post-reading-experiment)
-- 『**本屋の窓から京都を見る**』（繁体字版：《從書店窗口看京都》）<br>
+- 『**本屋の窓から京都を見る**』（繁体字版：《從書店窗口看京都》）｜恵文社一乗寺店<br>
   恵文社の選書哲学から、一冊の本が書店へ導く宝の地図になる理由を見る<br>
   [Vista Cheng・読書感想（2012）](https://www.vista.tw/ja/blog/viewing-kyoto-from-the-bookstore-window)
 

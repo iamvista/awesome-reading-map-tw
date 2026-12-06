@@ -1156,6 +1156,7 @@
   {
     "id": "i-watch-the-dragonfly-effect-when",
     "title": "蜻蜓效應",
+    "author": "珍妮佛．艾克、安迪．史密斯",
     "shelves": [
       "marketing"
     ]
@@ -1288,6 +1289,7 @@
     "id": "i-watched-i-heard-you-are",
     "title": "聽說你在創業",
     "subtitle": "長的是磨難，短的是人生",
+    "author": "林育聖",
     "shelves": [
       "startup",
       "growth"
@@ -1297,6 +1299,7 @@
     "id": "i-watched-if-im-not-melancholy",
     "title": "不憂鬱，哪算是工作",
     "subtitle": "你一定要知道的職場成功術",
+    "author": "見城徹、藤田晉",
     "shelves": [
       "career",
       "growth"
@@ -1351,6 +1354,7 @@
     "id": "i-watched-the-era-of-resumption",
     "title": "複業時代來了",
     "subtitle": "多重職業創造多份收入，過一個財富自由的人生",
+    "author": "Daniel DiPiazza",
     "shelves": [
       "startup",
       "career"
@@ -1959,6 +1963,7 @@
     "id": "recommended-preface-to-community-effect-when",
     "title": "社群效應",
     "subtitle": "小圈圈如何改變世界",
+    "author": "Paul Adams",
     "shelves": [
       "marketing"
     ]
@@ -2037,6 +2042,7 @@
     "id": "recommended-preface-to-finding-your-ideal",
     "title": "找出理想客戶",
     "subtitle": "行銷自己來、案子接不完的16個穩贏祕訣",
+    "author": "麥可．波特",
     "publisher": "商業周刊",
     "publisherSource": "post",
     "shelves": [
@@ -2230,6 +2236,7 @@
     "id": "recommended-preface-to-the-king-of",
     "title": "內容行銷的王道",
     "subtitle": "感動人心，奪人眼球的網路行銷手法大公開",
+    "author": "成田幸久",
     "publisher": "碁峯",
     "publisherSource": "post",
     "shelves": [
@@ -2608,6 +2615,7 @@
     "id": "the-13-atomic-habits-of-the",
     "title": "斜槓族的13個原子習慣",
     "subtitle": "建立正確習慣，改變未來人生",
+    "author": "王俊凱等",
     "shelves": [
       "startup",
       "growth"
@@ -2816,6 +2824,7 @@
   {
     "id": "viewing-kyoto-from-the-bookstore-window",
     "title": "從書店窗口看京都",
+    "author": "惠文社一乘寺店",
     "shelves": [
       "humanities",
       "reading"
