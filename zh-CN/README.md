@@ -103,4 +103,9 @@
 
 书目资料与一句话介绍以 [CC BY 4.0](../LICENSE) 释出；连结到的读书心得全文，著作权属于各篇作者。产生脚本以 MIT 授权释出。
 
-姊妹地图：[台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)｜[AI 赋能学术研究与写作资源地图](https://github.com/iamvista/awesome-ai-academic-research-zh)
+## 姊妹地图
+
+同一位维护者整理的另外两张开源地图：
+
+- [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
+- [AI 赋能学术研究与写作：研究生与研究者的资源地图](https://github.com/iamvista/awesome-ai-academic-research-zh)：给研究生、博士后与大学教师的十站研究流程路线，从定题、找文献、写作到投稿与 AI 使用揭露。

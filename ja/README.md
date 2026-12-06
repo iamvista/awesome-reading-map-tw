@@ -105,4 +105,9 @@ GitHub を使わない方は、[vista.tw のお問い合わせフォーム](http
 
 書誌データと一言の要約は [CC BY 4.0](../LICENSE) で公開しています。リンク先の読書感想の全文の著作権は、各記事の著者に帰属します。生成スクリプトは MIT ライセンスで公開しています。
 
-姉妹マップ：[台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)｜[AI で研究と論文執筆を支えるリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)
+## 姉妹マップ
+
+同じ管理者がまとめた、ほかの二つのオープンソースマップです。
+
+- [台湾 AI 学習リソースマップ](https://github.com/iamvista/awesome-ai-learning-tw)：会社員、教師、クリエイター、経営者向けの AI 学習ルート。プロンプト、日常業務、コンテンツ制作から Vibe Coding、AI エージェントまで。
+- [AI で拓く学術研究と論文執筆：大学院生と研究者のためのリソースマップ](https://github.com/iamvista/awesome-ai-academic-research-zh)：大学院生、ポスドク、大学教員向けの十ステージの研究ルート。問いの設定、文献探し、執筆から投稿と AI 利用の開示まで。

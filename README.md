@@ -103,4 +103,9 @@
 
 書目資料與一句話介紹以 [CC BY 4.0](LICENSE) 釋出；連結到的讀書心得全文，著作權屬於各篇作者。產生腳本以 MIT 授權釋出。
 
-姊妹地圖：[臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)｜[AI 賦能學術研究與寫作資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)
+## 姊妹地圖
+
+同一位維護者整理的另外兩張開源地圖：
+
+- [臺灣 AI 學習資源地圖](https://github.com/iamvista/awesome-ai-learning-tw)：給上班族、老師、創作者與老闆的 AI 學習路線，從提問、日常工作、內容創作到 Vibe Coding 與 AI Agent。
+- [AI 賦能學術研究與寫作：研究生與研究者的資源地圖](https://github.com/iamvista/awesome-ai-academic-research-zh)：給研究生、博士後與大學教師的十站研究流程路線，從定題、找文獻、寫作到投稿與 AI 使用揭露。
