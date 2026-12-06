@@ -113,7 +113,7 @@ We hope this map becomes a shared bookshelf. You can:
 - **Authors introducing their own books**: authors are welcome to share reviews of other good books; your own books will be listed on your contributor page and marked as your work.
 - **Publishers sharing new books**: new titles and author events are welcome on the [announcement board](NEW-BOOKS.md); see [For Publishers](FOR-PUBLISHERS.md).
 
-No GitHub account? You can also send it through the [vista.tw contact form](https://www.vista.tw/contact). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
+No GitHub account? You can also email it via the [vista.tw contact page](https://www.vista.tw/contact); publishers can use the [publisher form](https://www.vista.tw/en/publishers). See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria and data format.
 
 ## License
 

@@ -113,7 +113,7 @@
 - **著者が自著を紹介する**：ほかの良書の感想もぜひ共有してください。ご自身の著作は投稿者ページに掲載し、本人の著作であることを明記します。
 - **出版社による新刊情報**：新刊や著者イベントは[新刊情報](NEW-BOOKS.md)のボードに掲載できます。ルールは[出版社の方へ](FOR-PUBLISHERS.md)をご覧ください。
 
-GitHub を使わない方は、[vista.tw のお問い合わせフォーム](https://www.vista.tw/contact)からお送りください。掲載基準と形式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
+GitHub を使わない方は、[vista.tw のお問い合わせページ](https://www.vista.tw/contact)からメールでお送りください。出版社の方は[出版社専用フォーム](https://www.vista.tw/ja/publishers)をご利用ください。掲載基準と形式は [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。
 
 ## ライセンス
 

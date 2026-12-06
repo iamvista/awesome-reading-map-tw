@@ -5,7 +5,7 @@
 1. **良書を推薦する**：[推薦フォームを開き](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)、書名、著者、一言二言の推薦理由を書いてください。
 2. **読書感想を共有する**：[感想フォームを開き](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)、公開済みの感想の URL を添えてください。
 3. **リンク切れや誤字を報告する**：[issue を作成する](https://github.com/iamvista/awesome-reading-map-tw/issues/new)か、直接 PR を送ってください。
-4. **GitHub を使わない場合**：同じ内容を https://www.vista.tw/contact までお送りください。
+4. **GitHub を使わない場合**：同じ内容を https://www.vista.tw/contact からメールでお送りください。出版社の方は https://www.vista.tw/ja/publishers をご利用ください。
 
 初めて共有してくださった方には、管理者が投稿者ページを作成します。お名前、紹介文、サイトはご本人から提供いただいた内容に従い、あとからいつでも修正や削除を依頼できます。
 

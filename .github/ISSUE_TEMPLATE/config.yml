@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: 不使用 GitHub？改用聯絡表單
+  - name: 出版社專用表單（不需要 GitHub 帳號）
+    url: https://www.vista.tw/publishers
+    about: 分享新書書訊、補正書目、邀請推薦序或寄書
+  - name: 不使用 GitHub？寫信給維護者
     url: https://www.vista.tw/contact
-    about: 推薦好書或分享讀書心得，也可以直接寄給維護者
+    about: 推薦好書或分享讀書心得，也可以直接寫信寄給維護者

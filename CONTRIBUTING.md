@@ -5,7 +5,7 @@
 1. **推薦一本好書**：[開推薦表單](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)，寫書名、作者與一兩句推薦理由。
 2. **分享你的讀書心得**：[開心得表單](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)，附上已公開的心得網址。
 3. **回報失效連結或錯字**：[開 issue](https://github.com/iamvista/awesome-reading-map-tw/issues/new)，或直接開 PR。
-4. **不使用 GitHub**：把同樣的資料寄到 https://www.vista.tw/contact 。
+4. **不使用 GitHub**：到 https://www.vista.tw/contact 寫信寄來同樣的資料；出版社請用 https://www.vista.tw/publishers 。
 
 第一次分享的人，維護者會替你建立分享者頁面；你的名稱、介紹與網站以你提供的為準，日後可隨時要求修改或撤下。
 

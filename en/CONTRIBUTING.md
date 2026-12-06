@@ -5,7 +5,7 @@ Thank you for helping make this bookshelf richer. Any reader or author who loves
 1. **Recommend a good book**: [open the recommendation form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml) and give the title, the author and a sentence or two on why you recommend it.
 2. **Share your book review**: [open the review form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml) with the link to your published review.
 3. **Report a broken link or typo**: [open an issue](https://github.com/iamvista/awesome-reading-map-tw/issues/new), or send a pull request directly.
-4. **Not on GitHub?** Send the same information through https://www.vista.tw/contact .
+4. **Not on GitHub?** Email the same information via https://www.vista.tw/contact ; publishers can use https://www.vista.tw/en/publishers .
 
 For first-time contributors, the maintainer will create your contributor page. Your name, introduction and website follow what you provide, and you can ask for changes or removal at any time.
 

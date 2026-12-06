@@ -111,7 +111,7 @@
 - **作者介紹自己的書**：歡迎作者分享讀其他好書的心得；自己的著作會列在你的分享者頁面並註明是個人著作。
 - **出版社分享書訊**：新書與作者活動，歡迎刊在[新書書訊](NEW-BOOKS.md)看板，規則見[給出版社](FOR-PUBLISHERS.md)。
 
-不會用 GitHub 也沒關係，可以透過 [vista.tw 聯絡表單](https://www.vista.tw/contact) 寄來。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
+不會用 GitHub 也沒關係，可以到 [vista.tw 聯絡頁](https://www.vista.tw/contact)寫信寄來；出版社請用[出版社專用表單](https://www.vista.tw/publishers)。收錄標準與格式見 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 授權
 
