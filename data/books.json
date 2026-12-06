@@ -217,6 +217,8 @@
     "id": "computer-toy-webmasters-note-taking-thinking-technique",
     "title": "電腦玩物站長的筆記思考術",
     "author": "Esor",
+    "publisher": "創意市集",
+    "publisherSource": "maintainer",
     "shelves": [
       "reading"
     ]
@@ -303,6 +305,8 @@
     "id": "earn-300000-per-month-with-line",
     "title": "用LINE貼圖月入30萬！下載率NO.1的香蕉人角色經濟必勝技",
     "author": "楊劍雄",
+    "publisher": "創意市集",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "marketing"
@@ -461,6 +465,8 @@
     "title": "識人之明",
     "subtitle": "如何選對人，做出準確的判斷與用人決策",
     "author": "理查．戴維斯",
+    "publisher": "遠流",
+    "publisherSource": "maintainer",
     "shelves": [
       "leadership",
       "career"
@@ -586,6 +592,8 @@
     "title": "新媒體行業寫作與推廣108招",
     "subtitle": "打造專業內容，成就企業品牌",
     "author": "陳志紅",
+    "publisher": "中國紡織出版社",
+    "publisherSource": "maintainer",
     "shelves": [
       "writing",
       "marketing"
@@ -653,6 +661,8 @@
     "title": "設計舒適的家",
     "subtitle": "跟著二十年經驗的室內設計師把家變舒適",
     "author": "Flora",
+    "publisher": "自行出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "humanities"
     ]
@@ -804,6 +814,8 @@
     "title": "在網上讓「女性」搶購",
     "subtitle": "創造28倍回購率的文案與設計原則",
     "author": "谷本理惠子",
+    "publisher": "如何出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "writing",
       "marketing"
@@ -827,6 +839,8 @@
     "title": "敘事弧",
     "subtitle": "普立茲獎評審教你寫出叫好又叫座的採訪報導",
     "author": "傑克・哈特",
+    "publisher": "新樂園",
+    "publisherSource": "maintainer",
     "shelves": [
       "writing"
     ]
@@ -883,6 +897,8 @@
     "title": "從0開始的獲利模式",
     "subtitle": "零成本、零經驗也沒煩惱，行動時代的網路創業指南",
     "author": "于為暢",
+    "publisher": "商周出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "marketing"
@@ -905,6 +921,8 @@
     "title": "從０創業",
     "subtitle": "如何讓經驗、知識變黃金",
     "author": "吉江勝、北野哲正",
+    "publisher": "天下雜誌",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup"
     ]
@@ -914,6 +932,8 @@
     "title": "超成功鋼琴教室行銷大全",
     "subtitle": "品牌經營七戰略",
     "author": "藤拓弘",
+    "publisher": "有樂出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing",
       "startup"
@@ -924,6 +944,8 @@
     "title": "跟著考霸記筆記",
     "subtitle": "教你在考試中通關的筆記學習法",
     "author": "碓井孝介",
+    "publisher": "天津人民出版社",
+    "publisherSource": "maintainer",
     "shelves": [
       "reading"
     ]
@@ -1120,6 +1142,8 @@
     "id": "i-watch-self-traffic-life-creating-a",
     "title": "自流量生活",
     "author": "斯科特．福克斯",
+    "publisher": "中信出版社",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "marketing"
@@ -1130,6 +1154,8 @@
     "title": "Super Output！黃金輸出術",
     "subtitle": "將輸入的資訊轉為「金錢」的輸出術！",
     "author": "成毛真",
+    "publisher": "八方出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "reading",
       "marketing"
@@ -1150,6 +1176,8 @@
     "id": "i-watch-the-dragonfly-effect-when",
     "title": "蜻蜓效應",
     "author": "珍妮佛．艾克、安迪．史密斯",
+    "publisher": "經濟日報",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing"
     ]
@@ -1159,6 +1187,8 @@
     "title": "不小心就少了5公斤！49道蔬菜做的偽麵條料理",
     "subtitle": "低澱粉、高營養的驚奇美味",
     "author": "村山由紀子",
+    "publisher": "時報出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "humanities"
     ]
@@ -1240,6 +1270,8 @@
     "title": "夢想成真！喚醒你的手作魂",
     "subtitle": "從興趣到販售的必作事項100",
     "author": "田中正志",
+    "publisher": "台灣東販",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "marketing"
@@ -1250,6 +1282,8 @@
     "title": "電商 Zero to One",
     "subtitle": "從0到1",
     "author": "劉家昇",
+    "publisher": "Zero to One 廣告",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "marketing"
@@ -1283,6 +1317,8 @@
     "title": "聽說你在創業",
     "subtitle": "長的是磨難，短的是人生",
     "author": "林育聖",
+    "publisher": "有方文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "growth"
@@ -1293,6 +1329,8 @@
     "title": "不憂鬱，哪算是工作",
     "subtitle": "你一定要知道的職場成功術",
     "author": "見城徹、藤田晉",
+    "publisher": "天下文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "career",
       "growth"
@@ -1326,6 +1364,8 @@
     "title": "動機革命",
     "subtitle": "寫給不想為了錢工作的世代",
     "author": "尾原和啓",
+    "publisher": "平安文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "career",
       "growth"
@@ -1348,6 +1388,8 @@
     "title": "複業時代來了",
     "subtitle": "多重職業創造多份收入，過一個財富自由的人生",
     "author": "Daniel DiPiazza",
+    "publisher": "高寶",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "career"
@@ -1471,6 +1513,8 @@
     "id": "life-reading-ai-era",
     "title": "學校不會教的人生閱讀課",
     "author": "宋怡慧",
+    "publisher": "平安文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "reading",
       "growth"
@@ -1581,6 +1625,8 @@
     "id": "mufan-wujiang-memoir-book-review",
     "title": "五十歲，我走到了烏江邊",
     "author": "慕凡",
+    "publisher": "自行出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "humanities"
     ]
@@ -1725,6 +1771,8 @@
     "title": "快速打造超人氣網站",
     "subtitle": "擄獲網友、粉絲注意力的26個網路行銷密技",
     "author": "史蒂芬妮・戴蒙",
+    "publisher": "果禾文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing"
     ]
@@ -1957,6 +2005,8 @@
     "title": "社群效應",
     "subtitle": "小圈圈如何改變世界",
     "author": "Paul Adams",
+    "publisher": "碁峯",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing"
     ]
@@ -2134,6 +2184,8 @@
     "id": "recommended-preface-to-mckinsey-thinking-techniques",
     "title": "現學現用的麥肯錫思考技術",
     "author": "周國元",
+    "publisher": "大是文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "career",
       "writing"
@@ -2387,6 +2439,8 @@
     "id": "sales-no-longer-rely-on-luck",
     "title": "The Model",
     "author": "福田康隆",
+    "publisher": "翔泳社",
+    "publisherSource": "maintainer",
     "shelves": [
       "business",
       "marketing"
@@ -2433,6 +2487,8 @@
     "id": "self-home-entrepreneurship-bible-teaches-you-to",
     "title": "自宅創業聖經",
     "author": "佐藤傳",
+    "publisher": "春天出版",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup"
     ]
@@ -2500,6 +2556,8 @@
     "title": "社交影響力",
     "subtitle": "SOCIAL ROI",
     "author": "梁志成",
+    "publisher": "香港經濟日報出版社",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing"
     ]
@@ -2609,6 +2667,8 @@
     "title": "斜槓族的13個原子習慣",
     "subtitle": "建立正確習慣，改變未來人生",
     "author": "王俊凱等",
+    "publisher": "布克文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "startup",
       "growth"
@@ -2754,6 +2814,8 @@
     "title": "解謎蔦屋",
     "subtitle": "TSUTAYA的未來生活提案實驗所",
     "author": "川島蓉子",
+    "publisher": "麥浩斯",
+    "publisherSource": "maintainer",
     "shelves": [
       "marketing",
       "business"
@@ -2819,6 +2881,8 @@
     "id": "viewing-kyoto-from-the-bookstore-window",
     "title": "從書店窗口看京都",
     "author": "惠文社一乘寺店",
+    "publisher": "野人文化",
+    "publisherSource": "maintainer",
     "shelves": [
       "humanities",
       "reading"
