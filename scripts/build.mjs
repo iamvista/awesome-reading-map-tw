@@ -411,7 +411,7 @@ const zh = render("zh");
 Object.assign(all, zh);
 // 简体中文：由繁中轉換
 const t2s = OpenCC.Converter({ from: "tw", to: "cn" });
-const zhSrc = { ...zh, "CONTRIBUTING.md": readFileSync(new URL("CONTRIBUTING.md", root), "utf8"), "FOR-PUBLISHERS.md": readFileSync(new URL("FOR-PUBLISHERS.md", root), "utf8") };
+const zhSrc = { ...zh, "CONTRIBUTING.md": readFileSync(new URL("CONTRIBUTING.md", root), "utf8"), "FOR-PUBLISHERS.md": readFileSync(new URL("FOR-PUBLISHERS.md", root), "utf8"), "MAINTAINER.md": readFileSync(new URL("MAINTAINER.md", root), "utf8") };
 for (const [p, c] of Object.entries(zhSrc)) {
   let s = t2s(c).replace(t2s(UI.zh.gen), "<!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->");
   if (p === "README.md")

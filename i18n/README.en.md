@@ -78,6 +78,10 @@ No GitHub account? You can also email it via the [vista.tw contact page](https:/
 
 The book data and one-line takeaways are released under [CC BY 4.0](LICENSE); the full reviews linked from here remain the copyright of their authors. The build scripts are released under the MIT License.
 
+## Maintainer
+
+This map is maintained by Vista Cheng (鄭緯筌). To suggest content, invite a talk or discuss collaboration, see the [maintainer page](MAINTAINER.md).
+
 ## Sister Maps
 
 Two more open-source maps from the same maintainer:
