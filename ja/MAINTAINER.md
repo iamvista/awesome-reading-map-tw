@@ -21,7 +21,7 @@
 | 大学・研究機関からのご依頼 | https://researcher.tw/services/ |
 | 出版社の方：新刊情報、推薦文のご依頼、献本 | https://www.vista.tw/ja/publishers |
 | 取材、書籍のライセンス、その他のご協力 | iamvista@gmail.com までメールでご連絡ください |
-| 近況を知る | ニュースレター（中国語）https://www.vista.tw/newsletter |
+| 近況を知る | ニュースレター（中国語）https://iamvista.substack.com/ |
 
 すべて本人が返信します。日本語・英語・中国語のいずれでもかまいません。
 

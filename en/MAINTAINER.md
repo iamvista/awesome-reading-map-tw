@@ -21,7 +21,7 @@ I have been writing book reviews on vista.tw since 2012, and over the years publ
 | Invitations from universities and research institutes | https://researcher.tw/services/ |
 | Publishers: book news, foreword invitations, review copies | https://www.vista.tw/en/publishers |
 | Media interviews, book licensing and other collaboration | Email iamvista@gmail.com |
-| Follow along | Newsletter (in Chinese) https://www.vista.tw/newsletter |
+| Follow along | Newsletter (in Chinese) https://iamvista.substack.com/ |
 
 I reply personally. Chinese or English are both fine.
 
