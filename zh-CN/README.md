@@ -123,8 +123,9 @@
 
 ## 姊妹地图
 
-同一位维护者整理的另外两张开源地图：
+同一位维护者整理的另外四张开源地图：
 
 - [台湾 AI 学习资源地图](https://github.com/iamvista/awesome-ai-learning-tw)：给上班族、老师、创作者与老板的 AI 学习路线，从提问、日常工作、内容创作到 Vibe Coding 与 AI Agent。
 - [AI 赋能学术研究与写作：研究生与研究者的资源地图](https://github.com/iamvista/awesome-ai-academic-research-zh)：给研究生、博士后与大学教师的十站研究流程路线，从定题、找文献、写作到投稿与 AI 使用揭露。
 - [台湾写作资源地图](https://github.com/iamvista/awesome-writing-map-tw)：把写作教学文章、书、课程与访谈影片排成十站路线，从开始写、文案与标题，一路到出书与以写作为业。
+- [台湾创业资源地图](https://github.com/iamvista/awesome-startup-map-tw)：一人公司、自由工作者、知识变现与中小企业的十站创业路线，从想清楚再出发到长期经营。
