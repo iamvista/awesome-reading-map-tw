@@ -61,7 +61,7 @@ If you want to open a pull request directly, all data lives in `data/`. Run the 
 }
 ```
 
-`originalTitle` and `isbn` are optional: when present they are shown on the shelf pages (the original title in parentheses after the title); when absent nothing changes and the build does not complain.
+`originalTitle` and `isbn` are optional: when present they are shown on the Traditional Chinese shelf pages (the original title in parentheses after the title); when absent nothing changes and the build does not complain.
 
 `data/reviews.json`: one entry per review or recommendation, linked to a book by its `book` id.
 
