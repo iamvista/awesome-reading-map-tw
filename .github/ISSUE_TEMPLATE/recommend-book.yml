@@ -8,13 +8,27 @@ body:
       value: |
         謝謝你推薦！送出的內容會公開在這個 issue 裡，請不要填電話、住址等個人資料。
         已經寫好完整心得的話，請改用「分享讀書心得」表單。
+
+        **填寫示範（僅供參考，不是實際投稿）**：書名《原子習慣》｜原文書名 Atomic Habits｜作者 詹姆斯・克利爾｜推薦理由：把大目標拆成每天兩分鐘的小動作，適合總是三分鐘熱度、想養成運動或閱讀習慣的人。｜書架 07。
+
+        管理、閱讀、人文書架的書較少，這幾類的推薦特別歡迎。
   - type: input
     id: title
     attributes:
       label: 書名
-      description: 繁體中文版書名，外文書請附原文書名
+      description: 繁體中文版書名
     validations:
       required: true
+  - type: input
+    id: original_title
+    attributes:
+      label: 原文書名（選填）
+      description: 外文書的原文書名，例如 Atomic Habits；中文原著免填
+  - type: input
+    id: isbn
+    attributes:
+      label: ISBN（選填）
+      description: 繁體中文版的 ISBN，10 或 13 碼
   - type: input
     id: author
     attributes:

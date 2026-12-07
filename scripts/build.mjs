@@ -33,7 +33,7 @@ const UI = {
     type: { review: "讀書心得", foreword: "推薦序", "reading-group": "讀書會紀錄", talk: "講座與訪談", excerpt: "書摘", recommend: "推薦" },
     sep: "：", list: "、", bar: "｜", star: "　⭐",
     year: (y) => `（${y}）`,
-    bookHead: (b) => `《**${b.title}**》${b.subtitle ? `：${b.subtitle}` : ""}${b.author ? `｜${b.author}` : ""}`,
+    bookHead: (b) => `《**${b.title}**》${b.originalTitle ? `（${b.originalTitle}）` : ""}${b.subtitle ? `：${b.subtitle}` : ""}${b.author ? `｜${b.author}` : ""}${b.isbn ? `｜ISBN ${b.isbn}` : ""}`,
     titleOnly: (b) => `《${b.title}》`,
     shelfH1: (s) => `書架 ${s.no}｜${s.title}`,
     solves: "**這一架回答什麼**：",
@@ -196,6 +196,7 @@ for (const b of BOOKS) {
   bookById[b.id] = b;
   if (!b.title) errors.push(`書缺書名：${b.id}`);
   if (!b.shelves?.length) errors.push(`書沒有書架：${b.id}`);
+  if (b.isbn && !/^(\d{9}[\dXx]|\d{13})$/.test(String(b.isbn).replace(/-/g, ""))) errors.push(`ISBN 格式不對（選填，要填就填 10 或 13 碼）：${b.id}`);
   for (const s of b.shelves || []) if (!shelfById[s]) errors.push(`書 ${b.id} 的書架不存在：${s}`);
 }
 const urls = new Set();

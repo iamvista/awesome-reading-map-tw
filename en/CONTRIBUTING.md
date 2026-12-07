@@ -28,6 +28,19 @@ The map is maintained in Traditional Chinese, and the English pages are translat
 
 We don't decide what to include based on personal connections: if a submission meets the criteria, it goes in.
 
+## Example: recommending just one book
+
+No review needed; two sentences are enough. This is an example of how to fill in the form, not a real submission:
+
+- Title: 《原子習慣》
+- Original title (optional): Atomic Habits
+- Author: 詹姆斯・克利爾 (James Clear)
+- Why: It breaks big goals into two-minute daily actions, good for people who start strong and quit early and want to build an exercise or reading habit.
+- Shelf: 07 Self-growth, habits and mindset
+- Display name: a nickname is fine
+
+The management, reading and humanities shelves are the thinnest right now, so recommendations in those areas are especially welcome.
+
 ## Data format
 
 If you want to open a pull request directly, all data lives in `data/`. Run the build once after editing.
@@ -39,12 +52,16 @@ If you want to open a pull request directly, all data lives in `data/`. Run the 
   "id": "book-kebab-id",
   "title": "Book title (without 《》)",
   "subtitle": "Subtitle, omit if none",
+  "originalTitle": "Original title of a translated book, optional",
+  "isbn": "ISBN of the Traditional Chinese edition, optional",
   "author": "Author; for translated books, the original author's name as rendered in Chinese",
   "publisher": "Publisher of the Traditional Chinese edition, e.g. 商周出版",
   "shelves": ["growth"],
   "featured": false
 }
 ```
+
+`originalTitle` and `isbn` are optional: when present they are shown on the shelf pages (the original title in parentheses after the title); when absent nothing changes and the build does not complain.
 
 `data/reviews.json`: one entry per review or recommendation, linked to a book by its `book` id.
 

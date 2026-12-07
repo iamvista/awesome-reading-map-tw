@@ -67,7 +67,7 @@
 
 このマップを、みんなで育てる本棚にしたいと考えています。参加の方法は次のとおりです。
 
-- **良書を推薦する**：長い感想は必要ありません。書名と一言二言の推薦理由だけで大丈夫です。[フォームから推薦する](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)
+- **良書を推薦する**：長い感想は必要ありません。書名と一言二言の推薦理由だけで大丈夫です。[フォームから推薦する](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)。現在は経営管理・読書・人文の本棚の本が少ないため、これらのジャンルの推薦を特に歓迎します。
 - **読書感想を共有する**：ブログ、vocus（方格子）、Medium、ニュースレターなどで公開済みの感想を、[フォームから URL で投稿する](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)
 - **著者が自著を紹介する**：ほかの良書の感想もぜひ共有してください。ご自身の著作は投稿者ページに掲載し、本人の著作であることを明記します。
 - **出版社による新刊情報**：新刊や著者イベントは[新刊情報](NEW-BOOKS.md)のボードに掲載できます。ルールは[出版社の方へ](FOR-PUBLISHERS.md)をご覧ください。

@@ -106,7 +106,7 @@
 
 这份地图希望变成大家的共同书柜。你可以：
 
-- **推荐一本好书**：不必写长篇心得，说出书名和一两句推荐理由就好，[用表单推荐](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)。
+- **推荐一本好书**：不必写长篇心得，说出书名和一两句推荐理由就好，[用表单推荐](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml)。目前管理、阅读、人文三座书架的书较少，特别欢迎这几类的推荐。
 - **分享你的读书心得**：已经发表在部落格、方格子、Medium 或电子报的心得，[用表单提交网址](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml)。
 - **作者介绍自己的书**：欢迎作者分享读其他好书的心得；自己的著作会列在你的分享者页面并注明是个人著作。
 - **出版社分享书讯**：新书与作者活动，欢迎刊在[新书书讯](NEW-BOOKS.md)看板，规则见[给出版社](FOR-PUBLISHERS.md)。

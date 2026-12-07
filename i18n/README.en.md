@@ -67,7 +67,7 @@ The map started with the book reviews Vista Cheng has written over the years on 
 
 We hope this map becomes a shared bookshelf. You can:
 
-- **Recommend a good book**: no long review needed, just the title and a sentence or two on why. [Recommend it with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml).
+- **Recommend a good book**: no long review needed, just the title and a sentence or two on why. [Recommend it with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=recommend-book.yml). The management, reading and humanities shelves are the thinnest right now, so recommendations in those areas are especially welcome.
 - **Share your book review**: if you have published a review on a blog, Vocus, Medium or a newsletter, [submit the link with the form](https://github.com/iamvista/awesome-reading-map-tw/issues/new?template=share-review.yml).
 - **Authors introducing their own books**: authors are welcome to share reviews of other good books; your own books will be listed on your contributor page and marked as your work.
 - **Publishers sharing new books**: new titles and author events are welcome on the [announcement board](NEW-BOOKS.md); see [For Publishers](FOR-PUBLISHERS.md).
