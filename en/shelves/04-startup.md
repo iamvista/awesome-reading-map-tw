@@ -5,6 +5,8 @@
 
 **What this shelf answers**: You want to leave a single employer and run your own business, starting with a clear business model.
 
+Beyond books, for startup articles, videos and tools see the sister map, the [Taiwan Startup Resource Map](https://github.com/iamvista/awesome-startup-map-tw/blob/main/en/README.md): a ten-station route from thinking it through, validation and pricing to a one-person company and the long run.
+
 **Suggested reading order** (the maintainer's suggestion; skip around as you need):
 
 1. [*Thriving as a One-Person Company: Designing Your Ideal Work with a Personal Brand* (《暢玩一人公司》)](https://www.vista.tw/en/blog/i-read-playing-one-man-company-use): First get clear on the kind of business and life you want

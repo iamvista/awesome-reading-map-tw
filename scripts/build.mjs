@@ -289,6 +289,7 @@ function render(lang) {
       return `${k + 1}. [${T.titleOnly(bk)}](${r.url || `../contributors/${r.contributor}.md`})${T.sep}${why}`;
     });
     out[`shelves/${shelfFile(s)}`] = [T.gen, `# ${T.shelfH1(s)}`, "", T.note || "", `${T.solves}${s.solves}`, "",
+      ...(s.seeAlso ? [s.seeAlso, ""] : []),
       ...(path.length ? [T.pathHead, "", ...path, ""] : []), T.shelfIntro(list.length), "",
       list.length ? list.map((b) => bookBlock(b, "../")).join("\n") : T.shelfEmpty, "", "---", "", nav, ""].join("\n").replace(/\n{3,}/g, "\n\n");
   });

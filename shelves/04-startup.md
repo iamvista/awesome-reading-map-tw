@@ -3,6 +3,8 @@
 
 **這一架回答什麼**：想離開單一雇主、經營自己的事業，先把商業模式想清楚。
 
+除了書，想找創業的文章、影片與工具，請看姊妹地圖[臺灣創業資源地圖](https://github.com/iamvista/awesome-startup-map-tw)：十站路線，從想清楚再出發、驗證與定價，到一人公司與長期經營。
+
 **建議閱讀順序**（維護者建議，可依自己的需要跳著讀）：
 
 1. [《暢玩一人公司》](https://www.vista.tw/blog/i-read-playing-one-man-company-use)：先想清楚自己要什麼樣的事業與生活
