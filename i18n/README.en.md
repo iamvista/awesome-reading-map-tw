@@ -88,3 +88,4 @@ Two more open-source maps from the same maintainer:
 
 - [Taiwan AI Learning Resource Map](https://github.com/iamvista/awesome-ai-learning-tw): a learning route for office workers, teachers, creators and business owners, from prompting and everyday work to content creation, vibe coding and AI agents.
 - [AI for Academic Research and Writing: A Resource Map for Graduate Students and Researchers](https://github.com/iamvista/awesome-ai-academic-research-zh): a ten-stage research route for graduate students, postdocs and faculty, from framing a question and finding literature to writing, submission and AI disclosure.
+- [Taiwan Writing Resource Map](https://github.com/iamvista/awesome-writing-map-tw): writing lessons, books, courses and interview videos arranged into a ten-station route, from getting started and copywriting to publishing a book and writing for a living.
