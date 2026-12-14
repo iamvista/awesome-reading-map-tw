@@ -3,4 +3,6 @@
 
 New titles and events submitted by publishers, ordered by release date and kept in their original Chinese. **This is not a recommendation list**: the content comes from the publishers, and the maintainer may not have read these books. A book is placed on a shelf only after a reader writes a review or recommendation. Publishers who want to share news: see [For Publishers](FOR-PUBLISHERS.md).
 
-No announcements yet. Publishers are welcome to [share theirs](FOR-PUBLISHERS.md).
+- 《**兒童視力問題：什麼才真正有助於保護孩子的視力？我在第一版有哪些地方想錯了？**》 | Andrey Vinogradov | Andrey Vinogradov（獨立出版） | release 2026-11-29<br>
+  本書整理兒童眼科檢查、近視及閱讀習慣的研究，並提供家長就診時可詢問的問題。<br>
+  [details](https://childrenseyesightproblems.com/zh-hant/book/)（submitted by the publisher）
