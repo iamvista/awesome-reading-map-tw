@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 作者索引
 
-共 295 位作者、276 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。0 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
+共 298 位作者、277 本书，依作者姓名笔画排列；同一位作者有多本书时排在同一列。0 本书还不知道作者，列在最后，欢迎[补正](CONTRIBUTING.md)。
 
 | 作者 | 书 |
 |---|---|
@@ -44,6 +44,7 @@
 | 史考特・安东尼 | [《双轨转型》](https://www.vista.tw/blog/recommended-preface-to-dual-track-transformation-the-1) |
 | 史蒂文・霍夫曼 | [《让大象飞》](https://www.vista.tw/blog/recommended-preface-to-let-the-elephant) |
 | 史蒂芬妮・戴蒙 | [《快速打造超人气网站》](https://www.vista.tw/blog/quickly-build-a-super-popular-website) |
+| 司晓 | [《Token经济》](https://www.vista.tw/blog/token-economy-book-review) |
 | 外山滋比古 | [《思考整理学》](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing) |
 | 尼可拉斯．卡尔 | [《网路让我们变笨？》](https://www.vista.tw/blog/is-the-internet-making-us-dumb) |
 | 尼克．洛普 | [《一键获利》](https://www.vista.tw/blog/i-watched-one-click-to-profit) |
@@ -56,6 +57,7 @@
 | 田中正志 | [《梦想成真！唤醒你的手作魂》](https://www.vista.tw/blog/i-watched-dreams-come-true-awakening) |
 | 田中道昭 | [《未来履历书》](https://www.vista.tw/blog/i-read-future-resume-design-your)、[《亚马逊2022》](https://www.vista.tw/blog/amazon-2022-bezos-strategic-blueprint-for) |
 | 田岛弓子 | [《为什么一流主管都用跨页周间行事历》](https://www.vista.tw/blog/recommended-preface-to-why-top-notch-executives) |
+| 白惠天 | [《Token经济》](https://www.vista.tw/blog/token-economy-book-review) |
 | 皮特・威廉斯 | [《梦想可以当饭吃》](https://www.vista.tw/blog/i-read-dreams-can-be-earned) |
 | 石田淳 | [《打造年过40仍是「公司不可或缺的人才」价值的学习的技术》](https://www.vista.tw/blog/i-read-creating-learning-technologies-for) |
 | 伊芳 | [《打造360度行销产品力》](https://www.vista.tw/blog/reading-experience-of-building-360-degree-marketing) |
@@ -156,6 +158,7 @@
 | 班・帕尔 | [《引诱科学》](https://www.vista.tw/blog/recommended-preface-to-the-science-of-1) |
 | 班．卡斯诺查 | [《自创思维》](https://www.vista.tw/blog/self-created-thinking-life-is-an-eternal) |
 | 纳西姆．尼可拉斯．塔雷伯 | [《反脆弱》](https://www.vista.tw/blog/marketing-is-an-organic-creature-looking) |
+| 袁晓辉 | [《Token经济》](https://www.vista.tw/blog/token-economy-book-review) |
 | 郝旭烈 | [《花钱有道》](https://www.vista.tw/blog/money-is-a-choice-not-a-math-problem)、[《郝会读书》](https://www.vista.tw/blog/hao-reading-book-review) ⭐ |
 | 马可．颜西提 | [《领导者的数位转型》](https://www.vista.tw/blog/i-read-digital-transformation-for-leaders) |
 | 马克・强生 | [《双轨转型》](https://www.vista.tw/blog/recommended-preface-to-dual-track-transformation-the-1) |

@@ -9,7 +9,7 @@
 2. [《逆分工》](https://www.vista.tw/blog/reverse-division-of-labor)：學習和 AI 分工，重新想像一個人能做到的事
 3. [《原始智慧》](https://www.vista.tw/blog/primal-intelligence)：把直覺、判斷與品味這些人的能力留給自己
 
-共 35 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
+共 36 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**為什麼偉大不能被計畫**》｜肯尼斯．史丹利、喬爾．雷曼　⭐<br>
   目標訂得愈準反而離偉大愈遠，探索比目標更重要<br>
@@ -38,6 +38,9 @@
 - 《**精準提問的關鍵技巧**》：溝通、談判與 AI 時代最強溝通術｜樋口裕一　⭐<br>
   把提問練成可複製的技術，在會議、談判與 AI 對話中掌握主導權<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/precision-questioning-skills-ai-era)
+- 《**Token經濟**》：當智力可以計價！看懂 Token 的成本、價值與獲利｜白惠天、袁曉輝、司曉<br>
+  Token 讓智力有了價格，要學的不是節省，而是把 Token 配置在最值得的地方<br>
+  [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/token-economy-book-review)
 - 《**算力時代**》：人工智慧正在開啟第二次大分流｜王伯達<br>
   借工業革命當鏡子，看清算力如何重新劃分個人與國家的位置<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/compute-age-book-review)

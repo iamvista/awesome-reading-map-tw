@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 書名索引
 
-全 276 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
+全 277 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
 
 | 書名 | 著者 | 本棚 | 感想 |
 |---|---|---|---|
@@ -33,6 +33,7 @@
 | 『OGSM 2.0で協働に強いチームをつくる』（《OGSM 2.0 帶出高協作團隊》） ⭐ | 張敏敏 | [マネジメント、リーダーシップ、チーム](shelves/06-leadership.md)、[職場、コミュニケーション、キャリア](shelves/05-career.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/ogsm-2-book-review) |
 | 『SCRUM：半分の時間で2倍以上の仕事をする（AI活用増補版）』（《SCRUM》） ⭐ | ジェフ・サザーランド、J・J・サザーランド | [マネジメント、リーダーシップ、チーム](shelves/06-leadership.md)、[AI、テクノロジー、デジタルトレンド](shelves/08-ai-tech.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/scrum-ai-multiplier-book-review) |
 | 『The Model』（《The Model》） | 福田康隆 | [ビジネス、経済、産業](shelves/09-business.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書会レポート（2025）](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck) |
+| 『Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く』（《Token經濟》） | 白惠天、袁曉輝、司曉 | [AI、テクノロジー、デジタルトレンド](shelves/08-ai-tech.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/token-economy-book-review) |
 | 『WeChatの伝説 張小龍』（《微信傳奇張小龍》） | 劉志則 | [AI、テクノロジー、デジタルトレンド](shelves/08-ai-tech.md)、[ビジネス、経済、産業](shelves/09-business.md) | [Vista Cheng・推薦文（2019）](https://www.vista.tw/ja/blog/recommended-preface-to-wechat-legend-zhang) |
 | 『Xプロジェクト：人生のゴールデンクロスをつくる転機』（《X計畫》） | 劉恭甫 | [職場、コミュニケーション、キャリア](shelves/05-career.md) | [Vista Cheng・読書感想（2018）](https://www.vista.tw/ja/blog/project-x-from-job-hunting-to) |
 | 『アイデアを生む20の引き出し』（《創意的20個抽屜》） | 内田和成 | [ライティング、コピー、コンテンツ制作](shelves/02-writing.md)、[自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・読書会レポート（2024）](https://www.vista.tw/ja/blog/inspiration-unlocked-use-20-drawers-of) |

@@ -9,7 +9,7 @@
 2. [《逆分工》](https://www.vista.tw/blog/reverse-division-of-labor)：学习和 AI 分工，重新想像一个人能做到的事
 3. [《原始智慧》](https://www.vista.tw/blog/primal-intelligence)：把直觉、判断与品味这些人的能力留给自己
 
-共 35 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
+共 36 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**为什么伟大不能被计划**》｜肯尼斯．史丹利、乔尔．雷曼　⭐<br>
   目标订得愈准反而离伟大愈远，探索比目标更重要<br>
@@ -38,6 +38,9 @@
 - 《**精准提问的关键技巧**》：沟通、谈判与 AI 时代最强沟通术｜樋口裕一　⭐<br>
   把提问练成可复制的技术，在会议、谈判与 AI 对话中掌握主导权<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/precision-questioning-skills-ai-era)
+- 《**Token经济**》：当智力可以计价！看懂 Token 的成本、价值与获利｜白惠天、袁晓辉、司晓<br>
+  Token 让智力有了价格，要学的不是节省，而是把 Token 配置在最值得的地方<br>
+  [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/token-economy-book-review)
 - 《**算力时代**》：人工智慧正在开启第二次大分流｜王伯达<br>
   借工业革命当镜子，看清算力如何重新划分个人与国家的位置<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/compute-age-book-review)

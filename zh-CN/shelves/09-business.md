@@ -9,11 +9,14 @@
 2. [《亚马逊数位成长思维》](https://www.vista.tw/blog/think-like-amazon-digital-growth)：看大企业如何保持 Day 1 心态持续成长
 3. [《顶尖投资人眼中的未来好公司》](https://www.vista.tw/blog/transformation-principles-book-review)：学顶尖投资人判断一家公司未来的逻辑
 
-共 57 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
+共 58 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**跟贾伯斯学创新思考**》｜卡曼・盖洛　⭐<br>
   从愿景、顾客到故事七大心法，学习把创新变成生活方式<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-watched-learning-to-think-innovatively)
+- 《**Token经济**》：当智力可以计价！看懂 Token 的成本、价值与获利｜白惠天、袁晓辉、司晓<br>
+  Token 让智力有了价格，要学的不是节省，而是把 Token 配置在最值得的地方<br>
+  [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/token-economy-book-review)
 - 《**算力时代**》：人工智慧正在开启第二次大分流｜王伯达<br>
   借工业革命当镜子，看清算力如何重新划分个人与国家的位置<br>
   [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/compute-age-book-review)

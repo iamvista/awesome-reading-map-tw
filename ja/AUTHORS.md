@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 著者別索引
 
-著者 294 人、276 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 0 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
+著者 297 人、277 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 0 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
 
 | 著者 | 本 |
 |---|---|
@@ -192,6 +192,7 @@
 | 佐藤伝 | [『自宅起業バイブル』（《自宅創業聖經》）](https://www.vista.tw/ja/blog/self-home-entrepreneurship-bible-teaches-you-to) |
 | 左軒霆 | [『サブスクリプション経済』（《訂閱經濟》）](https://www.vista.tw/ja/blog/grasping-new-business-opportunities-in-the) |
 | 坂下仁 | [『毎日1枚の付箋で願いの9割がかなう』（《每天寫一張神可貼，九成願望都能實現！》）](https://www.vista.tw/ja/blog/i-read-write-a-magical-note) |
+| 司曉 | [『Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く』（《Token經濟》）](https://www.vista.tw/ja/blog/token-economy-book-review) |
 | 車品覺 | [『ビッグデータの本質思考（増補版）』（《大數據的關鍵思考》）](https://www.vista.tw/ja/blog/recommended-preface-to-key-thoughts-on) |
 | 朱海蓓 | [『ピーク体験』（《峰值體驗》）](https://www.vista.tw/ja/blog/luoyang-zhigui) |
 | 周國元 | [『すぐに使えるマッキンゼーの思考技術』（《現學現用的麥肯錫思考技術》）](https://www.vista.tw/ja/blog/recommended-preface-to-mckinsey-thinking-techniques) |
@@ -241,6 +242,7 @@
 | 藤田晋 | [『憂鬱でなければ、仕事じゃない』（《不憂鬱，哪算是工作》）](https://www.vista.tw/ja/blog/i-watched-if-im-not-melancholy) |
 | 内田和成 | [『アイデアを生む20の引き出し』（《創意的20個抽屜》）](https://www.vista.tw/ja/blog/inspiration-unlocked-use-20-drawers-of)、[『創造的思考の日々の練習』（《創意思考的日常練習》）](https://www.vista.tw/ja/blog/i-read-daily-practice-of-creative) |
 | 梅塔 | [『利他の貯金通帳』（《利他存摺》）](https://www.vista.tw/ja/blog/altruistic-passbook-accumulate-every-day-and) |
+| 白惠天 | [『Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く』（《Token經濟》）](https://www.vista.tw/ja/blog/token-economy-book-review) |
 | 樋口裕一 | [『頭のいい人は「質問」で差をつける』（《精準提問的關鍵技巧》）](https://www.vista.tw/ja/blog/precision-questioning-skills-ai-era) ⭐ |
 | 尾原和啓 | [『モチベーション革命』（《動機革命》）](https://www.vista.tw/ja/blog/i-watched-motivation-revolution-use-creativity) |
 | 福田康隆 | [『The Model』（《The Model》）](https://www.vista.tw/ja/blog/sales-no-longer-rely-on-luck) |
@@ -287,6 +289,7 @@
 | 萬維鋼 | [『人はAIより強い』（《人比AI凶》）](https://www.vista.tw/ja/blog/humans-beat-ai-book-review) |
 | 蔡祈岩 | [『逆分業：AI時代の生産性革命』（《逆分工》）](https://www.vista.tw/ja/blog/reverse-division-of-labor) ⭐ |
 | 蔡今中 | [『社会科学の研究と論文執筆』（《社會科學研究與論文寫作》）](https://www.vista.tw/ja/blog/social-science-research-writing-tsai) ⭐ |
+| 袁曉輝 | [『Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く』（《Token經濟》）](https://www.vista.tw/ja/blog/token-economy-book-review) |
 | 趙胤丞 | [『問題を分解する技術』（《拆解問題的技術》）](https://www.vista.tw/ja/blog/i-read-techniques-for-dismantling-problems) |
 | 邱奕霖 | [『図解でお金持ちになる』（《圖解致富》）](https://www.vista.tw/ja/blog/illustrated-wealth-draw-your-first-map)、[『落書きしよう！ビジュアルテンプレートで人生を変える』（《塗鴉吧！用視覺模板翻轉人生》）](https://www.vista.tw/ja/blog/doodle-recommended-preface-of-use-visual) |
 | 黎萬強 | [『参加感マーケティングの時代』（《參與感行銷時代》）](https://www.vista.tw/ja/blog/i-read-the-era-of-participatory) |

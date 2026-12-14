@@ -3139,5 +3139,17 @@
       "career",
       "writing"
     ]
+  },
+  {
+    "id": "token-economy-book-review",
+    "title": "Token經濟",
+    "subtitle": "當智力可以計價！看懂 Token 的成本、價值與獲利",
+    "author": "白惠天、袁曉輝、司曉",
+    "publisher": "天下雜誌",
+    "publisherSource": "post",
+    "shelves": [
+      "ai-tech",
+      "business"
+    ]
   }
 ]

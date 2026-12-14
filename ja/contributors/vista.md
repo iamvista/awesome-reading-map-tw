@@ -7,7 +7,7 @@
 
 **利益開示**：この投稿者は著者でもあります。本人の著作は https://www.vista.tw/books にあり、本棚には載せていません。
 
-## 読書感想とおすすめ（287）
+## 読書感想とおすすめ（288）
 
 ### 読書、ノート、学び方
 
@@ -250,6 +250,7 @@
 
 ### AI、テクノロジー、デジタルトレンド
 
+- [『Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く』（《Token經濟》）｜読書感想](https://www.vista.tw/ja/blog/token-economy-book-review)：知能に値段がつく時代、学ぶべきは Token の節約ではなく、最も価値のある所への配分（2026）
 - [『計算力の時代：AIが開く第二の大分岐』（《算力時代》）｜読書感想](https://www.vista.tw/ja/blog/compute-age-book-review)：産業革命を鏡に、計算力が個人と国家の立ち位置をどう分け直すのかを見通す（2026）
 - [『人間に頼らない一年』（《不靠人類過一年》）｜読書感想](https://www.vista.tw/ja/blog/i-am-not-a-robot-book-review)：記者がAIに任せられることを一年間すべて任せ、人に何が残るのかを見つめる（2026）
 - [『仕事の大再編』（《工作大重組》）｜読書感想](https://www.vista.tw/ja/blog/work-reorganized-book-review)：AIが仕事を引き受けたあと、自分にどんな代わりのきかない価値が残るかを見極める（2026）

@@ -11,11 +11,14 @@
 2. [*Think Like Amazon: 50 1/2 Ideas to Become a Digital Leader* (《亞馬遜數位成長思維》)](https://www.vista.tw/en/blog/think-like-amazon-digital-growth): See how a giant keeps a Day 1 mindset and keeps growing
 3. [*Good Companies of the Future Through Top Investors' Eyes* (《頂尖投資人眼中的未來好公司》)](https://www.vista.tw/en/blog/transformation-principles-book-review): Learn how top investors judge a company's future
 
-57 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
+58 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***The Innovation Secrets of Steve Jobs*** (《跟賈伯斯學創新思考》) · Carmine Gallo ⭐<br>
   Seven principles from vision and customers to story for making innovation a way of life<br>
   [Vista Cheng・Review (2025)](https://www.vista.tw/en/blog/i-watched-learning-to-think-innovatively)
+- ***Token Economy: When Intelligence Can Be Priced! Understanding the Cost, Value and Profit of Tokens*** (《Token經濟》) · Bai Huitian, Yuan Xiaohui, Si Xiao<br>
+  Once intelligence has a price, the skill to learn is not saving Tokens but allocating them where they matter most<br>
+  [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/token-economy-book-review)
 - ***The Age of Compute: AI Is Opening a Second Great Divergence*** (《算力時代》) · Wang Po-ta<br>
   Uses the Industrial Revolution as a mirror to show how computing power is reshaping individuals and nations<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/compute-age-book-review)

@@ -9,11 +9,14 @@
 2. [《亞馬遜數位成長思維》](https://www.vista.tw/blog/think-like-amazon-digital-growth)：看大企業如何保持 Day 1 心態持續成長
 3. [《頂尖投資人眼中的未來好公司》](https://www.vista.tw/blog/transformation-principles-book-review)：學頂尖投資人判斷一家公司未來的邏輯
 
-共 57 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
+共 58 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**跟賈伯斯學創新思考**》｜卡曼・蓋洛　⭐<br>
   從願景、顧客到故事七大心法，學習把創新變成生活方式<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-watched-learning-to-think-innovatively)
+- 《**Token經濟**》：當智力可以計價！看懂 Token 的成本、價值與獲利｜白惠天、袁曉輝、司曉<br>
+  Token 讓智力有了價格，要學的不是節省，而是把 Token 配置在最值得的地方<br>
+  [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/token-economy-book-review)
 - 《**算力時代**》：人工智慧正在開啟第二次大分流｜王伯達<br>
   借工業革命當鏡子，看清算力如何重新劃分個人與國家的位置<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/compute-age-book-review)

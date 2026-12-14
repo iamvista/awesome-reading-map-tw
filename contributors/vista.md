@@ -7,7 +7,7 @@
 
 **利益揭露**：分享者自己也是作者，個人著作見 https://www.vista.tw/books 。這些書不列入地圖的書架。
 
-## 讀書心得與推薦（287）
+## 讀書心得與推薦（288）
 
 ### 閱讀、筆記與學習方法
 
@@ -250,6 +250,7 @@
 
 ### AI、科技與數位趨勢
 
+- [《Token經濟》｜讀書心得](https://www.vista.tw/blog/token-economy-book-review)：Token 讓智力有了價格，要學的不是節省，而是把 Token 配置在最值得的地方（2026）
 - [《算力時代》｜讀書心得](https://www.vista.tw/blog/compute-age-book-review)：借工業革命當鏡子，看清算力如何重新劃分個人與國家的位置（2026）
 - [《不靠人類過一年》｜讀書心得](https://www.vista.tw/blog/i-am-not-a-robot-book-review)：記者把能交給 AI 的事全交出去一年，看見人還剩下什麼（2026）
 - [《工作大重組》｜讀書心得](https://www.vista.tw/blog/work-reorganized-book-review)：AI 接手任務後，看清自己還剩下哪些不可取代的價值（2026）

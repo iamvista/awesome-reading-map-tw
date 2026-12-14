@@ -1,7 +1,7 @@
 <!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
 # 書名索引
 
-共 276 本，依書名筆畫排列。想照主題找，請回[總覽](README.md)挑書架。
+共 277 本，依書名筆畫排列。想照主題找，請回[總覽](README.md)挑書架。
 
 | 書名 | 作者 | 書架 | 心得 |
 |---|---|---|---|
@@ -280,4 +280,5 @@
 | 《SCRUM》 ⭐ | 傑夫．薩瑟蘭、J.J.薩瑟蘭 | [管理、領導與團隊](shelves/06-leadership.md)、[AI、科技與數位趨勢](shelves/08-ai-tech.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/scrum-ai-multiplier-book-review) |
 | 《Super Output！黃金輸出術》 | 成毛真 | [閱讀、筆記與學習方法](shelves/01-reading.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/i-watch-super-output-gold-output-technique) |
 | 《The Model》 | 福田康隆 | [商業、經濟與產業](shelves/09-business.md)、[行銷、品牌與社群](shelves/03-marketing.md) | [Vista Cheng・讀書會紀錄（2025）](https://www.vista.tw/blog/sales-no-longer-rely-on-luck) |
+| 《Token經濟》 | 白惠天、袁曉輝、司曉 | [AI、科技與數位趨勢](shelves/08-ai-tech.md)、[商業、經濟與產業](shelves/09-business.md) | [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/token-economy-book-review) |
 | 《X計畫》 | 劉恭甫 | [職場、溝通與職涯](shelves/05-career.md) | [Vista Cheng・讀書心得（2018）](https://www.vista.tw/blog/project-x-from-job-hunting-to) |

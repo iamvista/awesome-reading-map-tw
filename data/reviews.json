@@ -2868,5 +2868,15 @@
     "url_ja": "https://www.vista.tw/ja/blog/youll-understand-at-a-glance-from",
     "date": "2019-08-19",
     "summary": "以終為始，先想清楚簡報的目的與結論再動手製作"
+  },
+  {
+    "book": "token-economy-book-review",
+    "contributor": "vista",
+    "type": "review",
+    "url": "https://www.vista.tw/blog/token-economy-book-review",
+    "url_en": "https://www.vista.tw/en/blog/token-economy-book-review",
+    "url_ja": "https://www.vista.tw/ja/blog/token-economy-book-review",
+    "date": "2026-12-14",
+    "summary": "Token 讓智力有了價格，要學的不是節省，而是把 Token 配置在最值得的地方"
   }
 ]

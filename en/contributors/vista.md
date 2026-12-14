@@ -7,7 +7,7 @@ Professional trainer, author and editor of the Vista Newsletter. He has shared b
 
 **Disclosure**: this contributor is also an author; their own books are listed at https://www.vista.tw/books and are not placed on the shelves.
 
-## Reviews and picks (287)
+## Reviews and picks (288)
 
 ### Reading, Note-Taking and Learning
 
@@ -250,6 +250,7 @@ Professional trainer, author and editor of the Vista Newsletter. He has shared b
 
 ### AI, Technology and Digital Trends
 
+- [*Token Economy: When Intelligence Can Be Priced! Understanding the Cost, Value and Profit of Tokens* (《Token經濟》) | Review](https://www.vista.tw/en/blog/token-economy-book-review): Once intelligence has a price, the skill to learn is not saving Tokens but allocating them where they matter most (2026)
 - [*The Age of Compute: AI Is Opening a Second Great Divergence* (《算力時代》) | Review](https://www.vista.tw/en/blog/compute-age-book-review): Uses the Industrial Revolution as a mirror to show how computing power is reshaping individuals and nations (2026)
 - [*I Am Not a Robot: My Year Using AI to Do (Almost) Everything* (《不靠人類過一年》) | Review](https://www.vista.tw/en/blog/i-am-not-a-robot-book-review): A journalist hands everything she can to AI for a year and finds out what is left for humans (2026)
 - [*Open to Work* (《工作大重組》) | Review](https://www.vista.tw/en/blog/work-reorganized-book-review): Once AI takes over tasks, see clearly which of your values remain irreplaceable (2026)

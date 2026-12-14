@@ -11,7 +11,7 @@
 2. [*Reverse Division of Labor: The Productivity Revolution of the AI Era* (《逆分工》)](https://www.vista.tw/en/blog/reverse-division-of-labor): Learn to divide work with AI and rethink what one person can do
 3. [*Primal Intelligence* (《原始智慧》)](https://www.vista.tw/en/blog/primal-intelligence): Keep intuition, judgment and taste, the human abilities, for yourself
 
-35 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
+36 books. ⭐ marks the maintainer's picks to read first, chosen for solid content and broad usefulness, not by votes or sales; the rest are ordered by their latest review.
 
 - ***Why Greatness Cannot Be Planned*** (《為什麼偉大不能被計畫》) · Kenneth O. Stanley, Joel Lehman ⭐<br>
   The more precisely you set goals, the further you drift from greatness; exploration matters more<br>
@@ -40,6 +40,9 @@
 - ***Key Techniques for Precise Questioning: Communication, Negotiation and Talking with AI*** (《精準提問的關鍵技巧》) · Yuichi Higuchi ⭐<br>
   Turn questioning into a repeatable skill and take the lead in meetings, negotiations and conversations with AI<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/precision-questioning-skills-ai-era)
+- ***Token Economy: When Intelligence Can Be Priced! Understanding the Cost, Value and Profit of Tokens*** (《Token經濟》) · Bai Huitian, Yuan Xiaohui, Si Xiao<br>
+  Once intelligence has a price, the skill to learn is not saving Tokens but allocating them where they matter most<br>
+  [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/token-economy-book-review)
 - ***The Age of Compute: AI Is Opening a Second Great Divergence*** (《算力時代》) · Wang Po-ta<br>
   Uses the Industrial Revolution as a mirror to show how computing power is reshaping individuals and nations<br>
   [Vista Cheng・Review (2026)](https://www.vista.tw/en/blog/compute-age-book-review)

@@ -11,11 +11,14 @@
 2. [『アマゾンのデジタル成長思考』（《亞馬遜數位成長思維》）](https://www.vista.tw/ja/blog/think-like-amazon-digital-growth)：大企業が Day 1 の姿勢を保って成長し続ける方法を見る
 3. [『トップ投資家が見る未来の優良企業』（《頂尖投資人眼中的未來好公司》）](https://www.vista.tw/ja/blog/transformation-principles-book-review)：一流の投資家が企業の将来を見極める考え方を学ぶ
 
-全 57 冊。⭐ は管理者がまず読んでほしいと選んだ本で、内容の確かさと役立つ範囲の広さで選んでおり、投票や売上の順位ではありません。ほかは最新の感想の日付順です。
+全 58 冊。⭐ は管理者がまず読んでほしいと選んだ本で、内容の確かさと役立つ範囲の広さで選んでおり、投票や売上の順位ではありません。ほかは最新の感想の日付順です。
 
 - 『**ジョブズに学ぶイノベーション思考**』（繁体字版：《跟賈伯斯學創新思考》）｜カーマイン・ガロ　⭐<br>
   ビジョンから顧客、物語までの七つの心得で、イノベーションを生き方にする<br>
   [Vista Cheng・読書感想（2025）](https://www.vista.tw/ja/blog/i-watched-learning-to-think-innovatively)
+- 『**Token経済：知能に値段がつくとき！Token のコスト、価値、利益を読み解く**』（繁体字版：《Token經濟》）｜白惠天、袁曉輝、司曉<br>
+  知能に値段がつく時代、学ぶべきは Token の節約ではなく、最も価値のある所への配分<br>
+  [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/token-economy-book-review)
 - 『**計算力の時代：AIが開く第二の大分岐**』（繁体字版：《算力時代》）｜王伯達<br>
   産業革命を鏡に、計算力が個人と国家の立ち位置をどう分け直すのかを見通す<br>
   [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/compute-age-book-review)
