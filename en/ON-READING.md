@@ -3,6 +3,7 @@
 
 Not about a single book, but about how to read, take notes and run a book club.
 
+- [When AI Answers in Seconds, Why Still Make the Case for Reading Books?](https://www.vista.tw/en/blog/ai-era-reading-still-pays): Single answers versus a framework for thinking, with a 40-minute reading method; the second half introduces the author's own new books | Vista Cheng (2026)
 - [Stepping Stones Do Not Look Like Destinations](https://www.vista.tw/en/blog/stepping-stones-dont-look-like-destinations): Starting from Why Greatness Cannot Be Planned, a mindset for learning and creating beyond goal-setting | Vista Cheng (2026)
 - [Forgetting What You Read Is Not About Bad Memory: Turn Every Book into Action-Oriented Output Notes](https://www.vista.tw/en/blog/output-note): Turn every book you read into an action list, so even forgetful readers keep what they learn | Vista Cheng (2026)
 - [Huang Hui-ju on Writing: Keep a Pond of Ideas and Concise Short Pieces Come Easily](https://www.vista.tw/en/blog/huang-huiru-short-writing-method): A former magazine editor-in-chief on keeping a pond of ideas and finding your bearings so short pieces come easily | Vista Cheng (2026)

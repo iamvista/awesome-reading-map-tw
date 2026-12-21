@@ -3,6 +3,7 @@
 
 不是介绍单一本书，而是谈怎么读、怎么记、怎么带读书会的文章。
 
+- [AI 秒回答案的时代，为什么还要倡导开卷有益？](https://www.vista.tw/blog/ai-era-reading-still-pays)：碎片答案与思考框架的差别，附 40 分钟读书法；后半介绍作者自己的新书｜Vista Cheng（2026）
 - [垫脚石，长得不像终点](https://www.vista.tw/blog/stepping-stones-dont-look-like-destinations)：从为什么伟大不能被计划谈起，目标导向之外的学习与创作心态｜Vista Cheng（2026）
 - [读完就忘，不是你的记性差：把每一本书变成行动的输出笔记](https://www.vista.tw/blog/output-note)：把读过的每本书转成行动清单，读完就忘的人也能留住收获｜Vista Cheng（2026）
 - [黄惠如谈写作心法：养一座池塘，让精练短文信手拈来](https://www.vista.tw/blog/huang-huiru-short-writing-method)：前杂志总编辑分享养池塘、定座标，让短文信手拈来｜Vista Cheng（2026）

@@ -3,6 +3,7 @@
 
 一冊の本の紹介ではなく、読み方、ノートの取り方、読書会の進め方についての記事です。
 
+- [AI が数秒で答える時代に、それでも本を読むことをすすめる理由](https://www.vista.tw/ja/blog/ai-era-reading-still-pays)：断片的な答えと考える枠組みの違い、40 分読書法を紹介。後半は著者自身の新刊紹介｜Vista Cheng（2026）
 - [踏み台、目的地に見えない](https://www.vista.tw/ja/blog/stepping-stones-dont-look-like-destinations)：『なぜ偉大さは計画できないのか』を手がかりに、目標志向の外にある学びと創作の心構えを語る｜Vista Cheng（2026）
 - [読んだあと忘れるのは記憶力が悪いからではない：すべての本を行動のための「アウトプットノート」に変える](https://www.vista.tw/ja/blog/output-note)：読んだ本を行動リストに変え、すぐ忘れてしまう人でも学びを残せるようにする｜Vista Cheng（2026）
 - [黄恵如氏が執筆方法について語る: 池を育て、簡潔な短い記事をすぐに使えるようにする](https://www.vista.tw/ja/blog/huang-huiru-short-writing-method)：元雑誌編集長が、池を育て座標を定めて、短い文章を自在に書く方法を語る｜Vista Cheng（2026）
