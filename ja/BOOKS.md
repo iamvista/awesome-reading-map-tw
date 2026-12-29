@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 書名索引
 
-全 277 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
+全 278 冊を日本語の書名順に並べています。テーマ別に探すときは[トップ](README.md)から本棚を選んでください。
 
 | 書名 | 著者 | 本棚 | 感想 |
 |---|---|---|---|
@@ -159,6 +159,7 @@
 | 『逆分業：AI時代の生産性革命』（《逆分工》） ⭐ | 林之晨、蔡祈岩 | [AI、テクノロジー、デジタルトレンド](shelves/08-ai-tech.md)、[起業、一人会社、複業](shelves/04-startup.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/reverse-division-of-labor) |
 | 『巨人のノート』（《巨人的筆記》） ⭐ | キム・イッカン | [読書、ノート、学び方](shelves/01-reading.md)、[自己成長、習慣、マインドセット](shelves/07-growth.md) | [Vista Cheng・読書感想（2024）](https://www.vista.tw/ja/blog/i-watched-the-giants-notes-a) |
 | 『強いブランドの成長学』（《強勢品牌成長學》） | 王直上 | [マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書感想（2021）](https://www.vista.tw/ja/blog/vista-cocoon-diary-the-study-of) |
+| 『恐怖の四季』（《四季》） | スティーヴン・キング | [人文、歴史、伝記、暮らし](shelves/10-humanities.md)、[ライティング、コピー、コンテンツ制作](shelves/02-writing.md) | [孫婕・読書感想（2026）](https://vocus.cc/article/6adb0abdfd8978000152ad08) |
 | 『教える技術』（《教學的技術》） | 王永福 | [職場、コミュニケーション、キャリア](shelves/05-career.md)、[読書、ノート、学び方](shelves/01-reading.md) | [Vista Cheng・読書感想（2020）](https://www.vista.tw/ja/blog/i-read-chapter-1-of-teaching) |
 | 『局面を打ち破る思考』（《破局思維》） | 賴聲焜 | [自己成長、習慣、マインドセット](shelves/07-growth.md)、[職場、コミュニケーション、キャリア](shelves/05-career.md) | [Vista Cheng・読書感想（2026）](https://www.vista.tw/ja/blog/breaking-through-mindset-review) |
 | 『経験経済の時代』（《體驗經濟時代》） | ジョセフ・パイン、ジェームズ・ギルモア | [ビジネス、経済、産業](shelves/09-business.md)、[マーケティング、ブランド、コミュニティ](shelves/03-marketing.md) | [Vista Cheng・読書会レポート（2013）](https://www.vista.tw/ja/blog/wenjies-introduction-to-the-era-of) |

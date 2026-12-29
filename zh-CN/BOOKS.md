@@ -1,7 +1,7 @@
 <!-- 本文件由 scripts/build.mjs 从繁体中文自动转换，请勿手改 -->
 # 书名索引
 
-共 277 本，依书名笔画排列。想照主题找，请回[总览](README.md)挑书架。
+共 278 本，依书名笔画排列。想照主题找，请回[总览](README.md)挑书架。
 
 | 书名 | 作者 | 书架 | 心得 |
 |---|---|---|---|
@@ -52,6 +52,7 @@
 | 《主管的最强工作术》 | 彭建文 | [管理、领导与团队](shelves/06-leadership.md)、[职场、沟通与职涯](shelves/05-career.md) | [Vista Cheng・读书心得（2026）](https://www.vista.tw/blog/manager-work-method-book-review) |
 | 《代做功课股份有限公司》 | 古田足日 | [人文、历史、传记与生活](shelves/10-humanities.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2020）](https://www.vista.tw/blog/i-watched-homework-doing-co-ltd) |
 | 《只有「读」书能抵达的境界》 | 斋藤孝 | [阅读、笔记与学习方法](shelves/01-reading.md) | [Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-the-realm-that) |
+| 《四季》 | 史蒂芬．金 | [人文、历史、传记与生活](shelves/10-humanities.md)、[写作、文案与内容创作](shelves/02-writing.md) | [孙婕・读书心得（2026）](https://vocus.cc/article/6adb0abdfd8978000152ad08) |
 | 《巨人的笔记》 ⭐ | 金翼汉 | [阅读、笔记与学习方法](shelves/01-reading.md)、[自我成长、习惯与心态](shelves/07-growth.md) | [Vista Cheng・读书心得（2024）](https://www.vista.tw/blog/i-watched-the-giants-notes-a) |
 | 《平台革命》 | 陈威如、余卓轩 | [商业、经济与产业](shelves/09-business.md)、[创业、一人公司与斜杠](shelves/04-startup.md) | [Vista Cheng・读书心得（2015）](https://www.vista.tw/blog/platform-revolution-embrace-the-platform-and) |
 | 《平均数的误解》 | 伊恩．雪帕德 | [行销、品牌与社群](shelves/03-marketing.md)、[商业、经济与产业](shelves/09-business.md) | [Vista Cheng・推荐序（2024）](https://www.vista.tw/blog/recommended-sequence-for-the-misunderstanding-of) |

@@ -76,7 +76,23 @@
 
 `type` 可用：`review`（讀書心得）、`foreword`（推薦序）、`reading-group`（讀書會紀錄）、`talk`（講座與訪談）、`excerpt`（書摘）、`recommend`（只推薦、沒有心得網址）。
 
-書架 id 見 `data/shelves.json`；分享者資料在 `data/contributors.json`；談閱讀方法、不針對單一本書的文章放 `data/essays.json`。`featured: true` 會排在書架最前面，並可能出現在首頁。
+`data/contributors.json`：一位分享者一筆。
+
+```json
+{
+  "slug": "contributor-slug",
+  "name": "顯示名稱",
+  "site": "https://你的網站",
+  "intro": "一兩句介紹",
+  "ownBooks": [
+    { "title": "書名（不含《》）", "url": "https://書籍介紹網址", "paidEbook": true }
+  ]
+}
+```
+
+`ownBooks` 選填，個人著作只會出現在分享者頁面，不上書架。可以像上面逐本列出書名與網址，付費電子書加上 `"paidEbook": true`，頁面會註明，但不寫價格；也可以只填一個著作列表的網址（字串）。
+
+書架 id 見 `data/shelves.json`；談閱讀方法、不針對單一本書的文章放 `data/essays.json`。`featured: true` 會排在書架最前面，並可能出現在首頁。
 
 ## 用字規範
 

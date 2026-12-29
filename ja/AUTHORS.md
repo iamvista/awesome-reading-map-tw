@@ -1,7 +1,7 @@
 <!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->
 # 著者別索引
 
-著者 297 人、277 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 0 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
+著者 298 人、278 冊を著者名順に並べています。同じ著者の本は同じ行にまとめています。著者が分からない 0 冊は最後に載せています。[情報提供を歓迎します](CONTRIBUTING.md)。
 
 | 著者 | 本 |
 |---|---|
@@ -84,6 +84,7 @@
 | スコット・アンソニー | [『デュアル・トランスフォーメーション』（《雙軌轉型》）](https://www.vista.tw/ja/blog/recommended-preface-to-dual-track-transformation-the-1) |
 | スコット・ケラー | [『トップCEOの変身の修練』（《頂尖CEO的蛻變修煉》）](https://www.vista.tw/ja/blog/mckinsey-ceo-for-all-seasons-book-review) |
 | スコット・フォックス | [『自分で集客する生き方』（《自流量生活》）](https://www.vista.tw/ja/blog/i-watch-self-traffic-life-creating-a) |
+| スティーヴン・キング | [『恐怖の四季』（《四季》）](https://vocus.cc/article/6adb0abdfd8978000152ad08) |
 | スティーブン・ホフマン | [『象を飛ばせ』（《讓大象飛》）](https://www.vista.tw/ja/blog/recommended-preface-to-let-the-elephant) |
 | ステファニー・ダイアモンド | [『大人気サイトをすばやくつくる』（《快速打造超人氣網站》）](https://www.vista.tw/ja/blog/quickly-build-a-super-popular-website) |
 | ダイアン・マルケイ | [『ギグエコノミーがやってきた』（《零工經濟來了》）](https://www.vista.tw/ja/blog/self-discipline-dedication-and-good-communication-skills) |

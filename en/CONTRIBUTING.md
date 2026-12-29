@@ -78,7 +78,23 @@ If you want to open a pull request directly, all data lives in `data/`. Run the 
 
 Available `type` values: `review` (book review), `foreword` (foreword), `reading-group` (book club notes), `talk` (talk or interview), `excerpt` (excerpt), `recommend` (recommendation only, no review link).
 
-Shelf ids are in `data/shelves.json`; contributor data is in `data/contributors.json`; articles about reading methods that are not about a single book go in `data/essays.json`. Books with `featured: true` are listed first on their shelf and may appear on the front page.
+`data/contributors.json`: one entry per contributor.
+
+```json
+{
+  "slug": "contributor-slug",
+  "name": "Display name in Chinese",
+  "site": "https://your-website",
+  "intro": "One or two sentences in Chinese",
+  "ownBooks": [
+    { "title": "Book title without 《》", "url": "https://book-page", "paidEbook": true }
+  ]
+}
+```
+
+`ownBooks` is optional. A contributor's own books appear only on the contributor page, never on the shelves. List each book with its title and link as above, adding `"paidEbook": true` for a paid e-book (the page says so, but prices are not shown), or give a single URL string that points to a list of your books. Translated titles go in `ownBookTitles` in `i18n/contributors.en.json`, keyed by the book's URL.
+
+Shelf ids are in `data/shelves.json`; articles about reading methods that are not about a single book go in `data/essays.json`. Books with `featured: true` are listed first on their shelf and may appear on the front page.
 
 English translations live in `i18n/*.en.json` (shelves, contributors, book titles, review summaries and essays) and `i18n/README.en.md`. Missing translations only produce a warning, and the Chinese text is used instead.
 

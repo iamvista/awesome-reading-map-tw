@@ -3151,5 +3151,20 @@
       "ai-tech",
       "business"
     ]
+  },
+  {
+    "id": "different-seasons",
+    "title": "四季",
+    "subtitle": "故事之王史蒂芬．金寫作生涯最經典的代表作《四季奇譚》全新譯本",
+    "originalTitle": "Different Seasons",
+    "isbn": "9789573335597",
+    "author": "史蒂芬．金",
+    "publisher": "皇冠文化",
+    "publisherSource": "https://www.sanmin.com.tw/product/index/007763903",
+    "shelves": [
+      "humanities",
+      "writing"
+    ],
+    "featured": false
   }
 ]

@@ -76,7 +76,23 @@
 
 `type` に使える値：`review`（読書感想）、`foreword`（推薦文）、`reading-group`（読書会レポート）、`talk`（講演・インタビュー）、`excerpt`（抜き書き）、`recommend`（推薦のみで感想の URL なし）。
 
-本棚の id は `data/shelves.json`、投稿者のデータは `data/contributors.json` にあります。読書の方法を語り、特定の一冊を扱わない記事は `data/essays.json` に入れます。`featured: true` の本は本棚の先頭に並び、トップページに表示されることもあります。
+`data/contributors.json`：投稿者一人につき一件。
+
+```json
+{
+  "slug": "contributor-slug",
+  "name": "表示名",
+  "site": "https://ご自身のサイト",
+  "intro": "一、二文の紹介（中国語）",
+  "ownBooks": [
+    { "title": "書名（《》は不要）", "url": "https://書籍の紹介ページ", "paidEbook": true }
+  ]
+}
+```
+
+`ownBooks` は任意です。本人の著作は投稿者ページだけに載り、本棚には載りません。上のように書名と URL を一冊ずつ書き、有料の電子書籍には `"paidEbook": true` を付けます（ページにその旨を表示しますが、価格は載せません）。著作一覧の URL を文字列で一つだけ書くこともできます。書名の訳は `i18n/contributors.ja.json` の `ownBookTitles` に、書籍の URL をキーにして書きます。
+
+本棚の id は `data/shelves.json` にあります。読書の方法を語り、特定の一冊を扱わない記事は `data/essays.json` に入れます。`featured: true` の本は本棚の先頭に並び、トップページに表示されることもあります。
 
 `data/` の中身は中国語で書きます。日本語の書名、著者名、一言の要約は `i18n/*.ja.json` にあり、日本語版のページはそこから生成されます。
 

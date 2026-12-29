@@ -8,7 +8,7 @@
 
 Book reviews and forewords scattered across blog posts, arranged onto ten topic shelves by **the problem you are trying to solve right now**. Every book comes with a one-line takeaway and a link to the full review, so before you start reading you know **what the book can do for you and when it is worth reading**.
 
-> Most of the books on this map are Traditional Chinese editions published in Taiwan, and most reviews are written in Chinese. Where an English version of a review exists on the author's website, the links point to it. English book titles are translations for reference unless they are the original English titles.
+> Most of the books on this map are Traditional Chinese editions published in Taiwan, and most reviews are written in Chinese. Reviews on vista.tw link to their English versions; reviews from other sources link to the original article. English book titles are translations for reference unless they are the original English titles.
 
 The map started with the book reviews Vista Cheng has written over the years on [vista.tw](https://www.vista.tw/), and every reader and author who loves books is welcome to [recommend a book or share a review](CONTRIBUTING.md).
 

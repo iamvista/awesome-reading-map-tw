@@ -9,7 +9,7 @@
 2. [《孫運璿傳》](https://www.vista.tw/blog/sun-yun-suan-biography)：讀一位工程師出身的行政院長，看人物如何影響時代
 3. [《最後一次相遇，我們只談喜悅》](https://www.vista.tw/blog/i-read-the-last-time-we)：在兩位長者的對話裡，安靜地想想人生
 
-共 25 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
+共 26 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**不整理的人生魔法**》｜提姆．哈福特　⭐<br>
   不必人人都整理，亂中求勝也能找到適合自己的生活節奏<br>
@@ -20,6 +20,9 @@
 - 《**新竹清華一甲子**》：陳力俊的教育人生與治校思考｜陳力俊<br>
   從新竹人的視角，讀一位院士的教育人生與治校思考<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/hsinchu-tsinghua-sixty-years-book-review)
+- 《**四季**》（Different Seasons）：故事之王史蒂芬．金寫作生涯最經典的代表作《四季奇譚》全新譯本｜史蒂芬．金｜ISBN 9789573335597<br>
+  〈麗塔海華絲與蕭山克監獄的救贖〉：Red 的敘事聲音讓已知結局仍好看（內含劇情）<br>
+  [孫婕・讀書心得（2026）](https://vocus.cc/article/6adb0abdfd8978000152ad08)
 - 《**五十歲，我走到了烏江邊**》｜慕凡<br>
   一部不修飾也不辯護的回憶錄，寫下平凡人的半生<br>
   [Vista Cheng・讀書心得（2026）](https://www.vista.tw/blog/mufan-wujiang-memoir-book-review)
