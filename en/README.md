@@ -9,12 +9,12 @@
 
 Book reviews and forewords scattered across blog posts, arranged onto ten topic shelves by **the problem you are trying to solve right now**. Every book comes with a one-line takeaway and a link to the full review, so before you start reading you know **what the book can do for you and when it is worth reading**.
 
-> Most of the books on this map are Traditional Chinese editions published in Taiwan, and most reviews are written in Chinese. Where an English version of a review exists on the author's website, the links point to it. English book titles are translations for reference unless they are the original English titles.
+> Most of the books on this map are Traditional Chinese editions published in Taiwan, and most reviews are written in Chinese. Reviews on vista.tw link to their English versions; reviews from other sources link to the original article. English book titles are translations for reference unless they are the original English titles.
 
 The map started with the book reviews Vista Cheng has written over the years on [vista.tw](https://www.vista.tw/), and every reader and author who loves books is welcome to [recommend a book or share a review](CONTRIBUTING.md).
 
 <!-- BEGIN:stats -->
-10 topic shelves | 277 books | 288 reviews and picks | 1 contributor
+10 topic shelves | 278 books | 289 reviews and picks | 2 contributors
 <!-- END:stats -->
 
 ---
@@ -60,7 +60,7 @@ The map started with the book reviews Vista Cheng has written over the years on 
 
 <!-- BEGIN:shelves -->
 - **[01 | Reading, Note-Taking and Learning](shelves/01-reading.md)** (25 books): You forget books soon after reading them and your notes keep getting messier; you want to make what you read your own.
-- **[02 | Writing, Copywriting and Content Creation](shelves/02-writing.md)** (34 books): You want to write clearly and be read, going from a single article to steady output.
+- **[02 | Writing, Copywriting and Content Creation](shelves/02-writing.md)** (35 books): You want to write clearly and be read, going from a single article to steady output.
 - **[03 | Marketing, Branding and Community](shelves/03-marketing.md)** (74 books): You want the right people to notice your product or you, from audience insight to community building.
 - **[04 | Startups, One-Person Companies and Side Hustles](shelves/04-startup.md)** (51 books): You want to leave a single employer and run your own business, starting with a clear business model.
 - **[05 | Work, Communication and Career](shelves/05-career.md)** (78 books): You feel stuck at work, communication isn't flowing and the next step is unclear; you want to find your own path.
@@ -68,7 +68,7 @@ The map started with the book reviews Vista Cheng has written over the years on 
 - **[07 | Personal Growth, Habits and Mindset](shelves/07-growth.md)** (79 books): You want to build good habits and manage your time and focus, so each day is a little better than the last.
 - **[08 | AI, Technology and Digital Trends](shelves/08-ai-tech.md)** (36 books): Technology moves too fast; you want to understand how AI and digital transformation affect work and industries.
 - **[09 | Business, Economics and Industry](shelves/09-business.md)** (58 books): You want to understand how companies make money and how industries change, and to build business judgment.
-- **[10 | Humanities, History, Biography and Life](shelves/10-humanities.md)** (25 books): Beyond work, history, people and life stories that open up a wider view of the world.
+- **[10 | Humanities, History, Biography and Life](shelves/10-humanities.md)** (26 books): Beyond work, history, people and life stories that open up a wider view of the world.
 <!-- END:shelves -->
 
 **Not sure where to begin? Try these first:**

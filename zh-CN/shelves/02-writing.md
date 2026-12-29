@@ -9,7 +9,7 @@
 2. [《删到只剩二十字》](https://www.vista.tw/blog/i-watched-deleted-to-only-twenty)：练习把话说短，让文字清楚有力
 3. [《叙事弧》](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize)：进一步用叙事弧写长文，把故事说得动人
 
-共 34 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
+共 35 本。⭐ 是维护者推荐先读的书，依内容扎实、适用面广挑选，不是票选或销售排名；其余依最近一篇心得的日期排列。
 
 - 《**社会科学研究与论文写作**》｜蔡今中　⭐<br>
   把学术写作当成可系统化的流程，从认知校正一路到顺利投稿<br>
@@ -20,6 +20,9 @@
 - 《**创意，从无到有**》｜杨杰美　⭐<br>
   创意是一门可练习的艺术，用五个步骤让发想有迹可循<br>
   [Vista Cheng・读书心得（2021）](https://www.vista.tw/blog/reading-experience-of-creativity-from-scratch)、[Vista Cheng・推荐序（2020）](https://www.vista.tw/blog/recommended-preface-to-creativity-from-scratch)
+- 《**四季**》（Different Seasons）：故事之王史蒂芬．金写作生涯最经典的代表作《四季奇谭》全新译本｜史蒂芬．金｜ISBN 9789573335597<br>
+  〈丽塔海华丝与萧山克监狱的救赎〉：Red 的叙事声音让已知结局仍好看（内含剧情）<br>
+  [孙婕・读书心得（2026）](https://vocus.cc/article/6adb0abdfd8978000152ad08)
 - 《**叙事弧**》：普立兹奖评审教你写出叫好又叫座的采访报导｜杰克・哈特<br>
   从采访写作的覆盘，学会用叙事弧把故事说得动人<br>
   [Vista Cheng・读书心得（2025）](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize)

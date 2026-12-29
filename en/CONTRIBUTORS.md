@@ -6,3 +6,4 @@ This map is organized around books; contributors are where the reviews come from
 | Contributor | About | Reviews and picks |
 |---|---|---|
 | [Vista Cheng](contributors/vista.md) (maintainer) | Professional trainer, author and editor of the Vista Newsletter. He has shared book reviews on his blog for years and has written forewords for many business books. | 288 |
+| [Frida McKay (孫婕)](contributors/frida-mckay.md) | Bilingual writer and translator who writes about reading, music and everyday life in Taipei. | 1 |

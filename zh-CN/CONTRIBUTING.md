@@ -76,7 +76,23 @@
 
 `type` 可用：`review`（读书心得）、`foreword`（推荐序）、`reading-group`（读书会纪录）、`talk`（讲座与访谈）、`excerpt`（书摘）、`recommend`（只推荐、没有心得网址）。
 
-书架 id 见 `data/shelves.json`；分享者资料在 `data/contributors.json`；谈阅读方法、不针对单一本书的文章放 `data/essays.json`。`featured: true` 会排在书架最前面，并可能出现在首页。
+`data/contributors.json`：一位分享者一笔。
+
+```json
+{
+  "slug": "contributor-slug",
+  "name": "显示名称",
+  "site": "https://你的网站",
+  "intro": "一两句介绍",
+  "ownBooks": [
+    { "title": "书名（不含《》）", "url": "https://书籍介绍网址", "paidEbook": true }
+  ]
+}
+```
+
+`ownBooks` 选填，个人著作只会出现在分享者页面，不上书架。可以像上面逐本列出书名与网址，付费电子书加上 `"paidEbook": true`，页面会注明，但不写价格；也可以只填一个著作列表的网址（字串）。
+
+书架 id 见 `data/shelves.json`；谈阅读方法、不针对单一本书的文章放 `data/essays.json`。`featured: true` 会排在书架最前面，并可能出现在首页。
 
 ## 用字规范
 

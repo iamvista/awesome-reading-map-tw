@@ -2,5 +2,12 @@
   "vista": {
     "name": "Vista Cheng",
     "intro": "Professional trainer, author and editor of the Vista Newsletter. He has shared book reviews on his blog for years and has written forewords for many business books."
+  },
+  "frida-mckay": {
+    "name": "Frida McKay (孫婕)",
+    "intro": "Bilingual writer and translator who writes about reading, music and everyday life in Taipei.",
+    "ownBookTitles": {
+      "https://vocus.cc/salon/66692090fd897800013dc8db/products/6b2610d7fd89780001843bf7": "What Does It Mean to Really Understand a Book?"
+    }
   }
 }

@@ -6,3 +6,4 @@
 | 分享者 | 介绍 | 心得与推荐 |
 |---|---|---|
 | [Vista Cheng（郑纬筌）](contributors/vista.md)（维护者） | 职业讲师、作家与《Vista 电子报》主编，长年在部落格分享读书心得，也替多本商管书写推荐序。 | 288 篇 |
+| [孙婕（Frida McKay）](contributors/frida-mckay.md) | 双语作家、译者，写阅读、音乐与台北日常。 | 1 篇 |

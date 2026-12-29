@@ -1,7 +1,7 @@
 <!-- 本檔由 scripts/build.mjs 自動產生，請改 data/ 後重跑，不要手改 -->
 # 作者索引
 
-共 298 位作者、277 本書，依作者姓名筆畫排列；同一位作者有多本書時排在同一列。0 本書還不知道作者，列在最後，歡迎[補正](CONTRIBUTING.md)。
+共 299 位作者、278 本書，依作者姓名筆畫排列；同一位作者有多本書時排在同一列。0 本書還不知道作者，列在最後，歡迎[補正](CONTRIBUTING.md)。
 
 | 作者 | 書 |
 |---|---|
@@ -43,6 +43,7 @@
 | 古漢・蘇布拉曼尼安 | [《DEALS 交易力》](https://www.vista.tw/blog/i-watched-deals-trading-power-understand-the) |
 | 史考特・安東尼 | [《雙軌轉型》](https://www.vista.tw/blog/recommended-preface-to-dual-track-transformation-the-1) |
 | 史蒂文・霍夫曼 | [《讓大象飛》](https://www.vista.tw/blog/recommended-preface-to-let-the-elephant) |
+| 史蒂芬．金 | [《四季》](https://vocus.cc/article/6adb0abdfd8978000152ad08) |
 | 史蒂芬妮・戴蒙 | [《快速打造超人氣網站》](https://www.vista.tw/blog/quickly-build-a-super-popular-website) |
 | 司曉 | [《Token經濟》](https://www.vista.tw/blog/token-economy-book-review) |
 | 外山滋比古 | [《思考整理學》](https://www.vista.tw/blog/vista-cocoon-diary-thinking-and-organizing) |

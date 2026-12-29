@@ -2,5 +2,12 @@
   "vista": {
     "name": "Vista Cheng（鄭緯筌）",
     "intro": "プロの講師、作家、『Vista 電子報』編集長。長年ブログで読書感想を発信し、多くのビジネス書に推薦文を寄せています。"
+  },
+  "frida-mckay": {
+    "name": "孫婕（Frida McKay）",
+    "intro": "バイリンガルの作家、翻訳者。読書、音楽、台北の日常について書いています。",
+    "ownBookTitles": {
+      "https://vocus.cc/salon/66692090fd897800013dc8db/products/6b2610d7fd89780001843bf7": "どうすれば一冊の本を読み解けたと言えるのか？"
+    }
   }
 }

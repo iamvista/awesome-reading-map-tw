@@ -9,7 +9,7 @@
 2. [《刪到只剩二十字》](https://www.vista.tw/blog/i-watched-deleted-to-only-twenty)：練習把話說短，讓文字清楚有力
 3. [《敘事弧》](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize)：進一步用敘事弧寫長文，把故事說得動人
 
-共 34 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
+共 35 本。⭐ 是維護者推薦先讀的書，依內容紮實、適用面廣挑選，不是票選或銷售排名；其餘依最近一篇心得的日期排列。
 
 - 《**社會科學研究與論文寫作**》｜蔡今中　⭐<br>
   把學術寫作當成可系統化的流程，從認知校正一路到順利投稿<br>
@@ -20,6 +20,9 @@
 - 《**創意，從無到有**》｜楊傑美　⭐<br>
   創意是一門可練習的藝術，用五個步驟讓發想有跡可循<br>
   [Vista Cheng・讀書心得（2021）](https://www.vista.tw/blog/reading-experience-of-creativity-from-scratch)、[Vista Cheng・推薦序（2020）](https://www.vista.tw/blog/recommended-preface-to-creativity-from-scratch)
+- 《**四季**》（Different Seasons）：故事之王史蒂芬．金寫作生涯最經典的代表作《四季奇譚》全新譯本｜史蒂芬．金｜ISBN 9789573335597<br>
+  〈麗塔海華絲與蕭山克監獄的救贖〉：Red 的敘事聲音讓已知結局仍好看（內含劇情）<br>
+  [孫婕・讀書心得（2026）](https://vocus.cc/article/6adb0abdfd8978000152ad08)
 - 《**敘事弧**》：普立茲獎評審教你寫出叫好又叫座的採訪報導｜傑克・哈特<br>
   從採訪寫作的覆盤，學會用敘事弧把故事說得動人<br>
   [Vista Cheng・讀書心得（2025）](https://www.vista.tw/blog/i-read-narrative-arc-pulitzer-prize)

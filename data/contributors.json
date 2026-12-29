@@ -6,5 +6,23 @@
     "intro": "職業講師、作家與《Vista 電子報》主編，長年在部落格分享讀書心得，也替多本商管書寫推薦序。",
     "maintainer": true,
     "ownBooks": "https://www.vista.tw/books"
+  },
+  {
+    "slug": "frida-mckay",
+    "name": "孫婕（Frida McKay）",
+    "site": "https://vocus.cc/salon/homecoming",
+    "intro": "雙語作家、譯者，寫閱讀、音樂與臺北日常。",
+    "ownBooks": [
+      {
+        "title": "怎樣才算讀懂一本書？",
+        "url": "https://vocus.cc/salon/66692090fd897800013dc8db/products/6b2610d7fd89780001843bf7",
+        "paidEbook": true
+      },
+      {
+        "title": "Fall Back in Love with Reading",
+        "url": "https://vocus.cc/salon/66692090fd897800013dc8db/products/6b2be18afd89780001c4a846",
+        "paidEbook": true
+      }
+    ]
   }
 ]

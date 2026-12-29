@@ -54,6 +54,8 @@ const UI = {
     count: (n) => `${n} 篇`,
     site: "**網站**：",
     own: (u) => `**利益揭露**：分享者自己也是作者，個人著作見 ${u} 。這些書不列入地圖的書架。`,
+    ownList: "**利益揭露**：分享者自己也是作者，以下是個人著作，不列入地圖的書架：",
+    ownTag: (paid) => `（個人著作${paid ? "，付費電子書" : ""}）`,
     conList: (n) => `讀書心得與推薦（${n}）`,
     conBack: "回到分享者列表",
     stats: (s, b, r, c) => `${s} 座主題書架｜${b} 本書｜${r} 篇心得與推薦｜${c} 位分享者`,
@@ -105,6 +107,8 @@ const UI = {
     count: (n) => `${n}`,
     site: "**Website**: ",
     own: (u) => `**Disclosure**: this contributor is also an author; their own books are listed at ${u} and are not placed on the shelves.`,
+    ownList: "**Disclosure**: this contributor is also an author; the books below are their own work and are not placed on the shelves:",
+    ownTag: (paid) => ` (contributor's own work${paid ? ", paid e-book" : ""})`,
     conList: (n) => `Reviews and picks (${n})`,
     conBack: "Back to contributors",
     stats: (s, b, r, c) => `${s} topic shelves | ${b} books | ${r} reviews and picks | ${c} contributor${c > 1 ? "s" : ""}`,
@@ -129,7 +133,7 @@ const UI = {
     pubCount: (n) => `${n} book${n > 1 ? "s" : ""}`,
     pubMissing: "Publisher unknown",
     pubCols: "| Book | Author | Shelf | Reviews |",
-    note: "> The books listed here are mostly Traditional Chinese editions, and most reviews are written in Chinese. Where an English version of a review exists on the author's site, the link points to it. English book titles are translations for reference; they may differ from the official English edition.\n",
+    note: "> The books listed here are mostly Traditional Chinese editions, and most reviews are written in Chinese. Reviews on vista.tw link to their English versions; reviews from other sources link to the original article. English book titles are translations for reference; they may differ from the official English edition.\n",
   },
   ja: {
     gen: "<!-- このファイルは scripts/build.mjs が data/ と i18n/ から生成しています。直接編集しないでください -->",
@@ -157,6 +161,8 @@ const UI = {
     count: (n) => `${n} 件`,
     site: "**サイト**：",
     own: (u) => `**利益開示**：この投稿者は著者でもあります。本人の著作は ${u} にあり、本棚には載せていません。`,
+    ownList: "**利益開示**：この投稿者は著者でもあります。以下は本人の著作で、本棚には載せていません：",
+    ownTag: (paid) => `（本人の著作${paid ? "、有料電子書籍" : ""}）`,
     conList: (n) => `読書感想とおすすめ（${n}）`,
     conBack: "投稿者一覧に戻る",
     stats: (s, b, r, c) => `テーマ別本棚 ${s} 段｜${b} 冊｜感想とおすすめ ${r} 件｜投稿者 ${c} 人`,
@@ -181,7 +187,7 @@ const UI = {
     pubCount: (n) => `${n} 冊`,
     pubMissing: "出版社不明",
     pubCols: "| 書名 | 著者 | 本棚 | 感想 |",
-    note: "> 掲載している本の多くは台湾で出版された繁体字中国語版で、感想もおもに中国語です。著者のサイトに日本語版の感想がある場合はそちらにリンクしています。日本語の書名は参考訳で、日本語版の正式な書名とは異なることがあります。\n",
+    note: "> 掲載している本の多くは台湾で出版された繁体字中国語版で、感想もおもに中国語です。vista.tw の感想は日本語版に、それ以外の感想は原文にリンクしています。日本語の書名は参考訳で、日本語版の正式な書名とは異なることがあります。\n",
   },
 };
 
@@ -199,6 +205,9 @@ for (const b of BOOKS) {
   if (b.isbn && !/^(\d{9}[\dXx]|\d{13})$/.test(String(b.isbn).replace(/-/g, ""))) errors.push(`ISBN 格式不對（選填，要填就填 10 或 13 碼）：${b.id}`);
   for (const s of b.shelves || []) if (!shelfById[s]) errors.push(`書 ${b.id} 的書架不存在：${s}`);
 }
+for (const c of CONTRIBUTORS)
+  if (Array.isArray(c.ownBooks))
+    for (const o of c.ownBooks) if (!o.title || !/^https:\/\//.test(o.url || "")) errors.push(`個人著作要有書名與 https 網址：${c.slug}`);
 const urls = new Set();
 for (const r of REVIEWS) {
   if (!bookById[r.book]) errors.push(`心得指向不存在的書：${r.book}`);
@@ -366,7 +375,10 @@ function render(lang) {
     const rs = reviews.filter((r) => r.contributor === c.slug).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     const lines = [T.gen, `# ${c.name}`, "", c.intro, ""];
     if (c.site) lines.push(`${T.site}${c.site}`, "");
-    if (c.ownBooks) lines.push(T.own(c.ownBooks), "");
+    if (Array.isArray(c.ownBooks)) {
+      const ownTitle = (o) => (/\p{Script=Han}/u.test(o.title) ? T.titleOnly({ title: o.title, tTitle: c.ownBookTitles?.[o.url] }) : `*${o.title}*`);
+      lines.push(T.ownList, "", ...c.ownBooks.map((o) => `- [${ownTitle(o)}](${o.url})${T.ownTag(o.paidEbook)}`), "");
+    } else if (c.ownBooks) lines.push(T.own(c.ownBooks), "");
     lines.push(`## ${T.conList(rs.length)}`, "");
     for (const s of shelves) {
       const mine = rs.filter((r) => bBy[r.book].shelves[0] === s.id);
