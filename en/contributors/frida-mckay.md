@@ -3,7 +3,7 @@
 
 Bilingual writer and translator who writes about reading, music and everyday life in Taipei.
 
-**Website**: https://vocus.cc/salon/homecoming
+**Website**: [Creekside Notes](https://creeksidenotes.blogspot.com/)
 
 **Disclosure**: this contributor is also an author; the books below are their own work and are not placed on the shelves:
 

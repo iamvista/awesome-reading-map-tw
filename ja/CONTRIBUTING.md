@@ -83,12 +83,15 @@
   "slug": "contributor-slug",
   "name": "表示名",
   "site": "https://ご自身のサイト",
+  "siteName": "サイト名",
   "intro": "一、二文の紹介（中国語）",
   "ownBooks": [
     { "title": "書名（《》は不要）", "url": "https://書籍の紹介ページ", "paidEbook": true }
   ]
 }
 ```
+
+`siteName` は任意です。記入すると、投稿者ページにサイト名が表示され、`site` へのリンクになります。記入しない場合は URL をそのまま表示します。
 
 `ownBooks` は任意です。本人の著作は投稿者ページだけに載り、本棚には載りません。上のように書名と URL を一冊ずつ書き、有料の電子書籍には `"paidEbook": true` を付けます（ページにその旨を表示しますが、価格は載せません）。著作一覧の URL を文字列で一つだけ書くこともできます。書名の訳は `i18n/contributors.ja.json` の `ownBookTitles` に、書籍の URL をキーにして書きます。
 

@@ -374,7 +374,7 @@ function render(lang) {
   for (const c of cons) {
     const rs = reviews.filter((r) => r.contributor === c.slug).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     const lines = [T.gen, `# ${c.name}`, "", c.intro, ""];
-    if (c.site) lines.push(`${T.site}${c.site}`, "");
+    if (c.site) lines.push(`${T.site}${c.siteName ? `[${c.siteName}](${c.site})` : c.site}`, "");
     if (Array.isArray(c.ownBooks)) {
       const ownTitle = (o) => (/\p{Script=Han}/u.test(o.title) ? T.titleOnly({ title: o.title, tTitle: c.ownBookTitles?.[o.url] }) : `*${o.title}*`);
       lines.push(T.ownList, "", ...c.ownBooks.map((o) => `- [${ownTitle(o)}](${o.url})${T.ownTag(o.paidEbook)}`), "");

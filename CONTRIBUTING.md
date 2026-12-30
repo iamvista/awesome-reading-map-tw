@@ -83,12 +83,15 @@
   "slug": "contributor-slug",
   "name": "顯示名稱",
   "site": "https://你的網站",
+  "siteName": "網站名稱",
   "intro": "一兩句介紹",
   "ownBooks": [
     { "title": "書名（不含《》）", "url": "https://書籍介紹網址", "paidEbook": true }
   ]
 }
 ```
+
+`siteName` 選填，有填時分享者頁面會顯示站名並連到 `site`，沒填就直接顯示網址。
 
 `ownBooks` 選填，個人著作只會出現在分享者頁面，不上書架。可以像上面逐本列出書名與網址，付費電子書加上 `"paidEbook": true`，頁面會註明，但不寫價格；也可以只填一個著作列表的網址（字串）。
 

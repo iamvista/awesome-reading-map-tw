@@ -3,7 +3,7 @@
 
 双语作家、译者，写阅读、音乐与台北日常。
 
-**网站**：https://vocus.cc/salon/homecoming
+**网站**：[Creekside Notes](https://creeksidenotes.blogspot.com/)
 
 **利益揭露**：分享者自己也是作者，以下是个人著作，不列入地图的书架：
 
