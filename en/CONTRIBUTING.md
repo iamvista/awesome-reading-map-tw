@@ -85,12 +85,15 @@ Available `type` values: `review` (book review), `foreword` (foreword), `reading
   "slug": "contributor-slug",
   "name": "Display name in Chinese",
   "site": "https://your-website",
+  "siteName": "Your site name",
   "intro": "One or two sentences in Chinese",
   "ownBooks": [
     { "title": "Book title without 《》", "url": "https://book-page", "paidEbook": true }
   ]
 }
 ```
+
+`siteName` is optional. When provided, the contributor page shows the site name linked to `site`; otherwise it shows the URL itself.
 
 `ownBooks` is optional. A contributor's own books appear only on the contributor page, never on the shelves. List each book with its title and link as above, adding `"paidEbook": true` for a paid e-book (the page says so, but prices are not shown), or give a single URL string that points to a list of your books. Translated titles go in `ownBookTitles` in `i18n/contributors.en.json`, keyed by the book's URL.
 

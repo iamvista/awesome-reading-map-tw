@@ -3,7 +3,7 @@
 
 バイリンガルの作家、翻訳者。読書、音楽、台北の日常について書いています。
 
-**サイト**：https://vocus.cc/salon/homecoming
+**サイト**：[Creekside Notes](https://creeksidenotes.blogspot.com/)
 
 **利益開示**：この投稿者は著者でもあります。以下は本人の著作で、本棚には載せていません：
 
